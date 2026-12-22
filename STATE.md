@@ -1,13 +1,17 @@
-status: PAUSED
-stage: 0-PAUSED (next on resume: 1-LITERATURE)
+status: ACTIVE (literature stage only; advisor 2026-12-22)
+stage: 1-LITERATURE
 gate: NONE
-review: none (no stage run yet)
+review: none yet
 
-## Why paused
-Advisor, 2026-12-18: wait until the software-verification pilot (zhangl64/pqc-verif-agent)
-finishes, then start this project. Only the advisor removes `status: PAUSED`.
-No scheduled task exists for this project.
+## Scope of this resume (advisor, 2026-12-22)
+Do stage 1 LITERATURE to the commons RULES standard, including the independent review,
+then a short slide presentation (motivation, problems, existing methods, proposal,
+timeline, detailed plan). Stop there: the proposal in the slides is for the advisor's
+reaction, not Gate 1, so no experiments follow. After the slides, set status back to
+PAUSED unless the advisor says otherwise.
 
-## On resume
-- Start stage 1 LITERATURE from TOPIC.md (sections 1-6). The light scan in refs/ is a seed.
-- Re-read the pilot's RESULTS.md / latest DIGEST.md and refresh TOPIC.md section 3.
+## Next actions
+- Direct review (verified PQC software, verified/checked PQC hardware, HW/SW
+  co-verification, leakage contracts) with notes in refs/notes/.
+- Analogous review (refs/analogues.md).
+- refs/gap-table.md, novelty check of I1-I4, reviewer loop, slides.
