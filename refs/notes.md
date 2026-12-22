@@ -1,0 +1,173 @@
+# Per-paper notes (stage 1, 2026-12-22)
+
+Each note: what was verified, tool, level, what was left out. "Read" = full text in front of
+me; "abstract" = OpenAlex/arXiv abstract only (not read in full). Levels: design proof, spec,
+source (C), assembly, binary, RTL, netlist, HW/SW interface.
+
+## A. Closest end-to-end work (software + hardware in one proof)
+
+**Parfait** - Athalye et al., SOSP 2024, https://doi.org/10.1145/3694715.3695956 (read, author copy).
+Verified: HSM apps (ECDSA signing, password hasher) from F*/Low* spec through C, CompCert to
+RISC-V, to a cycle-level Verilog SoC (Ibex, PicoRV32); information-preserving refinement
+(IPR) gives functional correctness plus no leakage over digital I/O timing. Tools: Coq,
+Knox2 framework, Rosette for the circuit step. Level: spec to RTL. Left out: crypto
+accelerators (crypto runs as CPU software), power/EM, PQC; ECDSA proof costs up to ~100
+core-hours, one circuit + one firmware image at a time.
+
+**Knox** - Athalye, Kaashoek, Zeldovich, OSDI 2022,
+https://www.usenix.org/conference/osdi22/presentation/athalye (read).
+Verified: HSMs (PIN backup, password hashing, TOTP) on PicoRV32 with SHA-256/SHA-1 hardware
+cores; spec to RTL, monolithic symbolic circuit execution. Left out: public-key crypto (authors
+say the arithmetic does not scale), PQC, accelerator-level abstraction.
+
+**Erbsen et al.** - PLDI 2021, https://doi.org/10.1145/3453483.3454065 (abstract) and the
+cryptographic server, PLDI 2024, https://doi.org/10.1145/3656446 (abstract).
+Verified in Coq: application + driver + compiler (Bedrock2) + RISC-V processor (Kami) into one
+theorem; ECC (X25519) server. Left out: accelerators, PQC, leakage beyond the processor model.
+
+**Granite** - Lau, Erbsen, Chlipala, arXiv 2026, https://doi.org/10.48550/arxiv.2607.27480 (read).
+Verified: RTL processor satisfies an ISA leakage contract; CT software composed with it into a
+single Rocq theorem. Left out: accelerators, PQC; minimal RISC core.
+
+**Galapagos** - Zhou et al., CCS 2023, https://doi.org/10.1145/3576915.3616603 (read).
+Verified: assembly crypto (RSA, Falcon verify) for OTBN, MSP430, RISC-V in Dafny/Vale. Level:
+assembly against trusted ISA semantics. Left out: the OTBN RTL (ISA semantics trusted, not
+proved against hardware); KEMs.
+
+**The Last Yard** - Haselwarter et al., CPP 2024, https://doi.org/10.1145/3636501.3636961
+(abstract). End-to-end for high-speed crypto software; no hardware.
+
+## B. Accelerator HW/SW interface specification
+
+**ILA** - Huang et al., TODAES 2018, https://doi.org/10.1145/3282444 (abstract). Accelerator
+"instructions" as the HW/SW interface spec; RTL checked against ILA by model checking.
+Not applied to crypto KEMs. Related: ILA for firmware security, DAC 2018,
+https://doi.org/10.1109/dac.2018.8465794; ILAng, TACAS 2019, https://doi.org/10.1007/978-3-030-17462-0_21;
+Generalizing the ISA to the ILA, DAC 2023, https://doi.org/10.1109/dac56929.2023.10247894;
+SoC protocol verification with ILA, TODAES 2023, https://doi.org/10.1145/3610292 (all abstract).
+
+**3LA** - Huang et al., TODAES 2024, https://doi.org/10.1145/3639051 (abstract). Application-
+level validation of ML accelerators via an ILA interface; compiler mapping checked by
+simulation/co-simulation, found a design flaw. Left out: proofs of the whole stack; crypto.
+
+**TensorLift** - arXiv 2026, https://doi.org/10.48550/arxiv.2604.13523 (abstract): extracts
+tensor-level ISA semantics from accelerator RTL. **BOLT** - arXiv 2609.30651,
+https://doi.org/10.48550/arxiv.2609.30651 (abstract): verifies compiler-to-accelerator mapping
+for ML accelerators.
+
+**A-QED** - Singh et al., DAC 2020, https://doi.org/10.1109/dac18072.2020.9218715 (abstract):
+self-consistency (functional consistency) checks of accelerators by BMC, no spec needed.
+Scaling: FMCAD 2021, https://doi.org/10.34727/2021/isbn.978-3-85448-046-4_12; G-QED, DAC 2023,
+https://doi.org/10.1109/dac56929.2023.10247903. Left out: software, functional correctness
+against a spec (consistency only), crypto.
+
+**HW-CBMC co-verification** - Mukherjee et al., DAC 2017,
+https://doi.org/10.1145/3061639.3062253 (abstract): firmware C + Verilog in one bounded model;
+path-based symbolic execution variant, https://doi.org/10.48550/arxiv.2001.01324. Bounded only;
+toy-to-medium designs; no crypto accelerator. ACCESS (DAC 2019,
+https://doi.org/10.1145/3316781.3317756) and HIVE (TCAD 2024,
+https://doi.org/10.1109/tcad.2024.3383961): HW/FW co-equivalence and scenario decomposition
+(abstract).
+
+**Efeu** - Schwyn et al., EuroSys 2025, https://doi.org/10.1145/3689031.3696093 (abstract):
+verified hybrid HW/SW I2C drivers with a movable split. **VRASED** - De Oliveira Nunes et al.,
+USENIX Security 2019, https://www.usenix.org/conference/usenixsecurity19/presentation/de-oliveira-nunes
+(abstract): verified HW/SW co-design for attestation (HMAC in SW, monitor in HW).
+
+**Casas et al.** - DAC 2023, https://doi.org/10.1109/dac56929.2023.10247836 (abstract):
+FHE compute-engine datapath (NTT) verified against an ISA-level spec. Closest analogue for
+lattice-arithmetic accelerators; no software composition reported in the abstract.
+
+## C. PQC hardware verification
+
+**FoldNTT** - arXiv 2026, https://doi.org/10.48550/arxiv.2609.06412 (read). Proved NTT
+arithmetic (SMT + SymbiYosys); found the CFNTT inverse bug INTT(NTT(x)) = 2^10 x, reported
+upstream (github.com/xiang-rc/cfntt_ref issue #7; released FSM file empty, issue #4). The
+composed transform is checked only by simulation ("beyond bounded model checking"). No
+software side.
+
+**Trieu, Formally Verified NTT** - CiC 2026, https://doi.org/10.62056/ahbn-4tw9 (abstract;
+full text blocked by robots). Rocq proof of NTT algorithms/software.
+
+**Hwang et al.** - TCHES 2022, https://doi.org/10.46586/tches.v2022.i4.718-750 (abstract):
+CryptoLine-verified NTT multiplication assembly for Kyber/Saber/NTRU. Software only.
+
+**Masked NTT hardware** - Iskander and Kirah, arXiv 2026: structural dependency analysis
+(Adams Bridge), https://doi.org/10.48550/arxiv.2604.15249; fresh masking composability in
+Lean 4, https://doi.org/10.48550/arxiv.2604.20793 (both abstract). Masking (probing security)
+of HW blocks only. **aLEAKator** - TCHES 2026, https://doi.org/10.46586/tches.v2026.i2.132-166
+(abstract): mixed HW/SW masking verification by simulation of HDL. **Gigerl et al.** - ePrint
+2022/849, https://eprint.iacr.org/2022/849 (abstract): arithmetic masking verification.
+
+**Marian FV** - Fahrni et al., DAC 2026, https://doi.org/10.1145/3770743.3804151 (abstract;
+ACM PDF unreadable). Unbounded proof of the Zvk vector-crypto implementation, found a spec
+flaw. UNCHECKED whether its scope covers the handshake paths where the perf project found
+4 bugs.
+
+**Data-oblivious HW / RTL constant time** - Xenon, CCS 2021, https://doi.org/10.1145/3460120.3484810;
+Deutschmann et al., TCAD 2024, https://doi.org/10.1109/tcad.2024.3374249 (abstract). RTL
+only, no composition with software.
+
+## D. Leakage contracts (HW/SW)
+
+Guarnieri et al., S&P 2021, https://doi.org/10.1109/sp40001.2021.00036; LeaVe, CCS 2023,
+https://doi.org/10.1145/3576915.3623192; contract synthesis, DATE 2024,
+https://doi.org/10.23919/date58400.2024.10546681 and CCS 2025,
+https://doi.org/10.1145/3719027.3765148; transitions and glitches, TCHES 2024,
+https://doi.org/10.46586/tches.v2024.i4.110-132; axiomatic contracts, ISCA 2022,
+https://doi.org/10.1145/3470496.3527412; Contract Shadow Logic, ASPLOS 2025,
+https://doi.org/10.1145/3669940.3707243; Pantomime, 2026, https://doi.org/10.1145/3808340
+(all abstract). All target CPUs (pipelines, speculation); none defines a contract for a
+command-driven crypto accelerator.
+
+## E. Seam bugs (evidence that the HW/SW boundary breaks)
+
+**Park et al. 2026a** - arXiv, https://doi.org/10.48550/arxiv.2609.04058 (read). ML-DSA/ML-KEM
+HSM on FPGA: norm check outran BRAM latency (passed all KATs; seen at reject-loop iteration
+5); stale HSM_CMD survived soft reset; host waited for Verify bytes the RTL never emits; tr
+encoding mismatch (1952-B vs 3104-B pk); Verify FSM state retained; keywrap truncation on
+TLAST. Found by testing; no formal methods.
+
+**Park et al. 2026b** - arXiv, https://doi.org/10.48550/arxiv.2611.25339 (read). Simulation
+gates kill 76% of 399 netlist mutants (decaps 48-74%); missing ML-DSA reject checks, DRBG and
+key wrap sharing a hash core, zeroed ROM, no DMA output; a SymbiYosys bounded check found the
+custody collision.
+
+**Giannini et al. 2026** - ETECOM, https://doi.org/10.1109/etecom71863.2026.11811315
+(abstract). Verilator end-to-end framework for the CRYPHTOR ML-KEM/ML-DSA accelerator with
+PQClean; adapters reconcile coefficient representation, operand order, DMA packing. Testing only.
+
+**Marian (perf project, this lab)** - 4 vector-unit bugs (ackfix, fgnt/doneid, wid; upstream
+hangs in 32/1600 stress runs). Measured here by the pqc-perf-accel agent (PROPOSAL.md 14.2,
+commit f1cf82b); simulation only. HardFails, arXiv 2018, https://doi.org/10.48550/arxiv.1812.00197.
+
+## F. Verified PQC software (our side)
+
+Episode IV, TCHES 2023, https://doi.org/10.46586/tches.v2023.i3.164-193; Episode V, CRYPTO
+2024, https://doi.org/10.1007/978-3-031-68379-4_12 (abstract). Pilot (this lab,
+zhangl64/pqc-verif-agent, Gate 2 approved 12-22): CBMC proofs of the HQC KEM layer (P1) and
+memory safety (P2, P3) for HQC-1/3/5 at C level; hardware calls would sit exactly where the
+pilot stubs functions (14 replaced by contracts).
+
+## G. PQC accelerator targets (open RTL status)
+
+HQC: unified RTL, TC 2025, https://doi.org/10.1109/tc.2025.3558044; LEAP, TVLSI 2023,
+https://doi.org/10.1109/tvlsi.2023.3246923; LEAH, HOST 2026,
+https://doi.org/10.1109/host68814.2026.11604895; Ibex tightly coupled, TCSII 2026,
+https://doi.org/10.1109/tcsii.2026.3668482; PHOENIX, TCHES 2026,
+https://doi.org/10.46586/tches.v2026.i3.1228-1255; HLS, https://doi.org/10.1007/978-3-031-29689-5_4.
+Open RTL for these: UNCHECKED. ML-KEM/ML-DSA: ML-DSA-OSH, DATE 2026,
+https://doi.org/10.23919/date69613.2026.11539720 (open source per title); Adams Bridge (open,
+Caliptra), https://doi.org/10.1109/paine71115.2026.11820003; OTBN, TCHES 2026,
+https://doi.org/10.46586/tches.v2026.i2.495-519; CFNTT (open, github.com/xiang-rc/cfntt_ref).
+
+## H. Existing software seam for accelerators (checked 2026-12-22)
+
+**mlkem-native native-backend API** - github.com/pq-code-package/mlkem-native, file
+mlkem/src/native/api.h at commit 55fb700f5ad446dfe455cbc438b748540098b67e (opened). Backends
+(e.g. `mlk_ntt_native`) plug in behind CBMC `__contract__`s. The NTT contract states only
+aliasing, input bound |p|<q, output bound MLK_NTT_BOUND, and "unchanged on fallback"; it does
+NOT state that the output equals the NTT of the input (functional correctness of native
+assembly is done separately in HOL-Light). So an RTL accelerator could plug in here today,
+and CBMC would give memory safety and bounds of the whole KEM, but not functional
+correctness. A stronger shared contract (output = spec NTT) is the missing piece.

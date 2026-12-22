@@ -1,0 +1,56 @@
+# Candidate ideas after stage 1 (2026-12-22), ranked by novelty
+
+Each derives from refs/gap-table.md. Novelty claims are checked against OpenAlex, arXiv and
+ePrint only (Google Scholar blocked; see search-log). Not yet a proposal (no Gate 1).
+
+## I1. One contract, two proofs: end-to-end KEM correctness with an RTL accelerator (lead)
+- New, for whom: the first machine-checked statement that a PQC KEM running on CPU software
+  plus a dedicated accelerator is correct, for PQC implementers and HW/SW co-design teams.
+- Gap: G1, G2 (and G5 for the RTL side).
+- Closest prior work: Parfait (https://doi.org/10.1145/3694715.3695956) - end-to-end but crypto
+  on the CPU, no accelerator, no PQC; 3LA (https://doi.org/10.1145/3639051) - ILA interface for
+  ML accelerators, software side validated by simulation; Galapagos
+  (https://doi.org/10.1145/3576915.3616603) - OTBN ISA trusted, RTL not proved; FoldNTT
+  (https://doi.org/10.48550/arxiv.2609.06412) - RTL arithmetic only, no software.
+- Precise difference: one accelerator-command contract C is (a) the CBMC function contract
+  that replaces the call in the C proof (the pilot already proves HQC this way with 14
+  contracts; mlkem-native already has a contract-guarded backend slot), and (b) the property
+  the RTL is proved to refine (SymbiYosys/EBMC with k-induction, unbounded). Assume-guarantee
+  composition gives one end-to-end statement, with the interface (MMIO/handshake) in C.
+- Target: ML-KEM (mlkem-native backend slot) + an open NTT/poly accelerator (CFNTT, Adams
+  Bridge NTT, or ML-DSA-OSH poly unit); alternative HQC (pilot C) + open HQC RTL if one exists.
+- Cheapest kill experiment: (1) load the candidate RTL in Yosys and prove one command
+  (e.g. one butterfly stage or one NTT) against the contract within 1 h; if even a single
+  command is out of reach, the RTL side fails. (2) Scholar re-check once reachable.
+
+## I2. Seam-bug proofs: handshake/reset/encoding properties caught by the shared contract
+- New: formal detection of the boundary bugs that testing found in PQC accelerators
+  (Park'26a/b, Giannini'26, our 4 Marian bugs) - a benchmark plus properties.
+- Gap: G3. Closest: A-QED (https://doi.org/10.1109/dac18072.2020.9218715) - spec-free
+  consistency for accelerators, not crypto, not software; Park'26b
+  (https://doi.org/10.48550/arxiv.2611.25339) - one bounded SymbiYosys check, rest testing;
+  Marian FV (https://doi.org/10.1145/3770743.3804151) - unbounded datapath proof, scope vs
+  handshakes unchecked.
+- Kill experiment: re-inject the 4 Marian bugs and check whether the DAC'26 Marian proof
+  setup (if public) already fails on them; if yes, I2 is not new for Marian (still new for
+  KEM accelerators).
+- Can be a component of I1 (validation by known bugs) rather than a separate paper.
+
+## I3. Leakage contracts for command-driven PQC accelerators
+- New: a per-command timing-leakage contract (latency and memory trace depend only on public
+  inputs) proved on RTL and assumed by the binary CT check of the software.
+- Gap: G4. Closest: LeaVe (https://doi.org/10.1145/3576915.3623192) and Granite
+  (https://doi.org/10.48550/arxiv.2607.27480) - CPUs only; Xenon
+  (https://doi.org/10.1145/3460120.3484810) - RTL CT alone; pilot P5 - binary CT with
+  accelerator calls opaque.
+- Kill experiment: check whether an open PQC accelerator is already data-oblivious by
+  construction (then the contract is trivial) - e.g. run an RTL CT check on CFNTT.
+- Natural second step after I1 (same contract, leakage half).
+
+## I4. HLS translation validation for PQC accelerators (lowest novelty)
+- Verified HLS exists (Vericert, https://doi.org/10.1145/3485494); PQC-specific value only if
+  the target RTL is HLS-generated (HQC HLS, ePrint 2022/1425). Kept as fallback.
+
+## Decision
+I1 is the lead (highest novelty, directly reuses the pilot). I2 becomes its validation, I3 its
+second year. All three go to the advisor in the slide deck for reaction, not as Gate 1.
