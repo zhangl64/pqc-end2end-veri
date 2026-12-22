@@ -41,3 +41,117 @@ https://eprint.iacr.org/2022/1425 (abstract page opened).
 DOIs of all cited works resolved with verify_dois (Crossref/doi.org): 33 checked, 0 not
 found, 0 retracted (retraction not checked for the arXiv DOIs).
 Not done: Google Scholar, DBLP, backward/forward citation walks, full texts.
+
+## 2026-12-22 stage 1 full review (resumed by advisor)
+
+Tools: OpenAlex works search via the sci-core-lit-review helper `search_openalex` (top 8-10 hits,
+mostly from 2015), `expand_citations` for walks, arXiv via `arxiv_pdf` + pypdfium2, WebSearch/WebFetch
+for ePrint and venue pages. Raw hit lists kept in the session work folder (sweep1.json, sweep2.json,
+walks.json); the hit counts below are from those files.
+
+### Sweep 1: direct (D*) and analogous (A*) queries
+
+- D2a: "formal verification number theoretic transform hardware" (10 hits)
+- D2b: "formally verified Keccak SHA-3 hardware" (10 hits)
+- D2c: "post-quantum cryptography RTL formal verification model checking" (10 hits)
+- D2d: "verification of lattice cryptography hardware accelerator correctness" (10 hits)
+- D2e: "masking verification post-quantum hardware ML-KEM" (10 hits)
+- D2f: "Kyber hardware bug fault formal" (10 hits)
+- D3a: "hardware software co-verification accelerator formal" (10 hits)
+- D3b: "verified device driver hardware model" (10 hits)
+- D3c: "end-to-end verification system on chip software hardware" (10 hits)
+- D3d: "refinement proof hardware accelerator software interface" (10 hits)
+- D3e: "co-verification C Verilog bounded model checking" (10 hits)
+- D3f: "verification cryptographic coprocessor firmware" (10 hits)
+- D3g: "verified compilation to accelerator instruction set" (10 hits)
+- D4a: "leakage contract hardware accelerator" (10 hits)
+- D4b: "constant-time verification hardware software co-design" (10 hits)
+- D4c: "timing side channel cryptographic accelerator verification" (10 hits)
+- D4d: "information flow verification hardware crypto core" (10 hits)
+- D5a: "equivalence checking C RTL cryptographic hardware" (10 hits)
+- D5b: "high-level synthesis post-quantum cryptography verification" (10 hits)
+- D5c: "high-level synthesis security side channel constant time" (10 hits)
+- D6a: "RISC-V cryptography extension formal verification" (10 hits)
+- D6b: "vector cryptography extension verification RTL" (10 hits)
+- D6c: "verified cryptographic assembly instruction set extension" (10 hits)
+- D6d: "OpenTitan formally verified cryptographic code OTBN" (10 hits)
+- D7a: "post-quantum instruction set extension RISC-V lattice" (10 hits)
+- D7b: "hardware software codesign ML-DSA accelerator" (10 hits)
+- D7c: "HQC hardware accelerator" (10 hits)
+- D7d: "post-quantum cryptography hardware survey FPGA ASIC" (10 hits)
+- A1a: "verification machine learning accelerator software stack" (10 hits)
+- A1b: "formal software hardware interface accelerator compiler" (10 hits)
+- A2a: "zero-knowledge proof hardware accelerator verification" (10 hits)
+- A2b: "fully homomorphic encryption accelerator correctness verification" (10 hits)
+- A3a: "verified FFT hardware theorem proving" (10 hits)
+- A3b: "formal verification DSP hardware fixed point" (10 hits)
+- A4a: "assume guarantee contracts component based design cyber-physical" (10 hits)
+- A4b: "interface automata contract refinement hardware software" (10 hits)
+- A5a: "ISA specification conformance processor verification Sail" (10 hits)
+- A5b: "instruction set architecture formal specification RTL verification" (10 hits)
+- A6a: "translation validation compiler optimization verification" (10 hits)
+- A7a: "SmartNIC offload verification" (10 hits)
+- A7b: "eBPF offload hardware verification" (10 hits)
+- A8a: "transaction level model RTL equivalence SystemC verification" (10 hits)
+- A8b: "virtual prototype hardware software co-verification" (10 hits)
+- A9a: "proof-carrying hardware FPGA" (10 hits)
+- A10a: "verified storage controller firmware hardware" (10 hits)
+- A11a: "GPU kernel verification data race functional" (10 hits)
+- A12a: "differential testing hardware software co-simulation fuzzing accelerator" (10 hits)
+- A13a: "hardware fuzzing cryptographic accelerator bugs" (10 hits)
+
+### Sweep 2: targeted follow-ups (T*)
+
+- T1: "end-to-end verification post-quantum key encapsulation hardware accelerator software" (10 hits)
+- T2: "verified post-quantum cryptography accelerator driver" (10 hits)
+- T3: "A-QED accelerator quick error detection formal" (10 hits)
+- T4: "hardware firmware co-verification accelerator cycle-accurate" (10 hits)
+- T5: "verified hybrid hardware software driver" (10 hits)
+- T6: "compositional verification hardware software interface specification model checking" (10 hits)
+- T7: "ML-KEM hardware verification functional correctness RTL" (10 hits)
+- T8: "NTT accelerator bug inverse scaling hardware verification" (10 hits)
+- T9: "Keccak accelerator formal verification RTL SHA-3 core proof" (10 hits)
+- T10: "post-quantum accelerator constant-time hardware verification timing" (10 hits)
+- T11: "verified hardware software co-design security formal" (10 hits)
+- T12: "interface specification accelerator instruction level abstraction security" (10 hits)
+- T13: "OpenTitan big number accelerator verification proof correctness" (10 hits)
+- T14: "RISC-V vector cryptography Zvk verification" (8 hits)
+- T15: "Jasmin verified compiler RISC-V cryptography" (10 hits)
+- T16: "mlkem-native formal verification CBMC HOL Light" (2 hits)
+- T17: "translation validation hardware synthesis cryptographic" (10 hits)
+- T18: "Verilog C equivalence checking SMT hardware model software model" (10 hits)
+- T19: "specification mismatch hardware software integration bugs embedded security" (10 hits)
+- T20: "cross-layer verification cryptographic system hardware" (10 hits)
+
+### Citation walks (OpenAlex references = backward, cited-by = forward)
+
+- erbsen21: 32 backward, 25 forward
+- ila18: 40 backward, 25 forward
+- galapagos23: 40 backward, 6 forward
+- hwcbmc17: 17 backward, 25 forward
+- guarnieri21: 40 backward, 25 forward
+- xenon21: 40 backward, 25 forward
+- 3la24: 40 backward, 16 forward
+- aqed20: 23 backward, 19 forward
+- leave23: 40 backward, 25 forward
+- marianfv26: 28 backward, 0 forward
+- episode4: 40 backward, 25 forward
+
+### Other sources and access results (2026-12-22)
+- Google Scholar: curl from the container returns 403 (bot wall); the advisor's desktop
+  built-in browser got HTTP 429 "unusual traffic" at 23:47 UTC for the query
+  `"end-to-end" verification "post-quantum" "hardware" "software" accelerator formal`
+  (since 2020). Scholar was therefore NOT searched; the gap claim is checked against
+  OpenAlex + arXiv + ePrint only. Logged as a limitation.
+- DBLP (dblp.org) and IACR ePrint (eprint.iacr.org): proxy 403 from shell and kernel.
+  ePrint reached through WebSearch/WebFetch (abstract pages); DBLP not searched (venue
+  coverage overlaps OpenAlex).
+- arXiv full texts read (arxiv_pdf): FoldNTT 2609.06412, FireBridge 2603.25969,
+  Granite 2607.27480, Park et al. 2609.04058 and 2611.25339.
+- Read via author pages: Parfait (SOSP 2024, people.csail.mit.edu), Knox (OSDI 2022),
+  Galapagos (CCS 2023).
+- Failed full-text fetches: dl.acm.org PDFs (client error) - Marian FV (DAC 2026,
+  10.1145/3770743.3804151) unread; cic.iacr.org robots-disallowed - Trieu NTT unread.
+- WebSearch/WebFetch were used to reach ePrint abstracts, the CFNTT GitHub issues
+  (github.com/xiang-rc/cfntt_ref issues #4 and #7) and author PDFs; the exact WebSearch
+  strings were not recorded in this session (a logging gap, noted for the reviewer).
