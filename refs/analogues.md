@@ -29,7 +29,7 @@ Problem abstractions, then techniques that solve them elsewhere. Sources in refs
    hunting for accelerators and firmware. Transfers: catch ackfix/doneid-style bugs before a
    full spec exists. Applied to PQC accelerators: not found.
 7. *Mutation adequacy (Park'26b used netlist mutants)*: our pilot's mutation discipline
-   (66/66 killed) transfers to measure whether interface proofs catch seam bugs.
+   (70/70 mutants behave as expected, pilot RESULTS.md at d512e2c) transfers to measure whether interface proofs catch seam bugs.
 
 **P-d: "leakage must be specified at the boundary between two layers"**
 8. *HW/SW leakage contracts for CPUs (Guarnieri 2021; LeaVe 2023; Granite 2026)*. Transfers:
@@ -44,3 +44,34 @@ Problem abstractions, then techniques that solve them elsewhere. Sources in refs
 10. *HLS translation validation / Vericert (https://doi.org/10.1145/3485494)*: relevant if the
     target RTL comes from HLS (HQC HLS, ePrint 2022/1425). Lower priority: verified HLS is an
     active area of its own.
+
+**Added after review r1**
+11. *Cryptol + SAW (Galois; Browning and Hurd, https://www.gilith.com/papers/sharcs2012.pdf).*
+    One executable spec checked against both software (LLVM/JVM) and hardware (via
+    equivalence checking). Why it transfers: the closest existing "one spec, both sides"
+    tooling. What must change: SAW checks each side against the spec separately; it does not
+    model the driver/handshake seam or compose the two into a KEM-level statement. Applied to
+    PQC: SAW proofs of PQC software exist (not hardware composition) - not yet checked in full.
+12. *veri-titan (https://github.com/secure-foundations/veri-titan).* Dafny/Vale proofs of
+    OTBN assembly (RSA, Falcon); the OTBN ISA is trusted. Transfers as the software-on-
+    accelerator half; must change: prove the RTL against the same ISA model. Applied to PQC:
+    yes (Falcon verify), software side only.
+
+Screening outcome for the analogous queries (A* in search-log): hits outside these 12 entries
+were read as titles/abstracts and rejected as off-topic (CPS contracts beyond Benveniste,
+general SoC co-simulation, FHE offload systems without verification).
+
+**Field completion for entries 3-10 (review r1, issue 11)**
+- 3 Efeu: applied to PQC? not found.
+- 4 Casas / A-QED decomposition: must change - lattice NTT and GF(2) HQC arithmetic need
+  per-command functional specs, and A-QED consistency is not functional correctness.
+- 5 Bind the gap: applied to PQC? not found.
+- 6 A-QED / HIVE: must change - consistency checks need a functional contract added to cover
+  wrong-but-consistent results (e.g. the CFNTT 2^10 scaling bug is self-consistent).
+- 7 Mutation adequacy: must change - mutants at the seam (handshake, encoding, reset), not
+  only in datapaths; applied to PQC? Park'26b used netlist mutants (testing).
+- 9 IPR (Knox/Parfait): applied to PQC? not found.
+- 10 Verified HLS: applied to PQC? not found (HQC HLS work is not verified).
+- ZK/FHE accelerator queries (A2a/A2b), GPU kernels (A11a), storage firmware (A10a): screened
+  by title/abstract; only Casas (FHE) kept; the rest are performance papers without
+  verification.

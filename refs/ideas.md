@@ -12,16 +12,24 @@ ePrint only (Google Scholar blocked; see search-log). Not yet a proposal (no Gat
   ML accelerators, software side validated by simulation; Galapagos
   (https://doi.org/10.1145/3576915.3616603) - OTBN ISA trusted, RTL not proved; FoldNTT
   (https://doi.org/10.48550/arxiv.2609.06412) - RTL arithmetic only, no software.
+- Also close: ILA TODAES'18 (https://doi.org/10.1145/3282444, read) proves an AES accelerator
+  RTL against an ILA but leaves software out; the Adams Bridge LUBIS report proves blocks and
+  the controller FSM with no firmware link.
 - Precise difference: one accelerator-command contract C is (a) the CBMC function contract
   that replaces the call in the C proof (the pilot already proves HQC this way with 14
   contracts; mlkem-native already has a contract-guarded backend slot), and (b) the property
   the RTL is proved to refine (SymbiYosys/EBMC with k-induction, unbounded). Assume-guarantee
   composition gives one end-to-end statement, with the interface (MMIO/handshake) in C.
-- Target: ML-KEM (mlkem-native backend slot) + an open NTT/poly accelerator (CFNTT, Adams
-  Bridge NTT, or ML-DSA-OSH poly unit); alternative HQC (pilot C) + open HQC RTL if one exists.
-- Cheapest kill experiment: (1) load the candidate RTL in Yosys and prove one command
-  (e.g. one butterfly stage or one NTT) against the contract within 1 h; if even a single
-  command is out of reach, the RTL side fails. (2) Scholar re-check once reachable.
+- Target (revised after review r1): ML-KEM via the mlkem-native backend slot + Adams Bridge
+  (chipsalliance/adams-bridge, open, Apache-2.0 per its paper) NTT engine and ABR_CTRL command
+  interface; reuse its LUBIS assertion IP as block-level lemmas. CFNTT dropped (Falcon NTT, FSM
+  unreleased). Alternatives: ML-DSA-OSH poly unit; HQC (pilot C) + open HQC RTL if one exists
+  (open status unchecked).
+- Cheapest kill experiments: (1) check whether Adams Bridge parses in open tools (Yosys/
+  SymbiYosys, or sv2v first) and prove one ML-KEM NTT command against the contract within
+  1 h; if open tools cannot elaborate it, use EBMC or ask about a commercial tool. (2) Check
+  the Caliptra firmware/ABR driver repository for any existing proof. (3) Re-check novelty in
+  Google Scholar once reachable.
 
 ## I2. Seam-bug proofs: handshake/reset/encoding properties caught by the shared contract
 - New: formal detection of the boundary bugs that testing found in PQC accelerators
@@ -31,7 +39,7 @@ ePrint only (Google Scholar blocked; see search-log). Not yet a proposal (no Gat
   (https://doi.org/10.48550/arxiv.2611.25339) - one bounded SymbiYosys check, rest testing;
   Marian FV (https://doi.org/10.1145/3770743.3804151) - unbounded datapath proof, scope vs
   handshakes unchecked.
-- Kill experiment: re-inject the 4 Marian bugs and check whether the DAC'26 Marian proof
+- Kill experiment: re-inject the Marian bugs (ackfix, doneid/fgnt, wid) and check whether the DAC'26 Marian proof
   setup (if public) already fails on them; if yes, I2 is not new for Marian (still new for
   KEM accelerators).
 - Can be a component of I1 (validation by known bugs) rather than a separate paper.

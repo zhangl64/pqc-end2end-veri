@@ -3,46 +3,58 @@
 Columns: does the work prove (P) / test (T) / not cover (-) each layer for a PQC-relevant
 design. "SW" = C/assembly crypto code; "IF" = HW/SW interface (commands, handshakes, memory
 layout); "RTL" = accelerator RTL; "Comp" = SW and RTL proofs composed into one statement;
-"Leak" = timing leakage across the boundary. Sources: refs/notes.md.
+"Leak" = timing leakage across the boundary. Sources: refs/notes.md. A `*` marks an entry
+that rests on the abstract only (paper not read in full).
 
 | Work | Crypto | Accelerator? | SW | IF | RTL | Comp | Leak | Scale note |
 |---|---|---|---|---|---|---|---|---|
 | Parfait (SOSP'24) | ECDSA, hash | no (CPU only) | P | P (CPU I/O) | P (SoC) | P | P (digital timing) | 100 core-h ECDSA |
 | Knox (OSDI'22) | SHA, TOTP | SHA cores | P | P | P | P | P | no public-key (does not scale) |
-| Erbsen PLDI'21/'24 | X25519 | no | P | P (MMIO) | P (Kami CPU) | P | - | Coq, manual |
-| Granite (2026) | CT code | no | P | P (ISA contract) | P (CPU) | P | P | minimal core |
+| Erbsen PLDI'21/'24 | X25519 | no | P* | P* (MMIO) | P* (Kami CPU) | P* | - | Coq, manual |
+| Granite (2026) | CT code | no | P | P (ISA contract) | P (pipelined CPU) | P | P | |
 | Galapagos (CCS'23) | RSA, Falcon vrfy | OTBN (trusted ISA) | P (asm) | trusted | - | - | - | |
-| 3LA / ILA (TODAES'18/'24) | none (ML) | yes | T | spec | P (RTL vs ILA) | T | - | |
-| A-QED/G-QED (DAC'20/'23) | none | yes | - | - | P (bounded, consistency) | - | - | |
-| HW-CBMC (DAC'17) | none | small | P (bounded) | P (bounded) | P (bounded) | bounded | - | small designs |
-| Casas (DAC'23) | FHE NTT | yes | - | ISA spec | P | - | - | |
-| FoldNTT (2026) | ML-KEM NTT | yes | - | - | P (arith), T (transform) | - | - | full transform beyond BMC |
+| ILA (TODAES'18) | AES (case study) | yes | - | spec | P (RTL vs ILA) | - | - | HW side only, per paper |
+| ILA firmware (DAC'18) | secure boot | yes | P* (security props) | ILA models | - | P* | - | |
+| 3LA (TODAES'24) | none (ML) | yes | T* | spec | P* | T* | - | |
+| A-QED/G-QED (DAC'20/'23) | none* | yes | - | - | P* (bounded, consistency) | - | - | |
+| HW-CBMC (DAC'17) | none* | small | P* (bounded) | P* (bounded) | P* (bounded) | bounded* | - | small designs |
+| Casas (DAC'23) | FHE NTT | yes | - | ISA spec* | P* | - | - | |
+| FoldNTT (2026) | Falcon/FN-DSA NTT (q=12289) | yes | - | - | P (arith), T (transform) | - | - | full transform beyond BMC |
+| Adams Bridge LUBIS report (repo, v3.0) | ML-KEM, ML-DSA | yes (Caliptra) | - | P (ABR_CTRL/KeyVault FSM, block level) | P (19 blocks, SVA; some bounded or simulation-closed) | - | - | no whole-NTT equality, no firmware/C link |
 | Masked NTT (Iskander'26), aLEAKator | ML-KEM/ML-DSA | yes | T (aLEAKator) | - | P/T (masking) | - | P (probing) | |
-| Marian FV (DAC'26) | AES/SHA vector | Zvk unit | - | ? | P (unbounded) | - | - | scope vs handshakes UNCHECKED |
+| Marian FV (DAC'26) | AES/SHA vector | Zvk unit | - | P* (handshake invariants, per abstract) | P* (unbounded) | - | - | exact scope unchecked |
 | Leakage contracts (LeaVe etc.) | n/a | no (CPUs) | - | contract | P | partial | P | CPUs only |
 | Park'26a/b, Giannini'26 | ML-KEM/ML-DSA | yes | T | T (bugs found) | T (+1 bounded check) | T | - | testing; seam bugs |
-| Pilot (this lab) | HQC | no | P (CBMC, C) | stubs | - | - | P5 binary CT (tested sweep) | 14 contracts |
+| Pilot (this lab, pqc-verif-agent agent d512e2c) | HQC | no | P (CBMC, C) | stubs | - | - | P5 binary CT (pinned gcc proved; sweep exploratory) | 14 functions replaced by contracts |
 
-## Gaps (each with the evidence that it is open)
+## Gaps (each with the evidence that it is open; revised after review r1)
 
-G1. **No proof composes PQC software with a PQC accelerator's RTL.** End-to-end works
-(Parfait, Knox, Erbsen, Granite) have no public-key accelerator and no PQC; PQC hardware work
-(FoldNTT, masked NTT, Marian FV) proves blocks without software; PQC integration work (Park,
-Giannini) only tests. Searched: refs/search-log.md (T1, T2, D2c and walks of erbsen21, ila18,
-galapagos23, 3la24). Caveat: Google Scholar and DBLP not searched (blocked).
+G1. **No proof composes PQC software with a PQC accelerator's RTL into one statement.**
+End-to-end works (Parfait, Knox, Erbsen, Granite) have no public-key accelerator and no PQC.
+PQC hardware proofs stop at the block boundary: the Adams Bridge report proves 19 blocks and
+the controller FSM but states no link to firmware or C; FoldNTT proves arithmetic only;
+masking work checks probing security. PQC integration work (Park, Giannini, pqverify) tests.
+Caveat: Google Scholar, DBLP and Semantic Scholar were not reachable (see search-log).
 
-G2. **No formal HW/SW interface spec for a crypto accelerator that both sides are proved
-against.** ILA/3LA defines such specs for ML accelerators and validates the software side by
-simulation; Galapagos trusts the OTBN ISA. Nobody uses the same contract as (a) the software
-proof's stub and (b) the RTL's refinement target.
+G2. **No interface spec for a PQC accelerator that a software proof and an RTL proof both
+use.** Narrowed after review r1: ILA already gives interface specs for accelerators and proves
+RTL against them, including an AES accelerator, and DAC'18 co-verifies firmware security
+properties against ILA models. Open: (a) PQC/public-key arithmetic commands (NTT, point-wise
+mult, sampling) with functional specs, (b) the same contract consumed by a C-level proof of the
+KEM (the pilot's CBMC style, or mlkem-native's backend contracts, which today state bounds
+only), (c) composition into KEM-level correctness.
 
-G3. **Seam bugs are found only by testing.** Park'26a/b, Giannini'26 and our Marian bugs are
-handshake, reset, encoding and ordering bugs at the boundary, which pass KATs. A-QED-style
-consistency checks and HW-CBMC never targeted them in crypto accelerators.
+G3. **Seam bugs in PQC accelerators are mostly found by testing.** Narrowed: Adams Bridge has
+formal block-level checks of its controller/KeyVault interface, and Marian FV reportedly has
+handshake invariants. Open: the HW/SW seam itself (driver sequence, encodings, reset state,
+operand order, as in Park'26a/b and Giannini'26) is not checked against a contract on both
+sides. Whether A-QED or HW-CBMC were ever applied to crypto accelerators is judged from
+abstracts only.
 
 G4. **No leakage contract for command-driven accelerators.** HW/SW leakage contracts exist
 for CPUs (Guarnieri, LeaVe, Granite); RTL constant-time tools (Xenon) work on hardware alone;
 the pilot's binary CT check (P5) treats accelerator calls as opaque.
 
-G5. **Full NTT/transform correctness at RTL is out of reach of BMC** (FoldNTT). An unbounded
-proof (k-induction or a structured refinement to the spec) would be needed for G1 anyway.
+G5. **Whole-transform NTT correctness at RTL is not proved unboundedly**: FoldNTT says it is
+beyond BMC; the Adams Bridge report closes some NTT proofs by bound review or simulation and
+states no whole-NTT equality. An unbounded per-command refinement proof is needed for G1.

@@ -27,7 +27,8 @@ theorem; ECC (X25519) server. Left out: accelerators, PQC, leakage beyond the pr
 
 **Granite** - Lau, Erbsen, Chlipala, arXiv 2026, https://doi.org/10.48550/arxiv.2607.27480 (read).
 Verified: RTL processor satisfies an ISA leakage contract; CT software composed with it into a
-single Rocq theorem. Left out: accelerators, PQC; minimal RISC core.
+single Rocq theorem. The processor is pipelined with speculation, interrupts and I/O
+(corrected after review r1; earlier note said "minimal"). Left out: accelerators, PQC.
 
 **Galapagos** - Zhou et al., CCS 2023, https://doi.org/10.1145/3576915.3616603 (read).
 Verified: assembly crypto (RSA, Falcon verify) for OTBN, MSP430, RISC-V in Dafny/Vale. Level:
@@ -39,9 +40,15 @@ proved against hardware); KEMs.
 
 ## B. Accelerator HW/SW interface specification
 
-**ILA** - Huang et al., TODAES 2018, https://doi.org/10.1145/3282444 (abstract). Accelerator
-"instructions" as the HW/SW interface spec; RTL checked against ILA by model checking.
-Not applied to crypto KEMs. Related: ILA for firmware security, DAC 2018,
+**ILA** - Huang et al., TODAES 2018, https://doi.org/10.1145/3282444 (read, arXiv
+1801.01114v2). Accelerator "instructions" as the HW/SW interface spec; RTL checked against
+ILA with JasperGold/CBMC (some unbounded, some BMC-to-latency). Case studies include an AES
+accelerator (Fig. 1), RBM, Gaussian blur and RISC-V Rocket. The paper states its focus is
+hardware-vs-ILA verification; software co-verification is left to earlier/other work. So ILA
+already covers "interface spec for a crypto accelerator, RTL proved against it" for AES; not
+covered: public-key/PQC arithmetic, and a software proof that consumes the same spec.
+The DAC 2018 paper (below) co-verifies concurrent firmware security properties against ILA
+models on a secure-boot SoC (abstract per review r1; PDF host blocked here). Related: ILA for firmware security, DAC 2018,
 https://doi.org/10.1109/dac.2018.8465794; ILAng, TACAS 2019, https://doi.org/10.1007/978-3-030-17462-0_21;
 Generalizing the ISA to the ILA, DAC 2023, https://doi.org/10.1109/dac56929.2023.10247894;
 SoC protocol verification with ILA, TODAES 2023, https://doi.org/10.1145/3610292 (all abstract).
@@ -80,11 +87,29 @@ lattice-arithmetic accelerators; no software composition reported in the abstrac
 
 ## C. PQC hardware verification
 
-**FoldNTT** - arXiv 2026, https://doi.org/10.48550/arxiv.2609.06412 (read). Proved NTT
-arithmetic (SMT + SymbiYosys); found the CFNTT inverse bug INTT(NTT(x)) = 2^10 x, reported
-upstream (github.com/xiang-rc/cfntt_ref issue #7; released FSM file empty, issue #4). The
-composed transform is checked only by simulation ("beyond bounded model checking"). No
+**FoldNTT** - arXiv 2026, https://doi.org/10.48550/arxiv.2609.06412 (read). Scheme: Falcon /
+FN-DSA NTT (q = 12289), NOT ML-KEM (corrected after review r1). Proved NTT arithmetic (SMT +
+SymbiYosys); found the CFNTT inverse bug INTT(NTT(x)) = 2^10 x, reported upstream
+(github.com/xiang-rc/cfntt_ref issue #7). CFNTT itself is a Falcon-style N = 1024, 14-bit-q
+design whose control FSM was never released (issue #4), so it is not a usable ML-KEM target.
+The composed transform is checked only by simulation ("beyond bounded model checking"). No
 software side.
+
+**Adams Bridge formal verification report (LUBIS EDA)** - github.com/chipsalliance/adams-bridge,
+formal/ABR_v3.0_Verification_Report.md, main at ef36ef9 (read 2026-12-22; missed by the
+logged search, found by review r1). Block-level SystemVerilog-assertion proofs for 19 blocks
+(1724 assertions, 569 assumptions, >38.7k lines of assertion IP), including NTT butterflies,
+NTT control (CT/GS for ML-KEM and ML-DSA, point-wise ops), NTT_TOP, SHA3/Keccak, samplers,
+SKDECODE, and the controller ABR_CTRL incl. its KeyVault interface FSM ("no new command after
+a KV read error until zeroize", "secret not leaked to API"). Commercial flow; the report says
+some proofs stayed inconclusive and were closed by bound review, abstractions (initial-value,
+counter, signal cutting, parameter reduction) or simulation. Properties are per block (range
+checks, control sequencing, connectivity, a C/C++ reference model for the butterfly); the
+report states no whole-NTT functional equality, and no composition with the Caliptra firmware
+or any C library. Reported bugs: 0.
+
+**QANARY** - Iskander and Kirah, arXiv 2604.18717, https://doi.org/10.48550/arxiv.2604.18717
+(abstract, per review r1): masking-related checks over 30 Adams Bridge modules. Masking only.
 
 **Trieu, Formally Verified NTT** - CiC 2026, https://doi.org/10.62056/ahbn-4tw9 (abstract;
 full text blocked by robots). Rocq proof of NTT algorithms/software.
@@ -100,9 +125,9 @@ of HW blocks only. **aLEAKator** - TCHES 2026, https://doi.org/10.46586/tches.v2
 2022/849, https://eprint.iacr.org/2022/849 (abstract): arithmetic masking verification.
 
 **Marian FV** - Fahrni et al., DAC 2026, https://doi.org/10.1145/3770743.3804151 (abstract;
-ACM PDF unreadable). Unbounded proof of the Zvk vector-crypto implementation, found a spec
-flaw. UNCHECKED whether its scope covers the handshake paths where the perf project found
-4 bugs.
+ACM PDF unreadable). Unbounded proof of the Zvk vector-crypto implementation using invariants,
+found a spec flaw. Review r1 reports the abstract mentions handshake invariants; whether those
+cover the exact paths of the perf project's bugs is still unchecked (full text needed).
 
 **Data-oblivious HW / RTL constant time** - Xenon, CCS 2021, https://doi.org/10.1145/3460120.3484810;
 Deutschmann et al., TCAD 2024, https://doi.org/10.1109/tcad.2024.3374249 (abstract). RTL
@@ -122,6 +147,9 @@ command-driven crypto accelerator.
 
 ## E. Seam bugs (evidence that the HW/SW boundary breaks)
 
+Note on Park'26a/b: both describe an accelerator written largely by LLM agents, so they show
+that such seam bugs exist, not how often they occur in human-designed accelerators.
+
 **Park et al. 2026a** - arXiv, https://doi.org/10.48550/arxiv.2609.04058 (read). ML-DSA/ML-KEM
 HSM on FPGA: norm check outran BRAM latency (passed all KATs; seen at reject-loop iteration
 5); stale HSM_CMD survived soft reset; host waited for Verify bytes the RTL never emits; tr
@@ -137,9 +165,12 @@ custody collision.
 (abstract). Verilator end-to-end framework for the CRYPHTOR ML-KEM/ML-DSA accelerator with
 PQClean; adapters reconcile coefficient representation, operand order, DMA packing. Testing only.
 
-**Marian (perf project, this lab)** - 4 vector-unit bugs (ackfix, fgnt/doneid, wid; upstream
-hangs in 32/1600 stress runs). Measured here by the pqc-perf-accel agent (PROPOSAL.md 14.2,
-commit f1cf82b); simulation only. HardFails, arXiv 2018, https://doi.org/10.48550/arxiv.1812.00197.
+**Marian (perf project, this lab)** - four bug fixes in the vector unit named ackfix, doneid,
+fgnt (replaces doneid's one-line fix) and wid (pqc-perf-accel PROPOSAL.md 14.2 at commit
+f1cf82b, "pending approval" there). Caveats from that source: only the ackfix/doneid class was
+seen on unmodified upstream (hangs in 32/1600 unit stress runs); wid and fgnt were found on the
+project's own integration and confirmed on patched variants, not on unmodified upstream.
+Simulation only; measured here by another agent, not re-run for this note. HardFails, arXiv 2018, https://doi.org/10.48550/arxiv.1812.00197.
 
 ## F. Verified PQC software (our side)
 
@@ -171,3 +202,13 @@ NOT state that the output equals the NTT of the input (functional correctness of
 assembly is done separately in HOL-Light). So an RTL accelerator could plug in here today,
 and CBMC would give memory safety and bounds of the whole KEM, but not functional
 correctness. A stronger shared contract (output = spec NTT) is the missing piece.
+
+## I. Added after review r1 (2026-12-22)
+- **pqverify** - github.com/turkananation/pqverify, HEAD d8403b5 (README read): Rust golden
+  models + ACVP/KAT harness + C ABI for Verilator/cocotb co-simulation of PQC RTL. Testing,
+  not proof.
+- **ePrint 2026/1008** (https://eprint.iacr.org/2026/1008, abstract): unified Kyber/Dilithium
+  FPGA with a probabilistic fault countermeasure; "provable" is not formal verification.
+- **Adams Bridge paper** (https://doi.org/10.1109/paine71115.2026.11820003, abstract via ePrint
+  2026/256): side-channel evaluated by TVLA; abstract does not mention formal verification
+  (the repo report above does).

@@ -1,6 +1,6 @@
 # Seed papers from the 2026-12-18 light scan
 
-All read as abstract only (OpenAlex record), none in full. Re-read before relying on detail.
+Written 2026-12-18 as abstract-only. Since 2026-12-22 the read status of each paper is kept in refs/notes.md (some of these were later read in full there).
 
 ## End-to-end / integration verification
 - Erbsen et al. 2021, Integration verification across software and hardware for a simple embedded system, PLDI. https://doi.org/10.1145/3453483.3454065

@@ -155,3 +155,23 @@ walks.json); the hit counts below are from those files.
 - WebSearch/WebFetch were used to reach ePrint abstracts, the CFNTT GitHub issues
   (github.com/xiang-rc/cfntt_ref issues #4 and #7) and author PDFs; the exact WebSearch
   strings were not recorded in this session (a logging gap, noted for the reviewer).
+
+### Round 2 after review r1 (2026-12-22, ~00:00 UTC on 12-23)
+- Raw OpenAlex hit lists now committed: refs/raw/sweep1.json, sweep2.json, walks.json.
+- Screening of walks: titles of all backward/forward hits were screened against the stage
+  question; kept items are those cited in refs/notes.md; the rest were rejected as off-topic
+  (generic OS/compiler verification, ML accelerator performance, CPU microarchitecture). This
+  screening was done by title in-session and not recorded per item (logging gap).
+- Semantic Scholar API (api.semanticscholar.org) and dblp.org: proxy 403 (tried as Scholar
+  substitutes). Not searched.
+- Repository check of candidate RTL: chipsalliance/adams-bridge formal/ directory (LUBIS
+  report) read; xiang-rc/cfntt_ref README read by the reviewer.
+- WebSearch strings (recorded):
+  1. "formal verification post-quantum accelerator firmware driver composed proof ML-KEM RTL
+     software end-to-end" (extended) -> pqverify (testing), Park'26a, formosa-mlkem (software).
+  2. "eprint.iacr.org verified hardware software co-design Kyber Dilithium accelerator formal
+     proof interface" -> ePrint 2026/312 (RISQrypt), 2024/1192, 2026/1008 (not formal).
+  3. "Caliptra Adams Bridge firmware formal verification ML-DSA ML-KEM driver" -> Adams
+     Bridge spec pages, ePrint 2026/256 (Adams Bridge paper; TVLA, no formal claim).
+- ILA TODAES full text read via arXiv 1801.01114 (arXiv PDF); the DAC 2018 PDF host
+  (cs.princeton.edu) is blocked.
