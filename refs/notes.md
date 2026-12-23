@@ -288,3 +288,38 @@ HQC) proved with automated tools (CBMC, SymbiYosys) instead of a Coq-native driv
 
 ML-KEM alternatives found by web search are small personal repositories (single NTT butterflies, student coprocessors), not used. Adams Bridge stays the ML-KEM target.
 Whether the Villanova Jiafeng Xie is the advisor's collaborator is not established by these sources; the advisor should confirm.
+
+## M. Code repositories and issue trackers (checked 2026-12-23)
+Method: GitHub public search (repositories, issues, pull requests) via `gh api search/*`, ~45
+queries (logged in search-log.md round 6); GitLab project search API, 8 queries; READMEs read
+from raw.githubusercontent.com; trees listed with blobless clones. No GitHub code search.
+- pqc-assay (github.com/amarshat/pqc-assay @3cf62c2, MIT). SAW + Isabelle proofs of PQClean
+  ML-DSA-44 reference C and HQC (multipliers incl. AVX2/FFT; v5.1.0 decoders, decrypt, PKE round
+  trip, decaps). Level: source (C, LLVM). No hardware: grep for Verilog/RTL/accelerator found
+  nothing. Relevance: HQC software side (functional vect_mul spec slot). Proofs not rerun.
+- Nativity (github.com/hol-light-family/Nativity @0967b9e). HOL Light + s2n-bignum proofs that
+  AArch64, x86-64 and RV32IM builds of mlkem-native and mldsa-native v2.1.0 implement FIPS 203/204
+  (README). Level: machine code. No hardware accelerator. Relevance: ML-KEM software side.
+- Adams Bridge (chipsalliance/adams-bridge @ef36ef9). formal/ has 20+ fv_* benches (NTT
+  butterflies, ntt_ctrl CT/GS for ML-KEM and ML-DSA, ntt_top, sampler, decompress, SHA3, abr_ctrl,
+  key vault). New since our r3 note: formal/fv_abr_ctrl/model/mlkem.h, a SystemC-style model of the
+  controller's ML-KEM keygen/encaps/decaps sequence with FIPS 203 step comments, compiled into
+  induction assertions (model/mlkem_abr_ctrl.sv). Values are abstract ports; no firmware.
+  Issues/PRs with "formal": 1 issue (#247 coverage reports), PRs #279 and #319 (formal suite
+  updates). None about firmware or driver proofs.
+- Caliptra: caliptra-rtl has formal/ for ECC, SHA-256/512, HMAC, DRBG, DOE, none for ABR;
+  caliptra-sw (Rust firmware, has ML-KEM/ML-DSA drivers) has no Kani/Verus/Prusti/CBMC files and
+  no formal-verification issues or PRs. So the Adams Bridge driver is unproved.
+- HSPA (nobsessive/HSPA): no formal files. kaushal022/NTT-Polynomial-Multiplier-Coprocessor
+  (@0020c81): ML-KEM NTT coprocessor + PicoRV32 firmware; SymbiYosys proves only a BRAM
+  no-collision property (k-induction), NuSMV an address generator; firmware not proved.
+- Other hits, none composing SW and HW proofs: verity-signer (Lean-proved SPHINCS signer down to
+  RISC-V machine code; the Baochip silicon is trusted, tested only); pqverify (Rust golden model +
+  Verilator co-simulation, testing); QuantumSafe-V (simulation of caslab HQC SHAKE256 RTL);
+  LENS (ReSP-Lab; RTL check of leakage contracts for processors, relevant to I3); QANARY artifacts
+  (Lean proofs of masking composition for NTT pipelines, arXiv 2604.20793, relevant to I3);
+  pqc-formal-circuits (Lean-proved small Boolean circuits for masked ML-KEM/HQC gadgets).
+- mlkem-native issues/PRs on "accelerator": none about a hardware backend proof.
+Verdict: no repository found composing a PQC software proof with an accelerator RTL proof, or
+proving an accelerator with its driver. Labelled: searched public GitHub/GitLab metadata, not
+private repos or full code text.

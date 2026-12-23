@@ -29,7 +29,9 @@ that rests on the abstract only (paper not read in full).
 | Marian FV (DAC'26) | AES/SHA vector | Zvk unit | - | P* (handshake invariants, per abstract) | P* (unbounded) | - | - | exact scope unchecked |
 | Leakage contracts (LeaVe etc.) | n/a | no (CPUs) | - | contract | P | partial | P | CPUs only |
 | Park'26a/b, Giannini'26 | ML-KEM/ML-DSA | yes | T | T (bugs found) | T (+1 bounded check) | T | - | testing; seam bugs |
-| Pilot (this lab, pqc-verif-agent agent d512e2c) | HQC | no | P (CBMC, C) | stubs | - | - | P5 binary CT [bounded, per binary]; expected pre-fix leak not seen | 14 functions replaced by contracts |
+| Pilot (this lab, pqc-verif-agent agent d512e2c) | HQC | no | P (CBMC, C) | stubs | - | - | P5 binary CT [bounded, per binary]; expected pre-fix leak not seen | 14 functions replaced by memory-safety contracts (not functional) |
+| pqc-assay* (repo @3cf62c2, read, not rerun) | HQC, ML-DSA | no | P (SAW+Isabelle, C; HQC PKE functional given vect_mul spec) | - | - | - | - | code repo, no paper; CPU only |
+| Nativity* (repo @0967b9e, README read) | ML-KEM, ML-DSA | no | P (HOL Light, machine code) | - | - | - | - | CPU only |
 
 ## Gaps (each with the evidence that it is open; revised after review r1)
 
@@ -38,7 +40,11 @@ End-to-end works (Parfait, Knox, Erbsen, Granite) have no public-key accelerator
 PQC hardware proofs stop at the block boundary: the Adams Bridge report proves 19 blocks and
 the controller FSM but states no link to firmware or C; FoldNTT proves arithmetic only;
 masking work checks probing security. PQC integration work (Park, Giannini, pqverify) tests.
-Caveat: Google Scholar, DBLP and Semantic Scholar were not reachable (see search-log).
+Code repositories (GitHub, GitLab, issues and PRs; notes M, 2026-12-23) show the same: C and
+machine-code proofs (pqc-assay, Nativity), RTL block proofs (Adams Bridge formal/, now with a
+command-sequence model for ML-KEM), and an unproved driver (caliptra-sw), never joined.
+Caveat: Google Scholar and DBLP were not reachable, and Semantic Scholar answered 1 of 7
+queries (see search-log round 6).
 
 G2. **No interface spec for a PQC accelerator that a software proof and an RTL proof both
 use.** Narrowed after reviews r1-r3. The shared-abstraction idea itself is old:

@@ -2,13 +2,13 @@
 <p class="eyebrow">Two case studies, one method</p>
 <h2>ML-KEM and HQC, both on public hardware</h2>
 <div class="grid2">
-<div class="card"><p class="tag">Case study A · lattice</p><h3>ML-KEM</h3><p><b>Software:</b> mlkem-native, already proved with CBMC, with a contract-guarded slot for accelerators.</p><p style="margin-top:12px"><b>Hardware:</b> Adams Bridge (Caliptra, Apache-2.0, SystemVerilog): NTT engine and command controller, 1,724 existing block assertions to reuse.</p></div>
-<div class="card"><p class="tag">Case study B · code-based</p><h3>HQC</h3><p><b>Software:</b> our pilot’s HQC proofs, whose contracts already isolate the multiplier and the Reed–Muller and Reed–Solomon decoders.</p><p style="margin-top:12px"><b>Hardware:</b> HSPA sparse multiplier (MIT, VHDL, Villanova lab incl. Jiafeng Xie) and the Yale HQC design’s decoders (GPL-3.0, Verilog).</p></div>
+<div class="card"><p class="tag">Case study A · lattice</p><h3>ML-KEM</h3><p><b>Software:</b> mlkem-native (CBMC: memory safety and bounds; Nativity: its CPU machine code meets FIPS 203), with a contract-guarded slot for accelerators.</p><p style="margin-top:12px"><b>Hardware:</b> Adams Bridge (Caliptra, Apache-2.0, SystemVerilog): NTT engine and command controller, 1,724 block assertions and a new model of the ML-KEM command sequence to reuse.</p></div>
+<div class="card"><p class="tag">Case study B · code-based</p><h3>HQC</h3><p><b>Software:</b> our pilot’s HQC v5.1.1 proofs (KEM layer, memory safety), moved into this project, on top of pqc-assay’s functional PKE proofs (credited), whose multiplier spec is the accelerator slot.</p><p style="margin-top:12px"><b>Hardware:</b> HSPA sparse multiplier (MIT, VHDL; co-authored by Jiafeng Xie, our SaTC 2.0 collaborator) and the Yale HQC design’s decoders (GPL-3.0, Verilog).</p></div>
 </div>
 <div class="row" style="margin-top:36px">
 <p style="flex:1" class="small"><b>Why two:</b> different arithmetic (NTT over Z<sub>q</sub> vs GF(2) polynomials and decoders) shows the method is not tied to one scheme.</p>
 <p style="flex:1" class="small"><b>Caveats:</b> the HQC RTL follows the 2023 spec, so each block is checked against today’s HQC in month 1; GPL code is fetched by pinned commit, not copied.</p>
 </div>
 <p class="source">Adams Bridge main ef36ef9; caslab-code/pqc-hqc-hardware ef5d5d7; nobsessive/HSPA e5cf451; mlkem-native 55fb700 (all opened). Tools: CBMC; Yosys/SymbiYosys or EBMC (GHDL plugin for VHDL). Plan, not yet run.</p>
-<aside>HSPA lists Jiafeng Xie (Villanova) among its contributors; please confirm that is your collaborator. LEAH and CEDAR from the same lab have no public code, so they are not used.</aside>
+<aside>pqc-assay targets HQC v5.1.0 and SAW; month 1 checks SAW runs here and picks one release. LEAH and CEDAR have no public code, so they are not used.</aside>
 </section>

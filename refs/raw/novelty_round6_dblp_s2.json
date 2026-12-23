@@ -1,0 +1,202 @@
+{
+ "dblp": {
+  "end-to-end verification post-quantum accelerator": "Expecting value: line 1 column 1 (char 0)",
+  "formally verified Kyber hardware software": "Expecting value: line 1 column 1 (char 0)",
+  "instruction-level abstraction cryptographic accelerator firmware": "Expecting value: line 1 column 1 (char 0)",
+  "hardware software co-verification post-quantum": "Expecting value: line 1 column 1 (char 0)",
+  "verified accelerator driver composition proof": "Expecting value: line 1 column 1 (char 0)",
+  "formal verification HQC hardware": "Expecting value: line 1 column 1 (char 0)",
+  "Silver Oak Cava Bedrock2": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "s2": {
+  "end-to-end verification post-quantum accelerator": "HTTP Error 429: ",
+  "formally verified Kyber hardware software": "HTTP Error 429: ",
+  "instruction-level abstraction cryptographic accelerator firmware": "HTTP Error 429: ",
+  "hardware software co-verification post-quantum": [
+   {
+    "title": "Hardware-Software Co-Design of Post-Quantum FALCON Digital Signature Scheme with RISC-V",
+    "year": 2025,
+    "venue": "2025 IEEE 32nd International Conference on High Performance Computing, Data and Analytics Workshop (HiPCW)",
+    "doi": "10.1109/HiPCW66559.2025.00028"
+   },
+   {
+    "title": "Post-Quantum HAWK Signature Acceleration with RISC-V-Based Hardware-Software Co-Design",
+    "year": 2026,
+    "venue": "International Conference on VLSI Design",
+    "doi": "10.1109/VLSID68508.2026.00088"
+   },
+   {
+    "title": "PQNTRU: Acceleration of NTRU-Based Schemes via Customized Post-Quantum Processor",
+    "year": 2025,
+    "venue": "IEEE transactions on computers",
+    "doi": "10.1109/TC.2025.3540647"
+   },
+   {
+    "title": "Cinco de MAYO: Accelerating Post-Quantum Multivariate Quadratic Signatures with RISC-V",
+    "year": 2026,
+    "venue": "IACR Communications in Cryptology",
+    "doi": "10.62056/ab89ksa5v"
+   },
+   {
+    "title": "Parameterized Hardware Accelerators for Lattice-Based Cryptography and Their Application to the HW/SW Co-Design of qTESLA",
+    "year": 2020,
+    "venue": "IACR Cryptology ePrint Archive",
+    "doi": "10.46586/TCHES.V2020.I3.269-306"
+   },
+   {
+    "title": "XMSS and Embedded Systems - XMSS Hardware Accelerators for RISC-V",
+    "year": 2018,
+    "venue": "IACR Cryptology ePrint Archive",
+    "doi": null
+   },
+   {
+    "title": "RVCE-FAL: A RISC-V Scalar-Vector Custom Extension for Faster FALCON Digital Signature",
+    "year": 2024,
+    "venue": "Design, Automation and Test in Europe",
+    "doi": "10.23919/DATE58400.2024.10546713"
+   },
+   {
+    "title": "XMSS and Embedded Systems",
+    "year": 2019,
+    "venue": "ACM Symposium on Applied Computing",
+    "doi": "10.1007/978-3-030-38471-5_21"
+   },
+   {
+    "title": "Acceleration of Core Post-quantum Cryptography Primitive on Open-Source Silicon Platform Through Hardware/Software Co-design",
+    "year": 2024,
+    "venue": "Cryptology and Network Security",
+    "doi": "10.1007/978-981-97-8013-6_7"
+   },
+   {
+    "title": "Accelerating Post-Quantum Cryptography via LLM-Driven Hardware-Software Co-Design",
+    "year": 2026,
+    "venue": "IEEE International Symposium on Quality Electronic Design",
+    "doi": "10.1109/ISQED69900.2026.11534751"
+   },
+   {
+    "title": "P\u20105.8: Hardware\u2010Software Co\u2010Design of an Image Encryption Scheme Integrated with National Cryptography and Post\u2010Quantum Cryptography",
+    "year": 2026,
+    "venue": "SID Symposium Digest of Technical Papers",
+    "doi": "10.1002/sdtp.70003_354"
+   },
+   {
+    "title": "Scalable Hardware\u2013Software Co-Verification through Linux Driver Reuse: Methodology Validated on USB4 and xHCI Host Controllers.",
+    "year": 2026,
+    "venue": "IEEE International Symposium on Quality Electronic Design",
+    "doi": "10.1109/ISQED69900.2026.11534781"
+   },
+   {
+    "title": "FPGA-Based Bilinear Interpolation Image Scaler with Q8 Fixed-Point Arithmetic and Hardware-Software Co-Verification",
+    "year": 2026,
+    "venue": "Computers and artificial intelligence",
+    "doi": "10.70267/cai.26v3n3.239245"
+   },
+   {
+    "title": "Efficient Hardware/Software Co-Design for Post-Quantum Crypto Algorithm SIKE on ARM and RISC-V based Microcontrollers",
+    "year": 2020,
+    "venue": "2020 IEEE/ACM International Conference On Computer Aided Design (ICCAD)",
+    "doi": "10.1145/3400302.3415728"
+   },
+   {
+    "title": "Hardware-Software Co-design for Distributed Quantum Computing",
+    "year": 2025,
+    "venue": "Design Automation Conference",
+    "doi": "10.1109/DAC63849.2025.11132538"
+   },
+   {
+    "title": "Efficient Runtime Verification of Energy Properties within Hardware / Software Co-Design",
+    "year": 2025,
+    "venue": "IEEE Aerospace Conference",
+    "doi": "10.1109/AERO63441.2025.11068422"
+   },
+   {
+    "title": "Accelerating ALTEQ With Hardware\u2013Software Co-Design on FPGA",
+    "year": 2025,
+    "venue": "IEEE Access",
+    "doi": "10.1109/ACCESS.2025.3639247"
+   },
+   {
+    "title": "Optimized Hardware-Software Co-Design for Kyber and Dilithium on RISC-V SoC FPGA",
+    "year": 2024,
+    "venue": "IACR Trans. Cryptogr. Hardw. Embed. Syst.",
+    "doi": "10.46586/tches.v2024.i3.99-135"
+   },
+   {
+    "title": "Implementation and Benchmarking of Round 2 Candidates in the NIST Post-Quantum Cryptography Standardization Process Using Hardware and Software/Hardware Co-design Approaches",
+    "year": 2020,
+    "venue": "IACR Cryptology ePrint Archive",
+    "doi": null
+   },
+   {
+    "title": "An Efficient Hardware/Software Co-Design for FALCON on Low-End Embedded Systems",
+    "year": 2024,
+    "venue": "IEEE Access",
+    "doi": "10.1109/ACCESS.2024.3387489"
+   },
+   {
+    "title": "Safety assurance of an industrial robotic control system using hardware/software co-verification",
+    "year": 2021,
+    "venue": "Science of Computer Programming",
+    "doi": "10.1016/j.scico.2021.102766"
+   },
+   {
+    "title": "Design of a Lightweight Fast Fourier Transformation for FALCON using Hardware-Software Co-Design",
+    "year": 2024,
+    "venue": "ACM Great Lakes Symposium on VLSI",
+    "doi": "10.1145/3649476.3660370"
+   },
+   {
+    "title": "2L-3W: 2-Level 3-Way Hardware\u2013Software Co-verification for the Mapping of Convolutional Neural Network (CNN) onto FPGA Boards",
+    "year": 2021,
+    "venue": "SN Computer Science",
+    "doi": "10.1007/s42979-021-00954-5"
+   },
+   {
+    "title": "Performance analysis and deployment considerations of post-quantum cryptography for consumer Electronics",
+    "year": 2025,
+    "venue": "Scientific Reports",
+    "doi": "10.1038/s41598-026-62968-4"
+   },
+   {
+    "title": "Structural Dependency Analysis for Masked NTT Hardware: Scalable Pre-Silicon Verification of Post-Quantum Cryptographic Accelerators",
+    "year": 2026,
+    "venue": "arXiv.org",
+    "doi": "10.5281/zenodo.19625392"
+   },
+   {
+    "title": "Hardware/Software Co-Design of a Multi-Mode CRYSTALS-Kyber Accelerator for Quantum-Secure Internet-of-Things Systems",
+    "year": 2024,
+    "venue": "International Conference on Autonomic and Trusted Computing",
+    "doi": "10.1109/ATC63255.2024.10908296"
+   },
+   {
+    "title": "Hardware/Software Co-verification Using Path-based Symbolic Execution",
+    "year": 2020,
+    "venue": "arXiv.org",
+    "doi": "10.48550/arXiv.2001.01324"
+   },
+   {
+    "title": "Hardware-Software Co-Optimized 1.25-GHz Integrated QKD System Using Pre-Emphasis and Temporal Filtering",
+    "year": 2026,
+    "venue": "Quantum 2.0 Conference and Exhibition",
+    "doi": "10.1364/quantum.2026.qth3a.33"
+   },
+   {
+    "title": "Error Detection Architectures for Hardware/Software Co-Design Approaches of Number-Theoretic Transform",
+    "year": 2023,
+    "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+    "doi": "10.1109/TCAD.2022.3218614"
+   },
+   {
+    "title": "FrodoKEM Hardware Implementation for Post-Quantum Cryptography",
+    "year": 2025,
+    "venue": "IEEE Latin America Transactions",
+    "doi": "10.1109/TLA.2025.11150633"
+   }
+  ],
+  "verified accelerator driver composition proof": "HTTP Error 429: ",
+  "formal verification HQC hardware": "HTTP Error 429: ",
+  "Silver Oak Cava Bedrock2": []
+ },
+ "dblp_note": "dblp.org answers HTTP 202 with an anti-bot page (\"Making sure you are not a bot\") to API requests; not bypassed"
+}

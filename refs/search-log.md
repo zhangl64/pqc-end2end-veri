@@ -221,3 +221,31 @@ walks.json); the hit counts below are from those files.
   "no rule or network setting allows this host". Not searched; hosts to allow: dblp.org,
   api.semanticscholar.org.
 - Google Scholar: not attempted again (bot check; no workaround by policy). Still unchecked.
+
+## Round 6, 2026-12-23 (DBLP, Semantic Scholar, code repositories)
+- DBLP (dblp.org/search/publ/api, host allowed by advisor): every request answers HTTP 202 with
+  an anti-bot page ("Making sure you're not a bot"). Not bypassed. 0 queries run.
+- Semantic Scholar graph API: 7 queries, retried with 8-32 s backoff; 5 got HTTP 429 every time.
+  Ran: "hardware software co-verification post-quantum" (30 hits, no composed PQC SW+HW proof),
+  "Silver Oak Cava Bedrock2" (0 hits). Raw: refs/raw/novelty_round6_dblp_s2.json.
+- GitHub repository search (`gh api search/repositories`), queries: post-quantum formal
+  verification hardware accelerator; kyber rtl formal verification; ml-kem verilog formal;
+  adams-bridge formal; pqc accelerator driver verification; dilithium rtl formal verification;
+  hqc hardware formal; kyber sva assertions; mlkem symbiyosys; ntt rtl formal proof; kyber formal
+  verification; dilithium formal verification; ml-kem formal verification; post-quantum hardware
+  verification; pqc hardware software co-verification; caliptra formal; adams bridge; kyber
+  accelerator; hqc accelerator; silver oak cava; instruction level abstraction accelerator;
+  hardware software contract verification; ntt hardware verification; ml-dsa hardware formal;
+  cryptographic accelerator driver verified; hardware software co-verification; firmware rtl
+  co-verification; end-to-end verification accelerator; verified driver accelerator; OpenNTT;
+  rtl formal ml-kem; hqc rtl; ntt sva formal; kyber rtl verification; ml-kem rtl.
+- GitHub issue + PR search (is:issue / is:pull-request): repo:chipsalliance/adams-bridge formal;
+  repo:chipsalliance/caliptra-sw formal; repo:pq-code-package/mlkem-native accelerator;
+  post-quantum accelerator formal verification; kyber hardware formal verification; hqc hardware
+  formal.
+- GitLab project search (api/v4/projects?search=): post-quantum verification; kyber verilog; hqc
+  hardware; pqc formal; kyber formal; ml-kem hardware; dilithium hardware; pqc accelerator.
+- Repos opened (README and/or tree): pqc-assay, Nativity, adams-bridge, caliptra-sw, caliptra-rtl,
+  caliptra-mcu-sw, HSPA, kaushal022 NTT coprocessor, verity-signer, pqverify, QuantumSafe-V,
+  LENS, QANARY, pqc-formal-circuits, acctendangc NTT accelerator, vyges-ip/adams-bridge, PKA_PQC_IP.
+- Result: no composed SW+HW PQC proof and no accelerator+driver proof found (refs/notes.md M).

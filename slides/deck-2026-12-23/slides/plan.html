@@ -2,8 +2,8 @@
 <p class="eyebrow">Detailed plan</p>
 <h2>Kill experiments first, fallback rule fixed in advance</h2>
 <div class="grid3">
-<div class="card"><p class="tag">Month 1 · kill experiments</p><p><b>K1</b> Open tools elaborate Adams Bridge and prove one ML-KEM NTT command against its contract, unbounded, in under 1 hour.</p><p style="margin-top:12px"><b>K1′</b> Same for one HQC block (HSPA multiplier) after checking it against today’s HQC.</p><p style="margin-top:12px"><b>K2</b> No existing proof in the Caliptra firmware or driver code.</p></div>
-<div class="card"><p class="tag">Months 2–11 · build</p><p>Write contracts for NTT, inverse NTT, point-wise multiply (A) and sparse multiply, RM and RS decode (B). Put them into the CBMC proofs. Prove each block on RTL by k-induction. Compose. Re-inject known seam bugs; each must break a proof.</p></div>
+<div class="card"><p class="tag">Month 1 · kill experiments</p><p><b>K1</b> Open tools elaborate Adams Bridge and prove one ML-KEM NTT command against its contract, unbounded, in under 1 hour.</p><p style="margin-top:12px"><b>K1′</b> Same for one HQC block (HSPA multiplier) after checking it against today’s HQC.</p><p style="margin-top:12px"><b>K2</b> Checked 12-23: no proof in the Caliptra firmware or driver code. New K3: SAW runs here, so pqc-assay’s HQC proofs can be reused.</p></div>
+<div class="card"><p class="tag">Months 2–11 · build</p><p>Write contracts for NTT, inverse NTT, point-wise multiply (A) and sparse multiply, RM and RS decode (B). Put them into the C proofs (CBMC; SAW for HQC’s PKE). Prove each block on RTL by k-induction. Compose. Re-inject known seam bugs; each must break a proof.</p></div>
 <div class="card"><p class="tag">Success, failure, fallback</p><p><b>Success:</b> unbounded proofs of ≥ 3 commands per case study and a composed KEM statement, every assumption logged.</p><p style="margin-top:12px"><b>Fallback:</b> K1 or decision D (month 5: one command refined and used in the C proof) fails → HQC only.</p></div>
 </div>
 <div class="row" style="margin-top:32px">

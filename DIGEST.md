@@ -32,11 +32,18 @@ VHDL; Yale pqc-hqc-hardware RM/RS decoders, GPL-3.0, Verilog). Fallback rule fix
 refs/ideas.md: if K1 (month 1) or decision D (month 5) fails for ML-KEM, HQC only. Plan now
 15 months (estimated). Round-5 novelty searches (OpenAlex + web): still no composed PQC proof.
 
+**Update 2026-12-23 (code-repository novelty check).** ~45 GitHub repo/issue/PR searches,
+8 GitLab searches, 17 repos opened (refs/notes.md M). No composed SW+RTL PQC proof and no
+accelerator-plus-driver proof found, so G1 stands against papers and code. DBLP shows a bot
+wall even with the host allowed; Semantic Scholar answered 1 of 7 queries (429). Decisions
+folded in: the pilot's HQC proofs are case study B's software side, built on pqc-assay's
+functional PKE proofs with credit (our 14 contracts are memory safety only; the earlier
+"already proves HQC this way" line was wrong and is corrected); HSPA is first-choice HQC RTL
+(Jiafeng Xie confirmed as collaborator). Adams Bridge now has a model of its ML-KEM command
+sequence, useful as contract C's interface. New month-1 check K3: SAW installs here.
+
 **Need from advisor**
-1. Allow dblp.org and api.semanticscholar.org in the environment; Google Scholar still
-   needs three manual queries: "end-to-end verification post-quantum accelerator",
-   "formally verified Kyber hardware software", "instruction-level abstraction
-   cryptographic accelerator firmware".
-2. Confirm whether HSPA's Jiafeng Xie (Villanova) is your collaborator (plan does not depend
-   on it).
-3. Say when to start (project stays PAUSED).
+1. Google Scholar (and DBLP, which also blocks bots) need three manual queries:
+   "end-to-end verification post-quantum accelerator", "formally verified Kyber hardware
+   software", "instruction-level abstraction cryptographic accelerator firmware".
+2. Say when to start (project stays PAUSED).

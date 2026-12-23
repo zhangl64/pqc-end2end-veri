@@ -27,8 +27,10 @@ ePrint only (Google Scholar blocked; see search-log). Not yet a proposal (no Gat
   RTL against an ILA but leaves software out; the Adams Bridge LUBIS report proves blocks and
   the controller FSM with no firmware link.
 - Precise difference: one accelerator-command contract C is (a) the CBMC function contract
-  that replaces the call in the C proof (the pilot already proves HQC this way with 14
-  contracts; mlkem-native already has a contract-guarded backend slot), and (b) the property
+  that replaces the call in the C proof (correction 12-23: the pilot's 14 HQC contracts are
+  memory-safety contracts only, so its vect_mul contract does not say the output is the product;
+  the functional slot exists in pqc-assay's SAW proofs, see Revision 2; mlkem-native already has a
+  contract-guarded backend slot, bounds only), and (b) the property
   the RTL is proved to refine (SymbiYosys/EBMC with k-induction, unbounded). Assume-guarantee
   composition gives one end-to-end statement, with the interface (MMIO/handshake) in C.
 - Target (revised after review r1): ML-KEM via the mlkem-native backend slot + Adams Bridge
@@ -88,3 +90,34 @@ not supportive for our proposed method, HQC would be good enough"; use public de
   by end of month 5 at least one command is refined on RTL and its contract is used in the
   mlkem-native CBMC proof. If K1 or D fails, case study A stops and HQC becomes the only case
   study from the next month; the remaining months move to B.
+
+## Revision 2, 2026-12-23 (code-repository novelty check; advisor decisions)
+Advisor (12-23, via coordinator): the pilot's HQC proofs move into this project as case study
+B's software side (no separate HQC paper); Jiafeng Xie (Villanova), a contributor to HSPA, is the
+advisor's SaTC 2.0 collaborator. Handoff: /mnt/project-files/pqc-verif-agent/hqc-to-end2end-2026-12-23.md.
+- Code-repository check (refs/notes.md section M, refs/search-log.md round 6): no repository
+  found that composes a PQC software proof with a proof of PQC accelerator RTL, nor one that
+  proves an accelerator together with its driver or firmware. G1 stands, now checked against
+  papers and code. Still unchecked: Google Scholar, DBLP (bot wall), most Semantic Scholar queries.
+- Software side, ML-KEM: Nativity (HOL Light) proves mlkem-native v2.1.0 machine code for the
+  API functions against FIPS 203; Apple corecrypto (SAW) proves its own ML-KEM C. Both are
+  CPU-only. They raise the bar: case study A's software proof should reuse mlkem-native's CBMC
+  contracts and say that functional correctness of the software parts is Nativity's, not ours.
+- Software side, HQC: functional chain = pqc-assay (SAW+Isabelle, v5.1.0: PKE keygen/encrypt/
+  decrypt given a functional vect_mul spec, and vect_mul = product mod x^n-1) + pilot (CBMC,
+  v5.1.1: KEM keygen/encaps/decaps vs spec v5.1 with PKE abstract; whole-KEM memory safety).
+  pqc-assay's `vect_mul_spec` is exactly the slot the accelerator contract fills. Plan: build on
+  pqc-assay with credit (handoff choice 1), after checking that SAW can be installed (downloads
+  blocked in the cloud container) and fixing one release (v5.1.0 vs v5.1.1; gf2x.c identical).
+  Fallback: add a functional vect_mul contract in CBMC ourselves (choice 2).
+- Hardware side, HQC: HSPA (MIT) is the first choice for the multiplier; the license and
+  round-5 parameter fit are checked in month 1. caslab RM/RS decoders stay optional (GPL-3.0).
+- Hardware side, ML-KEM: Adams Bridge (main ef36ef9) now has a SystemC-style model of the
+  ML-KEM controller sequence (formal/fv_abr_ctrl/model/mlkem.h, 1092 lines, comments cite
+  FIPS 203 steps) from which ~10.6k lines of induction assertions are generated. It models the
+  order of commands and addresses, not the values, and has no firmware link. Use: it is a
+  ready-made command-level interface for contract C, which narrows case study A's
+  RTL work; it does not close G1.
+- Novelty claim, restated: first proof that joins a PQC scheme's software proof and its
+  accelerator's RTL proof through one shared functional contract, with the driver/MMIO code in
+  the proof. The C proofs and the RTL block proofs are building blocks, credited, not claims.
