@@ -10,6 +10,10 @@ ePrint only (Google Scholar blocked; see search-log). Not yet a proposal (no Gat
   multiply, sampling) and that one specification is both the C proof's assumption and the RTL
   proof's obligation. "First" holds only against OpenAlex, arXiv, ePrint and web search;
   Google Scholar and DBLP were not reachable.
+- Closest composed proof: Silver Oak (github.com/project-oak/silveroak, cccfdb4): Coq theorem
+  that a RISC-V driver plus a Cava-generated SHA-256 circuit computes SHA-256 (hardware lemmas
+  partly Admitted). We differ in: PQC arithmetic vs FIPS 203, existing SystemVerilog RTL,
+  existing C library with automated tools.
 - Not new (credit): the shared HW/SW abstraction idea (Subramanyan et al. FMCAD'15/TCAD'17,
   https://doi.org/10.1109/FMCAD.2015.7542266, ILA TODAES'18) for AES/SHA accelerators; separate
   software and accelerator proofs in industry (Apple corecrypto, ECC accelerator).
@@ -28,7 +32,7 @@ ePrint only (Google Scholar blocked; see search-log). Not yet a proposal (no Gat
   the RTL is proved to refine (SymbiYosys/EBMC with k-induction, unbounded). Assume-guarantee
   composition gives one end-to-end statement, with the interface (MMIO/handshake) in C.
 - Target (revised after review r1): ML-KEM via the mlkem-native backend slot + Adams Bridge
-  (chipsalliance/adams-bridge, open, Apache-2.0 per its paper) NTT engine and ABR_CTRL command
+  (chipsalliance/adams-bridge, open, Apache-2.0 per its LICENSE file) NTT engine and ABR_CTRL command
   interface; reuse its LUBIS assertion IP as block-level lemmas. CFNTT dropped (Falcon NTT, FSM
   unreleased). Alternatives: ML-DSA-OSH poly unit; HQC (pilot C) + open HQC RTL if one exists
   (open status unchecked).

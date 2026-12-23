@@ -1,7 +1,7 @@
 status: ACTIVE (literature stage only; advisor 2026-12-22)
 stage: 1-LITERATURE
 gate: NONE
-review: 1-LITERATURE r2 revise (answered); r3 next
+review: 1-LITERATURE r3 revise (all answered; 3 rounds, open items in DIGEST)
 
 ## Scope of this resume (advisor, 2026-12-22)
 Do stage 1 LITERATURE to the commons RULES standard, including the independent review,

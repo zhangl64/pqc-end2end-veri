@@ -246,3 +246,33 @@ verification by title; not read; not formal per its record title. Kept as contex
 
 **Erbsen PLDI 2024 correction**: per its abstract the server is specified down to machine code;
 the Kami processor layer belongs to the 2021 paper.
+
+## K. Added after review r3 (2026-12-23)
+
+**Silver Oak** - Google Research, github.com/project-oak/silveroak, HEAD cccfdb4 (repo read;
+workshop talk at PLARCH @ PLDI 2023 per the reviewer, no DOI). Coq: hardware written in Cava
+(Coq EDSL, extracted to SystemVerilog) for OpenTitan peripherals (AES, HMAC/SHA-256), plus
+Bedrock2 drivers compiled to RISC-V. `silveroak-opentitan/hmac/end2end/Sha256ToCava.v` states
+`sha256_end2end_correct`: running the RISC-V driver binary on a machine whose device is the
+Cava HMAC circuit yields the SHA-256 digest. In the same folder, the hardware-side invariant
+and output-correctness lemmas end in `Admitted` (Bedrock2StateMachineToCavaHmac.v lines 54,
+206, 213, 219; CavaHmacDevice.v line 56), and the AES driver proof admits its AES spec
+instance (firmware/Aes/AesToRiscV.v line 135). So: the closest prior work to "one spec, two
+proofs, composed" (symmetric crypto, unfinished in the public repo). Differences for us:
+PQC public-key arithmetic against FIPS 203; existing human-written SystemVerilog (Adams
+Bridge) instead of RTL generated from a Coq EDSL; an existing C library (mlkem-native, pilot
+HQC) proved with automated tools (CBMC, SymbiYosys) instead of a Coq-native driver.
+
+**Corrections from r3**
+- Subramanyan FMCAD'15/TCAD'17: firmware verification is stated as enabled, not done; the
+  firmware analysis is DATE'16. Bug counts differ by source (8 in the ILA TODAES summary for
+  8051+SHA; 14 and 15 per the FMCAD/TCAD abstracts per the reviewer); both kept as reported.
+- ILA TODAES AES case study models round-level encryption as an uninterpreted function: no
+  functional AES correctness at that level (supports the functional-arithmetic gap).
+- Apple corecrypto is a vendor blog (not peer reviewed); its stated caveats: the compiler is
+  trusted, and some ML-DSA message sizes are covered only by testing.
+- Rinne 2026: title contains "Verification"; full text not reachable (trepo.tuni.fi 403), so
+  whether it is formal is unknown.
+- Recent verified ML-KEM software to note (software only, abstract-level, per the reviewer):
+  ePrint 2025/1607, https://eprint.iacr.org/2025/1607; ePrint 2026/1624,
+  https://eprint.iacr.org/2026/1624. Not opened by me; context only.

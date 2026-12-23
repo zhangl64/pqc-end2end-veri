@@ -12,7 +12,8 @@ that rests on the abstract only (paper not read in full).
 | Knox (OSDI'22) | SHA, TOTP | SHA cores | P | P | P | P | P | no public-key (does not scale) |
 | Erbsen PLDI'21 | simple embedded app | no | P* | P* (MMIO) | P* (Kami CPU) | P* | - | Coq, manual |
 | Erbsen PLDI'24 (crypto server) | X25519 | no | P* | P* (MMIO) | - (machine code) | P* | - | |
-| Subramanyan FMCAD'15/TCAD'17 (ILA synthesis) | AES, SHA accelerators | yes | P* (firmware via abstraction) | ILA | P* (RTL vs ILA, bugs found) | partial* | - | 8051 SoC |
+| Silver Oak (Google, repo cccfdb4) | SHA-256/HMAC, AES (OpenTitan) | yes | P (Bedrock2 driver) | P | P (Cava-generated RTL) | P, with Admitted HW lemmas | - | Coq; RTL generated, not existing |
+| Subramanyan FMCAD'15/TCAD'17 (ILA synthesis) | AES, SHA accelerators | yes | enabled* (done in DATE'16) | ILA | P* (RTL vs ILA, bugs found) | partial* | - | 8051 SoC |
 | Apple corecrypto (2026 blog) | ML-KEM, ML-DSA; PKA = ECC | PKA (ECC) | P (C, asm vs FIPS) | - | P (PKA, Isabelle) | not stated | - | separate proofs |
 | Granite (2026) | CT code | no | P | P (ISA contract) | P (pipelined CPU) | P | P | |
 | Galapagos (CCS'23) | RSA, Falcon vrfy | OTBN (trusted ISA) | P (asm) | trusted | - | - | - | |
@@ -40,9 +41,10 @@ masking work checks probing security. PQC integration work (Park, Giannini, pqve
 Caveat: Google Scholar, DBLP and Semantic Scholar were not reachable (see search-log).
 
 G2. **No interface spec for a PQC accelerator that a software proof and an RTL proof both
-use.** Narrowed after reviews r1 and r2. The shared-abstraction idea itself is old:
-Subramanyan et al. (FMCAD'15, TCAD'17) build ILAs for SoCs with AES/SHA accelerators to verify
-both firmware and RTL. Narrowed after review r1: ILA already gives interface specs for accelerators and proves
+use.** Narrowed after reviews r1-r3. The shared-abstraction idea itself is old:
+Subramanyan et al. (FMCAD'15, TCAD'17) build ILAs for SoCs with AES/SHA accelerators so both
+firmware and RTL can be verified, and Silver Oak composes a Coq driver proof with a Coq-
+generated SHA-256 circuit (some hardware lemmas still admitted). ILA already gives interface specs for accelerators and proves
 RTL against them, including an AES accelerator, and DAC'18 co-verifies firmware security
 properties against ILA models. Open: (a) PQC/public-key arithmetic commands (NTT, point-wise
 mult, sampling) with functional specs, (b) the same contract consumed by a C-level functional-correctness proof of the

@@ -23,7 +23,7 @@ the project returns to PAUSED (no experiments, no Gate 1).
 
 **Decisions I made:** I1 lead with Adams Bridge as target (open, Apache-2.0, ML-KEM mode).
 
-**Review status:** 1-LITERATURE r1 revise (answered), r2 revise (answered), r3 pending.
+**Review status:** 1-LITERATURE r1, r2, r3 all REVISE, every issue answered (reviews/1-LITERATURE-2026-12-22-r3.md). Three rounds without a pass, so per the rules the stage closes with the items below for you.
 
 **Need from advisor**
 1. Google Scholar, DBLP and Semantic Scholar could not be searched (Scholar blocks automated
@@ -32,4 +32,5 @@ the project returns to PAUSED (no experiments, no Gate 1).
    queries by hand: "end-to-end verification post-quantum accelerator", "formally verified
    Kyber hardware software", "instruction-level abstraction cryptographic accelerator
    firmware". Until then the novelty claim is labelled "not checked in Scholar".
-2. Collaborator RTL (Jiafeng's): still unknown whether it can be used; plan assumes open RTL.
+2. Open review items: the reviewer found two close works my searches missed (2015-17 ILA work; Google's Silver Oak, a Coq proof of a SHA-256 driver plus circuit). Both are now credited and the claim is narrowed, but this shows OpenAlex-only search misses workshop/repo work. One deferred analogue (Rosemeyer 2025, binary checked against Ibex RTL).
+3. Collaborator RTL (Jiafeng's): still unknown whether it can be used; plan assumes open RTL.

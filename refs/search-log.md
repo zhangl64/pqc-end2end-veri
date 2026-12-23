@@ -191,3 +191,14 @@ walks.json); the hit counts below are from those files.
   (via the reviewer), High-Assurance PQ Key Exchange thesis (Quaresma 2026, Jasmin software
   only, https://hdl.handle.net/2066/335833), HW/SW co-verification of Rust designs (ISVLSI'25,
   no crypto by title), Formal firmware verification of a VM-level TEE (HOST'26, no PQC by title).
+
+### Round 4 after review r3 (2026-12-23 UTC)
+- Silver Oak found by the reviewer (workshop talk + repo, no DOI; absent from every OpenAlex
+  hit list): evidence that OpenAlex-only coverage misses non-DOI work; strengthens the
+  Scholar/DBLP request in DIGEST.md. Repo cloned (cccfdb4) and the end-to-end folder read.
+- Round-3 screening scope: forward lists screened by keyword (above); backward lists of the
+  13 seeds screened by title only for pre-2020 PQC/accelerator verification; near-misses
+  kept: HW/SW Formal Co-Verification of Rust-based Designs (ISVLSI 2025,
+  https://doi.org/10.1109/isvlsi65124.2025.11130337), Formal Firmware Verification of an
+  At-Scale VM-level TEE (HOST 2026, https://doi.org/10.1109/host68814.2026.11604884); both
+  without crypto accelerators by title.
