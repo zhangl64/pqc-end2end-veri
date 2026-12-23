@@ -4,8 +4,15 @@ Each derives from refs/gap-table.md. Novelty claims are checked against OpenAlex
 ePrint only (Google Scholar blocked; see search-log). Not yet a proposal (no Gate 1).
 
 ## I1. One contract, two proofs: end-to-end KEM correctness with an RTL accelerator (lead)
-- New, for whom: the first machine-checked statement that a PQC KEM running on CPU software
-  plus a dedicated accelerator is correct, for PQC implementers and HW/SW co-design teams.
+- New, for whom (rewritten after review r2): for PQC implementers and HW/SW co-design teams,
+  a single composed theorem that a PQC KEM split between C software and an RTL accelerator
+  computes FIPS 203, where each accelerator command is specified functionally (NTT, point-wise
+  multiply, sampling) and that one specification is both the C proof's assumption and the RTL
+  proof's obligation. "First" holds only against OpenAlex, arXiv, ePrint and web search;
+  Google Scholar and DBLP were not reachable.
+- Not new (credit): the shared HW/SW abstraction idea (Subramanyan et al. FMCAD'15/TCAD'17,
+  https://doi.org/10.1109/FMCAD.2015.7542266, ILA TODAES'18) for AES/SHA accelerators; separate
+  software and accelerator proofs in industry (Apple corecrypto, ECC accelerator).
 - Gap: G1, G2 (and G5 for the RTL side).
 - Closest prior work: Parfait (https://doi.org/10.1145/3694715.3695956) - end-to-end but crypto
   on the CPU, no accelerator, no PQC; 3LA (https://doi.org/10.1145/3639051) - ILA interface for
@@ -38,7 +45,7 @@ ePrint only (Google Scholar blocked; see search-log). Not yet a proposal (no Gat
   consistency for accelerators, not crypto, not software; Park'26b
   (https://doi.org/10.48550/arxiv.2611.25339) - one bounded SymbiYosys check, rest testing;
   Marian FV (https://doi.org/10.1145/3770743.3804151) - unbounded datapath proof, scope vs
-  handshakes unchecked.
+  handshakes reported in its abstract (exact scope unchecked).
 - Kill experiment: re-inject the Marian bugs (ackfix, doneid/fgnt, wid) and check whether the DAC'26 Marian proof
   setup (if public) already fails on them; if yes, I2 is not new for Marian (still new for
   KEM accelerators).
@@ -52,7 +59,7 @@ ePrint only (Google Scholar blocked; see search-log). Not yet a proposal (no Gat
   (https://doi.org/10.1145/3460120.3484810) - RTL CT alone; pilot P5 - binary CT with
   accelerator calls opaque.
 - Kill experiment: check whether an open PQC accelerator is already data-oblivious by
-  construction (then the contract is trivial) - e.g. run an RTL CT check on CFNTT.
+  construction (then the contract is trivial) - e.g. run an RTL CT check on the Adams Bridge ML-KEM NTT engine.
 - Natural second step after I1 (same contract, leakage half).
 
 ## I4. HLS translation validation for PQC accelerators (lowest novelty)

@@ -175,3 +175,19 @@ walks.json); the hit counts below are from those files.
      Bridge spec pages, ePrint 2026/256 (Adams Bridge paper; TVLA, no formal claim).
 - ILA TODAES full text read via arXiv 1801.01114 (arXiv PDF); the DAC 2018 PDF host
   (cs.princeton.edu) is blocked.
+
+### Round 3 after review r2 (2026-12-23 UTC)
+- Disclosure: the first-round walks (refs/raw/walks.json) were capped at 40 backward and 25
+  forward hits per paper, sorted by citation count. This cap was not logged before and is how
+  the ILA predecessors were missed.
+- Uncapped walks (OpenAlex referenced_works + filter cites:, all pages) for 13 papers: Parfait,
+  FoldNTT, Casas, ILA-firmware DAC'18, ILA TCAD'17, ILA FMCAD'15, ILA TODAES'18, 3LA, Erbsen
+  21/24, Galapagos, HW-CBMC, A-QED. Raw: refs/raw/walks2_uncapped.json. Knox has no DOI in
+  OpenAlex and was not walked.
+- Screening: forward hits filtered by title keywords (quantum, kyber, ML-KEM/DSA, lattice,
+  NTT, HQC, Falcon, crypt, accelerat, firmware, co-verif, HW/SW, end-to-end, leakage); 60
+  matches read by title, abstracts opened where unclear. No composed software+RTL proof for
+  a PQC scheme found. New items noted: Subramanyan FMCAD'15/TCAD'17, DATE'16, Apple corecrypto
+  (via the reviewer), High-Assurance PQ Key Exchange thesis (Quaresma 2026, Jasmin software
+  only, https://hdl.handle.net/2066/335833), HW/SW co-verification of Rust designs (ISVLSI'25,
+  no crypto by title), Formal firmware verification of a VM-level TEE (HOST'26, no PQC by title).

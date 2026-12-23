@@ -10,7 +10,10 @@ that rests on the abstract only (paper not read in full).
 |---|---|---|---|---|---|---|---|---|
 | Parfait (SOSP'24) | ECDSA, hash | no (CPU only) | P | P (CPU I/O) | P (SoC) | P | P (digital timing) | 100 core-h ECDSA |
 | Knox (OSDI'22) | SHA, TOTP | SHA cores | P | P | P | P | P | no public-key (does not scale) |
-| Erbsen PLDI'21/'24 | X25519 | no | P* | P* (MMIO) | P* (Kami CPU) | P* | - | Coq, manual |
+| Erbsen PLDI'21 | simple embedded app | no | P* | P* (MMIO) | P* (Kami CPU) | P* | - | Coq, manual |
+| Erbsen PLDI'24 (crypto server) | X25519 | no | P* | P* (MMIO) | - (machine code) | P* | - | |
+| Subramanyan FMCAD'15/TCAD'17 (ILA synthesis) | AES, SHA accelerators | yes | P* (firmware via abstraction) | ILA | P* (RTL vs ILA, bugs found) | partial* | - | 8051 SoC |
+| Apple corecrypto (2026 blog) | ML-KEM, ML-DSA; PKA = ECC | PKA (ECC) | P (C, asm vs FIPS) | - | P (PKA, Isabelle) | not stated | - | separate proofs |
 | Granite (2026) | CT code | no | P | P (ISA contract) | P (pipelined CPU) | P | P | |
 | Galapagos (CCS'23) | RSA, Falcon vrfy | OTBN (trusted ISA) | P (asm) | trusted | - | - | - | |
 | ILA (TODAES'18) | AES (case study) | yes | - | spec | P (RTL vs ILA) | - | - | HW side only, per paper |
@@ -25,7 +28,7 @@ that rests on the abstract only (paper not read in full).
 | Marian FV (DAC'26) | AES/SHA vector | Zvk unit | - | P* (handshake invariants, per abstract) | P* (unbounded) | - | - | exact scope unchecked |
 | Leakage contracts (LeaVe etc.) | n/a | no (CPUs) | - | contract | P | partial | P | CPUs only |
 | Park'26a/b, Giannini'26 | ML-KEM/ML-DSA | yes | T | T (bugs found) | T (+1 bounded check) | T | - | testing; seam bugs |
-| Pilot (this lab, pqc-verif-agent agent d512e2c) | HQC | no | P (CBMC, C) | stubs | - | - | P5 binary CT (pinned gcc proved; sweep exploratory) | 14 functions replaced by contracts |
+| Pilot (this lab, pqc-verif-agent agent d512e2c) | HQC | no | P (CBMC, C) | stubs | - | - | P5 binary CT [bounded, per binary]; expected pre-fix leak not seen | 14 functions replaced by contracts |
 
 ## Gaps (each with the evidence that it is open; revised after review r1)
 
@@ -37,11 +40,14 @@ masking work checks probing security. PQC integration work (Park, Giannini, pqve
 Caveat: Google Scholar, DBLP and Semantic Scholar were not reachable (see search-log).
 
 G2. **No interface spec for a PQC accelerator that a software proof and an RTL proof both
-use.** Narrowed after review r1: ILA already gives interface specs for accelerators and proves
+use.** Narrowed after reviews r1 and r2. The shared-abstraction idea itself is old:
+Subramanyan et al. (FMCAD'15, TCAD'17) build ILAs for SoCs with AES/SHA accelerators to verify
+both firmware and RTL. Narrowed after review r1: ILA already gives interface specs for accelerators and proves
 RTL against them, including an AES accelerator, and DAC'18 co-verifies firmware security
 properties against ILA models. Open: (a) PQC/public-key arithmetic commands (NTT, point-wise
-mult, sampling) with functional specs, (b) the same contract consumed by a C-level proof of the
-KEM (the pilot's CBMC style, or mlkem-native's backend contracts, which today state bounds
+mult, sampling) with functional specs, (b) the same contract consumed by a C-level functional-correctness proof of the
+KEM against FIPS 203 (earlier ILA work proves firmware safety/security properties, not
+crypto results) (the pilot's CBMC style, or mlkem-native's backend contracts, which today state bounds
 only), (c) composition into KEM-level correctness.
 
 G3. **Seam bugs in PQC accelerators are mostly found by testing.** Narrowed: Adams Bridge has

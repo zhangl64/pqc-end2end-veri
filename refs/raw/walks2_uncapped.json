@@ -1,0 +1,4119 @@
+{
+ "parfait": {
+  "forward": [
+   {
+    "doi": "https://doi.org/10.1145/3808251",
+    "title": "A Deductive System for Contract Satisfaction Proofs",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1145/3764860.3768333",
+    "title": "From Rust Till Run: Extending Memory Safety From Rust to Cryptographic Assembly",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1145/3764860.3768335",
+    "title": "High-Fidelity Specification of Real-World Devices",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.70675/8640ad41zfb4fz40ecz8e27z200801a72369",
+    "title": "Formal Specification and Verification of Security Mechanisms for RISC-V Processors",
+    "publication_year": 2024
+   },
+   {
+    "doi": null,
+    "title": "Sp\u00e9cification et v\u00e9rification formelle de m\u00e9canismes de s\u00e9curit\u00e9 pour processeurs RISC-V: Version non-finale",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.12677/etis.2025.24019",
+    "title": "Development Trends in Embedded Operating System Technology",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/sp63933.2026.00203",
+    "title": "Interplay of Efficient Model Checking and Secure Processor Design: A Case Study on Secure Speculation",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1109/host68814.2026.11604884",
+    "title": "Formal Firmware Verification of an At-Scale VM-level TEE Architecture",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2607.27480",
+    "title": "Granite: A Modular Methodology for Foundational Verification of Hardware-Software Leakage Contracts",
+    "publication_year": 2026
+   }
+  ],
+  "backward": [
+   {
+    "doi": "https://doi.org/10.1007/978-3-540-78800-3_24",
+    "title": "Z3: An Efficient SMT Solver",
+    "publication_year": 2008
+   },
+   {
+    "doi": "https://doi.org/10.1109/sp.1982.10014",
+    "title": "Security Policies and Security Models",
+    "publication_year": 1982
+   },
+   {
+    "doi": "https://doi.org/10.1109/jsac.2002.806121",
+    "title": "Language-based information-flow security",
+    "publication_year": 2003
+   },
+   {
+    "doi": "https://doi.org/10.1145/1538788.1538814",
+    "title": "Formal verification of a realistic compiler",
+    "publication_year": 2009
+   },
+   {
+    "doi": "https://doi.org/10.3233/jcs-1996-42-304",
+    "title": "A sound type system for secure flow analysis",
+    "publication_year": 1996
+   },
+   {
+    "doi": "https://doi.org/10.1007/3-540-36400-5_4",
+    "title": "The EM Side\u2014Channel(s)",
+    "publication_year": 2003
+   },
+   {
+    "doi": "https://doi.org/10.1007/bfb0054170",
+    "title": "Translation validation",
+    "publication_year": 1998
+   },
+   {
+    "doi": "https://doi.org/10.1145/349299.349314",
+    "title": "Translation validation for an optimizing compiler",
+    "publication_year": 2000
+   },
+   {
+    "doi": "https://doi.org/10.1145/2837614.2837655",
+    "title": "Dependent types and multi-monadic effects in F*",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1006/inco.1995.1134",
+    "title": "Forward and Backward Simulations",
+    "publication_year": 1995
+   },
+   {
+    "doi": null,
+    "title": "CertiKOS: an extensible architecture for building certified concurrent OS kernels",
+    "publication_year": 2016
+   },
+   {
+    "doi": null,
+    "title": "Verifying constant-time implementations",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1145/3133956.3134043",
+    "title": "HACL*: A Verified Modern Cryptographic Library",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-319-08302-5_15",
+    "title": "The Temperature Side Channel and Heating Fault Attacks",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1145/3132747.3132782",
+    "title": "Komodo: Using verification to disentangle secure-enclave hardware from software",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1109/sp40001.2021.00008",
+    "title": "SoK: Computer-Aided Cryptography",
+    "publication_year": 2021
+   },
+   {
+    "doi": null,
+    "title": "Side-Channel Attacks: Ten Years After Its Publication and the Impacts on Cryptographic Module Security Testing.",
+    "publication_year": 2005
+   },
+   {
+    "doi": "https://doi.org/10.1109/sp.2013.35",
+    "title": "seL4: From General Purpose to a Proof of Information Flow Enforcement",
+    "publication_year": 2013
+   },
+   {
+    "doi": null,
+    "title": "Ironclad apps: end-to-end security via automated full-system verification",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1145/2594291.2594340",
+    "title": "A lightweight symbolic virtual machine for solver-aided host languages",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1145/3110261",
+    "title": "Verified low-level programming embedded in F*",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1145/2491956.2462183",
+    "title": "Translation validation for a verified OS kernel",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1109/sp.2019.00005",
+    "title": "Simple High-Level Code for Cryptographic Arithmetic - With Proofs, Without Compromises",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/2676726.2676975",
+    "title": "Deep Specifications and Certified Abstraction Layers",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1145/3385412.3385970",
+    "title": "Constant-time foundations for the new spectre era",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1109/sp40001.2021.00036",
+    "title": "Hardware-Software Contracts for Secure Speculation",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1109/sp40000.2020.00114",
+    "title": "EverCrypt: A Fast, Verified, Cross-Platform Cryptographic Provider",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1145/3371075",
+    "title": "Formal verification of a constant-time preserving C compiler",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1007/3-540-44499-8_6",
+    "title": "Smartly Analyzing the Simplicity and the Power of Simple Power Analysis on Smartcards",
+    "publication_year": 2000
+   },
+   {
+    "doi": "https://doi.org/10.1007/bf00243131",
+    "title": "An approach to systems verification",
+    "publication_year": 1989
+   },
+   {
+    "doi": "https://doi.org/10.1145/3127323",
+    "title": "A programmable programming language",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.1911.05673",
+    "title": "TPM-FAIL: TPM meets Timing and Lattice Attacks",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/3290390",
+    "title": "CT-wasm: type-driven secure cryptography for the web ecosystem",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-642-35308-6_12",
+    "title": "Noninterference for Operating System Kernels",
+    "publication_year": 2012
+   },
+   {
+    "doi": "https://doi.org/10.46586/tches.v2020.i4.281-308",
+    "title": "Minerva: The curse of ECDSA nonces",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1145/2908080.2908100",
+    "title": "End-to-end verification of information-flow security for C and assembly programs",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1145/3453483.3454065",
+    "title": "Integration verification across software and hardware for a simple embedded system",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3470496.3527412",
+    "title": "Axiomatic hardware-software contracts for security",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1145/2660267.2660370",
+    "title": "Verifying Curve25519 Software",
+    "publication_year": 2014
+   },
+   {
+    "doi": null,
+    "title": "Nickel: a framework for design and verification of information flow control systems",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1145/3314221.3314622",
+    "title": "Verified compilation on a verified processor",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.3233/jcs-181136",
+    "title": "Verifying constant-time implementations by abstract interpretation",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-642-15057-9_5",
+    "title": "Pervasive Verification of an OS Microkernel",
+    "publication_year": 2010
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-03592-1_12",
+    "title": "SideTrail: Verifying Time-Balancing of Cryptosystems",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1145/3007788.3007789",
+    "title": "Mitigating Password Database Breaches with Intel SGX",
+    "publication_year": 2016
+   },
+   {
+    "doi": null,
+    "title": "Pervasive verification of an OS microkernel: inline assembly, memory consumption, concurrent devices",
+    "publication_year": 2010
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-81685-8_31",
+    "title": "Verified Cryptographic Code for Everybody",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3421473.3421478",
+    "title": "Noninterference specifications for secure systems",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.1810.05345",
+    "title": "Time Protection: the Missing OS Abstraction",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.17863/cam.39359",
+    "title": "CT-Wasm: Type-Driven Secure Cryptography for the Web Ecosystem",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/3576915.3623192",
+    "title": "Specification and Verification of Side-channel Security for Open-source Processors via Leakage Contracts",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1145/3656446",
+    "title": "Foundational Integration Verification of a Cryptographic Server",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-031-27481-7_8",
+    "title": "Formalising the Prevention of Microarchitectural Timing Channels by Operating Systems",
+    "publication_year": 2023
+   }
+  ]
+ },
+ "foldntt": {
+  "forward": [],
+  "backward": [
+   {
+    "doi": "https://doi.org/10.1007/978-3-540-78800-3_24",
+    "title": "Z3: An Efficient SMT Solver",
+    "publication_year": 2008
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-319-48965-0_8",
+    "title": "Speeding up the Number Theoretic Transform for Faster Ideal Lattice-Based Cryptography",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1109/arith51176.2021.00028",
+    "title": "High-Speed NTT-based Polynomial Multiplication Accelerator for Post-Quantum Cryptography",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2604.15249",
+    "title": "Structural Dependency Analysis for Masked NTT Hardware: Scalable Pre-Silicon Verification of Post-Quantum Cryptographic Accelerators",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.46586/tches.v2022.i1.94-126",
+    "title": "CFNTT: Scalable Radix-2/4 NTT Multiplication Architecture with an Efficient Conflict-free Memory Mapping Scheme",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-032-15541-2_7",
+    "title": "Optimized FPGA Architecture for Modular Reduction in NTT",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2604.20793",
+    "title": "Fresh Masking Makes NTT Pipelines Composable: Machine-Checked Proofs for Arithmetic Masking in PQC Hardware",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1109/iscas56072.2025.11043460",
+    "title": "Compact FALCON FFT/NTT Accelerator for Post-Quantum Cryptography",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/tcad.2025.3595834",
+    "title": "A Flexible Hardware Design Tool for Fast Fourier and Number-Theoretic Transformation Architectures",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.3390/electronics13163128",
+    "title": "Efficient Twiddle Factor Generators for NTT",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac56929.2023.10247836",
+    "title": "Towards A Formally Verified Fully Homomorphic Encryption Compute Engine",
+    "publication_year": 2023
+   }
+  ]
+ },
+ "casas": {
+  "forward": [
+   {
+    "doi": "https://doi.org/10.1109/fccm62733.2025.00024",
+    "title": "AutoNTT: Automatic Architecture Design and Exploration for Number Theoretic Transform Acceleration on FPGAs",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1145/3750446",
+    "title": "Matrix: Multi-Cipher Structures Dataflow for Parallel and Pipelined TFHE Accelerator",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/isqed65160.2025.11014422",
+    "title": "Formal Verification of a Custom Compiler for a Fully Homomorphic Encryption Accelerator",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac56929.2023.10247673",
+    "title": "Invited: A Scalable Formal Approach for Correctness-Assured Hardware Design",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2609.06412",
+    "title": "FoldNTT: A Multiplier- and Twiddle-Lean NTT Core with Formally Verified Arithmetic for Proth Primes",
+    "publication_year": 2026
+   }
+  ],
+  "backward": [
+   {
+    "doi": "https://doi.org/10.1090/s0025-5718-1985-0777282-x",
+    "title": "Modular Multiplication Without Trial Division",
+    "publication_year": 1985
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-642-17511-4_20",
+    "title": "Dafny: An Automatic Program Verifier for Functional Correctness",
+    "publication_year": 2010
+   },
+   {
+    "doi": "https://doi.org/10.1109/t-c.1971.223205",
+    "title": "Parallel Processing with the Perfect Shuffle",
+    "publication_year": 1971
+   },
+   {
+    "doi": null,
+    "title": "A fully homomorphic encryption scheme",
+    "publication_year": 2009
+   },
+   {
+    "doi": "https://doi.org/10.1007/bf01383966",
+    "title": "Formal verification by symbolic evaluation of partially-ordered trajectories",
+    "publication_year": 1995
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-642-33027-8_30",
+    "title": "On the Design of Hardware Building Blocks for Modern Lattice-Based Encryption Schemes",
+    "publication_year": 2012
+   },
+   {
+    "doi": "https://doi.org/10.1109/dsd.2019.00045",
+    "title": "Design and Implementation of a Fast and Scalable NTT-Based Polynomial Multiplier Architecture",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1109/54.936245",
+    "title": "Practical formal verification in microprocessor design",
+    "publication_year": 2001
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac18072.2020.9218715",
+    "title": "A-QED Verification of Hardware Accelerators",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-63618-0_9",
+    "title": "Verification of an Optimized NTT Algorithm",
+    "publication_year": 2020
+   }
+  ]
+ },
+ "ila_fw_dac18": {
+  "forward": [
+   {
+    "doi": "https://doi.org/10.1145/3522582",
+    "title": "A Survey of Practical Formal Methods for Security",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-032-22749-2_3",
+    "title": "A Case Study in Firmware Verification: Applying Formal Methods to Intel$$^\\circledR $$ TDX Module",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-17462-0",
+    "title": "Tools and Algorithms for the Construction and Analysis of Systems: 25th International Conference, TACAS 2019, Held as Part of the European Joint Conferences on Theory and Practice of Software, ETAPS 2019, Prague, Czech Republic, April 6\u201311, 2019, Proceedings, Part I",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/3639051",
+    "title": "Application-level Validation of Accelerator Designs Using a Formal Software/Hardware Interface",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1109/tcad.2020.3019772",
+    "title": "Toward Hardware-Based IP Vulnerability Detection and Post-Deployment Patching in Systems-on-Chip",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1109/tcad.2024.3383961",
+    "title": "HIVE: Scalable Hardware-Firmware Co-Verification Using Scenario-Based Decomposition and Automated Hint Extraction",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1145/3316781.3317807",
+    "title": "Early Concolic Testing of Embedded Binaries with Virtual Prototypes: A RISC-V Case Study",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.addma.2021.102200",
+    "title": "Dynamic-thermal and localized filament-kinetic attacks on fused filament fabrication based 3D printing process",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3316781.3323478",
+    "title": "Formal Verification of Security Critical Hardware-Firmware Interactions in Commercial SoCs",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1109/tdsc.2025.3626996",
+    "title": "MIRAGE: Multi-Binary Image Risk Assessment With Attack Graph Employment",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac18074.2021.9586248",
+    "title": "A Formal Approach to Confidentiality Verification in SoCs at the Register Transfer Level",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-17462-0_21",
+    "title": "ILAng: A Modeling and Verification Platform for SoCs Using Instruction-Level Abstractions",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-031-27481-7_20",
+    "title": "Verifying Functional Correctness Properties at the Level of Java Bytecode",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1109/tifs.2025.3642638",
+    "title": "PA-Boot: A Formally Verified Authentication Protocol for Multiprocessor Secure Boot Under Hardware Supply-Chain Attacks",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/ticps.2025.3649161",
+    "title": "Alexis: Anomaly-Based Intrusion Detection in FPGA-Enabled Cyber-Physical Systems",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.23919/date51398.2021.9474149",
+    "title": "An Effective Methodology for Integrating Concolic Testing with SystemC-based Virtual Prototypes",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3386263.3406899",
+    "title": "Verification of Embedded Binaries using Coverage-guided Fuzzing with SystemC-based Virtual Prototypes",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1109/icess.2019.8782476",
+    "title": "End-to-End Concolic Testing for Hardware/Software Co-Validation",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2304.11489",
+    "title": "FVCARE:Formal Verification of Security Primitives in Resilient Embedded SoCs",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1109/iccad51958.2021.9643584",
+    "title": "Generating Architecture-Level Abstractions from RTL Designs for Processors and Accelerators Part I: Determining Architectural State Variables",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.23919/fmcad.2019.8894262",
+    "title": "Verification of Authenticated Firmware Loaders",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.30574/wjaets.2025.15.3.1097",
+    "title": "Accelerated chip design verification with emulation and machine learning: A modern approach to complex SoC testing",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.1812.00197",
+    "title": "When a Patch is Not Enough - HardFails: Software-Exploitable Hardware Bugs",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac56929.2023.10247894",
+    "title": "INVITED: Generalizing the ISA to the ILA: A Software/Hardware Interface for Accelerator-rich Platforms",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1109/asp-dac52403.2022.9712594",
+    "title": "FirVer: Concolic Testing for Systematic Validation of Firmware Binaries",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.vlsi.2023.102089",
+    "title": "Hardware/software security co-verification and vulnerability detection: An information flow perspective",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1145/3622781.3674170",
+    "title": "Control Logic Synthesis: Drawing the Rest of the OWL",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-91625-1_11",
+    "title": "Preliminary Security Analysis, Formalisation, and Verification of OpenTitan Secure Boot Code",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1109/vlsi-soc57769.2023.10321922",
+    "title": "SoftFlow: Automated HW-SW Confidentiality Verification for Embedded Processors",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-54828-5_6",
+    "title": "Verification of Embedded Software Binaries using Virtual Prototypes",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.15760/etd.6994",
+    "title": "Versatile Binary-level Concolic Testing",
+    "publication_year": 2000
+   },
+   {
+    "doi": "https://doi.org/10.1109/rteict52294.2021.9573992",
+    "title": "System-on-Chip Security Validation and Recent Trends",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-031-18174-0_6",
+    "title": "Verifizierung von eingebetteten Software-Bin\u00e4rdateien mit Hilfe virtueller Prototypen",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-031-28916-3_5",
+    "title": "Toward System-Level Assertions for Heterogeneous Systems",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2408.15429",
+    "title": "Generation of Compiler Backends from Formal Models of Hardware",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.21275/sr24628131028",
+    "title": "FVCARE: Formal Verification of Security Primitives in Resilient Embedded SoCs",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1561/3500000003",
+    "title": "QED and Symbolic QED: Dramatic Improvements in Pre-Silicon Verification and Post-Silicon Validation",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-031-70947-0_13",
+    "title": "Enhancing HW-SW Confidentiality Verification for Embedded Processors with SoftFlow\u2019s Advanced Memory Range Feature",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.26204/kluedo/13378",
+    "title": "Compositional Formal Verification of Automotive Firmware Designs",
+    "publication_year": 2026
+   },
+   {
+    "doi": null,
+    "title": "Design of Access Control Mechanisms in Systems-on-Chip with Formal Integrity Guarantees",
+    "publication_year": 2023
+   }
+  ],
+  "backward": [
+   {
+    "doi": "https://doi.org/10.1007/978-3-540-24730-2_15",
+    "title": "A Tool for Checking ANSI-C Programs",
+    "publication_year": 2004
+   },
+   {
+    "doi": "https://doi.org/10.7916/d8p55nkb",
+    "title": "When Firmware Modifications Attack: A Case Study of Embedded Exploitation",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-319-08867-9_7",
+    "title": "SMACK: Decoupling Source Language Details from Verifier Implementations",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1007/s10703-009-0078-9",
+    "title": "Reducing concurrent analysis under a context bound to sequential analysis",
+    "publication_year": 2009
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-642-31424-7_32",
+    "title": "A Solver for Reachability Modulo Theories",
+    "publication_year": 2012
+   },
+   {
+    "doi": null,
+    "title": "BoogiePL: A typed procedural language for checking object-oriented programs",
+    "publication_year": 2005
+   },
+   {
+    "doi": "https://doi.org/10.1145/3282444",
+    "title": "Instruction-Level Abstraction (ILA): A Uniform Specification for System-on-Chip (SoC) Verification",
+    "publication_year": 2018
+   },
+   {
+    "doi": null,
+    "title": "Beyond softnet",
+    "publication_year": 2001
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-540-68979-9_2",
+    "title": "TOCTOU, Traps, and Trusted Computing",
+    "publication_year": 2008
+   },
+   {
+    "doi": "https://doi.org/10.7873/date2014.326",
+    "title": "Formal verification of taint-propagation security properties in a commercial SoC design",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.3850/9783981537079_0793",
+    "title": "Verifying Information Flow Properties of Firmware using Symbolic Execution",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1145/2635868.2635894",
+    "title": "Powering the static driver verifier using corral",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1145/1127908.1127920",
+    "title": "HW/SW co-verification of embedded systems using bounded model checking",
+    "publication_year": 2006
+   },
+   {
+    "doi": "https://doi.org/10.1109/fmcad.2013.6679400",
+    "title": "Formal co-validation of low-level hardware/software interfaces",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1145/3061639.3062253",
+    "title": "Formal Techniques for Effective Co-verification of Hardware/Software Co-designs",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1145/2024724.2024843",
+    "title": "Formal hardware/software co-verification by interval property checking with abstraction",
+    "publication_year": 2011
+   },
+   {
+    "doi": "https://doi.org/10.1109/hst.2014.6855571",
+    "title": "Security of SoC firmware load protocols",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1109/tcad.2017.2764482",
+    "title": "Template-Based Parameterized Synthesis of Uniform Instruction-Level Abstractions for SoC Verification",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-642-12029-9_18",
+    "title": "An Automata-Theoretic Approach to Hardware/Software Co-verification",
+    "publication_year": 2010
+   },
+   {
+    "doi": null,
+    "title": "Corral: A Solver for Reachability Modulo Theories",
+    "publication_year": 2012
+   },
+   {
+    "doi": "https://doi.org/10.1145/2897937.2911991",
+    "title": "Invited - Specification and modeling for systems-on-chip security verification",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1109/aspdac.2013.6509684",
+    "title": "A computational model for SAT-based verification of hardware-dependent low-level embedded system software",
+    "publication_year": 2013
+   }
+  ]
+ },
+ "ila_tcad17": {
+  "forward": [
+   {
+    "doi": "https://doi.org/10.1145/3282444",
+    "title": "Instruction-Level Abstraction (ILA): A Uniform Specification for System-on-Chip (SoC) Verification",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-17462-0",
+    "title": "Tools and Algorithms for the Construction and Analysis of Systems: 25th International Conference, TACAS 2019, Held as Part of the European Joint Conferences on Theory and Practice of Software, ETAPS 2019, Prague, Czech Republic, April 6\u201311, 2019, Proceedings, Part I",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.11591/ijres.v15.i1.pp78-85",
+    "title": "Portable verification IP: a UVM-based approach for reusable verification environments in complex IP and SoC verification",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac.2018.8465794",
+    "title": "Formal Security Verification of Concurrent Firmware in SoCs using Instruction-Level Abstraction for Hardware",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1145/3639051",
+    "title": "Application-level Validation of Accelerator Designs Using a Formal Software/Hardware Interface",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1145/3319535.3354246",
+    "title": "VeriSketch: Synthesizing Secure Hardware Designs with Timing-Sensitive Information Flow Properties",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-39322-9_10",
+    "title": "Synthesizing Environment Invariants for Modular Hardware Verification",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1145/3316781.3323478",
+    "title": "Formal Verification of Security Critical Hardware-Firmware Interactions in Commercial SoCs",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.23919/fmcad.2018.8603015",
+    "title": "ILA-MCM: Integrating Memory Consistency Models with Instruction-Level Abstractions for Heterogeneous System-on-Chip Verification",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-17462-0_21",
+    "title": "ILAng: A Modeling and Verification Platform for SoCs Using Instruction-Level Abstractions",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/3620665.3640418",
+    "title": "Lifting Micro-Update Models from RTL for Formal Security Analysis",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1109/iccad51958.2021.9643584",
+    "title": "Generating Architecture-Level Abstractions from RTL Designs for Processors and Accelerators Part I: Determining Architectural State Variables",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3240765.3240771",
+    "title": "A formal instruction-level GPU model for scalable verification",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1109/tr.2022.3166548",
+    "title": "A Formal Verification Method for the SOPC Software",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1109/iceca.2019.8822103",
+    "title": "Development of a Random Test Generator for Multi-Core Processor Design Verification",
+    "publication_year": 2019
+   },
+   {
+    "doi": null,
+    "title": "Verification and Synthesis of Information Flow Secure Hardware Designs",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.vlsi.2023.102089",
+    "title": "Hardware/software security co-verification and vulnerability detection: An information flow perspective",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-981-16-6309-3_50",
+    "title": "Automation of Translating Unit-Level Verification Scenarios for Test Vector Generation of SoC",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.22214/ijraset.2023.55366",
+    "title": "High Secure Data Transactions in AXI System Bus using Firewall Protection",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.22214/ijraset.2023.55446",
+    "title": "Design and Implementation of Advanced Extensible Interface using Verilog",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1109/tcad.2018.2888753",
+    "title": "2018 IndexIEEE Transactions on Computer-Aided Design of Integrated Circuits and SystemsVol. 37",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1109/icpcsn58827.2023.00189",
+    "title": "UVM Based Design Verification with Semi-Automation",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac63849.2025.11132674",
+    "title": "RE3: Finding Refinement Relations with Relational Mapping Abstraction",
+    "publication_year": 2025
+   },
+   {
+    "doi": null,
+    "title": "Towards GPU program verification : instruction-level semantics, tensor core analysis, and bounds check optimization",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.26204/kluedo/13378",
+    "title": "Compositional Formal Verification of Automotive Firmware Designs",
+    "publication_year": 2026
+   }
+  ],
+  "backward": [
+   {
+    "doi": "https://doi.org/10.1007/978-3-540-78800-3_24",
+    "title": "Z3: An Efficient SMT Solver",
+    "publication_year": 2008
+   },
+   {
+    "doi": "https://doi.org/10.1109/jssc.1974.1050511",
+    "title": "Design of ion-implanted MOSFET's with very small physical dimensions",
+    "publication_year": 1974
+   },
+   {
+    "doi": "https://doi.org/10.1145/2000064.2000108",
+    "title": "Dark silicon and the end of multicore scaling",
+    "publication_year": 2011
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-642-18275-4_7",
+    "title": "SAT-Based Model Checking without Unrolling",
+    "publication_year": 2011
+   },
+   {
+    "doi": "https://doi.org/10.1145/1168857.1168907",
+    "title": "Combinatorial sketching for finite programs",
+    "publication_year": 2006
+   },
+   {
+    "doi": "https://doi.org/10.1109/fmcad.2013.6679385",
+    "title": "Syntax-guided synthesis",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1145/1806799.1806833",
+    "title": "Oracle-guided component-based program synthesis",
+    "publication_year": 2010
+   },
+   {
+    "doi": "https://doi.org/10.1145/500001.500018",
+    "title": "SystemC - a modeling platform supporting multiple design abstractions",
+    "publication_year": 2001
+   },
+   {
+    "doi": null,
+    "title": "FIE on firmware: finding vulnerabilities in embedded systems using symbolic execution",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-642-14052-5_18",
+    "title": "A Trustworthy Monadic Formalization of the ARMv7 Instruction Set Architecture",
+    "publication_year": 2010
+   },
+   {
+    "doi": "https://doi.org/10.1007/s00236-017-0294-5",
+    "title": "A theory of formal synthesis via inductive learning",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1155/2008/647953",
+    "title": "System-on-Chip Environment: A SpecC-Based Framework for Heterogeneous MPSoC Design",
+    "publication_year": 2008
+   },
+   {
+    "doi": "https://doi.org/10.1145/2593069.2596667",
+    "title": "Accelerator-Rich Architectures: Opportunities and Progresses",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-319-41540-6_3",
+    "title": "End-to-End Verification of \"Equation missing\" Processors with ISA-Formal",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1109/fmcad.2016.7886675",
+    "title": "Trustworthy specifications of ARM\u00ae v8-A and v8-M system level architecture",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1007/3-540-44798-9_17",
+    "title": "Parameterized Verification of the FLASH Cache Coherence Protocol by Compositional Model Checking",
+    "publication_year": 2001
+   },
+   {
+    "doi": "https://doi.org/10.1007/3-540-44585-4_40",
+    "title": "Microarchitecture Verification by Compositional Model Checking",
+    "publication_year": 2010
+   },
+   {
+    "doi": "https://doi.org/10.1145/2908080.2908121",
+    "title": "Stratified synthesis: automatically learning the x86-64 instruction set",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-540-73370-6_14",
+    "title": "A SystemC/TLM Semantics in Promela and Its Possible Applications",
+    "publication_year": 2007
+   },
+   {
+    "doi": "https://doi.org/10.7873/date2014.326",
+    "title": "Formal verification of taint-propagation security properties in a commercial SoC design",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1109/date.2003.1253800",
+    "title": "Transaction-level models for AMBA bus architecture using SystemC 2.0",
+    "publication_year": 2005
+   },
+   {
+    "doi": "https://doi.org/10.1145/2254064.2254116",
+    "title": "Automated synthesis of symbolic instruction encodings from I/O samples",
+    "publication_year": 2012
+   },
+   {
+    "doi": "https://doi.org/10.3850/9783981537079_0793",
+    "title": "Verifying Information Flow Properties of Firmware using Symbolic Execution",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1109/jproc.2015.2471838",
+    "title": "Combining Induction, Deduction, and Structure for Verification and Synthesis",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1109/fmcad.2014.6987600",
+    "title": "Simulation and formal verification of x86 machine-code programs that make system calls",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1145/1146909.1146937",
+    "title": "SystemC transaction level models and RTL verification",
+    "publication_year": 2006
+   },
+   {
+    "doi": "https://doi.org/10.1109/fmcad.2013.6679400",
+    "title": "Formal co-validation of low-level hardware/software interfaces",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1007/3-540-57960-5",
+    "title": "FM8501: A Verified Microprocessor",
+    "publication_year": 1994
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.jss.2006.08.015",
+    "title": "Component-based hardware/software co-verification for building trustworthy embedded systems",
+    "publication_year": 2006
+   },
+   {
+    "doi": "https://doi.org/10.1145/2024724.2024843",
+    "title": "Formal hardware/software co-verification by interval property checking with abstraction",
+    "publication_year": 2011
+   },
+   {
+    "doi": "https://doi.org/10.1109/fmcad.2015.7542266",
+    "title": "Template-based synthesis of instruction-level abstractions for SoC verification",
+    "publication_year": 2015
+   },
+   {
+    "doi": null,
+    "title": "Symbolic execution for BIOS security",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.2197/ipsjtsldm.6.135",
+    "title": "A New Formal Verification Approach for Hardware-dependent Embedded System Software",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.7873/date.2013.286",
+    "title": "GLA: Gate-Level Abstraction Revisited",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1109/memcod.2008.4547687",
+    "title": "A Comparison of Two SystemC/TLM Semantics for Formal Verification",
+    "publication_year": 2008
+   },
+   {
+    "doi": "https://doi.org/10.1007/3-540-63166-6_38",
+    "title": "Efficient modeling of memory arrays in symbolic simulation",
+    "publication_year": 1997
+   },
+   {
+    "doi": "https://doi.org/10.1109/memcod.2005.1487901",
+    "title": "Translation-based Co-verification",
+    "publication_year": 2005
+   }
+  ]
+ },
+ "ila_fmcad15": {
+  "forward": [
+   {
+    "doi": "https://doi.org/10.1145/3433210.3453093",
+    "title": "SoK: Enabling Security Analyses of Embedded Systems via Rehosting",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3282444",
+    "title": "Instruction-Level Abstraction (ILA): A Uniform Specification for System-on-Chip (SoC) Verification",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1109/memcod.2018.8556946",
+    "title": "UCLID5: Integrating Modeling, Verification, Synthesis and Learning",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.3850/9783981537079_0793",
+    "title": "Verifying Information Flow Properties of Firmware using Symbolic Execution",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1109/tcad.2024.3383961",
+    "title": "HIVE: Scalable Hardware-Firmware Co-Verification Using Scenario-Based Decomposition and Automated Hint Extraction",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1109/tcad.2025.3541567",
+    "title": "Hierarchical Formal Verification of Hardware",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/tcad.2017.2764482",
+    "title": "Template-Based Parameterized Synthesis of Uniform Instruction-Level Abstractions for SoC Verification",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-39322-9_10",
+    "title": "Synthesizing Environment Invariants for Modular Hardware Verification",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1109/host55342.2024.10545349",
+    "title": "Verifying Memory Confidentiality and Integrity of Intel TDX Trusted Execution Environments",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.23919/fmcad.2018.8603015",
+    "title": "ILA-MCM: Integrating Memory Consistency Models with Instruction-Level Abstractions for Heterogeneous System-on-Chip Verification",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.23919/date54114.2022.9774527",
+    "title": "Automatic Generation of Architecture-Level Models from RTL Designs for Processors and Accelerators",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1145/3582016.3582056",
+    "title": "PipeSynth: Automated Synthesis of Microarchitectural Axioms for Memory Consistency",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1109/iccad51958.2021.9643584",
+    "title": "Generating Architecture-Level Abstractions from RTL Designs for Processors and Accelerators Part I: Determining Architectural State Variables",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2001.01324",
+    "title": "Hardware/Software Co-verification Using Path-based Symbolic Execution",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.23919/fmcad.2019.8894262",
+    "title": "Verification of Authenticated Firmware Loaders",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.vlsi.2025.102502",
+    "title": "Efficient processor verification by tautologies-derived universal properties model checking",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1007/s10703-022-00406-7",
+    "title": "Interpolation with guided refinement: revisiting incrementality in SAT-based unbounded model checking",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1145/3508352.3549341",
+    "title": "Compositional Verification Using a Formal Component and Interface Specification",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1109/isqed.2017.7918354",
+    "title": "Methods of equivalence checking and ECO support under C-based design through reproduction of C descriptions from implementation designs",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1587/transfun.e101.a.685",
+    "title": "C Description Reconstruction Method from a Revised Netlist for ECO Support",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.5287/ora-xoq55jarz",
+    "title": "Precise abstract interpretation of hardware designs",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.70675/1d79f521zac2fz4c89zae36z5157e79eec3f",
+    "title": "Approaches for analyzing security properties of smart objects",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.3390/electronics11111691",
+    "title": "Template-Based Semi-Formal Approach to Robust Equivalence Checking",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1109/hldvt.2016.7748253",
+    "title": "Specification by existing design plus use-cases",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1109/asp-dac58780.2024.10473912",
+    "title": "TIUP: Effective Processor Verification with Tautology-Induced Universal Properties",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1145/3622781.3674170",
+    "title": "Control Logic Synthesis: Drawing the Rest of the OWL",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-91625-1_11",
+    "title": "Preliminary Security Analysis, Formalisation, and Verification of OpenTitan Secure Boot Code",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1109/asianhost53231.2021.9699640",
+    "title": "SSEL: An Extensible Specification Language for SoC Security",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-319-98116-1_1",
+    "title": "Post-Silicon SoC Validation Challenges",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-319-98116-1_12",
+    "title": "High-Level Debugging of Post-Silicon Failures",
+    "publication_year": 2018
+   },
+   {
+    "doi": null,
+    "title": "Progressive Automated Formal Verification of Memory Consistency in Parallel Processors",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-319-49025-0_13",
+    "title": "Verifying Security Properties in Modern SoCs Using Instruction-Level Abstractions",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1109/ats47505.2019.00017",
+    "title": "Towards Verifiably Secure Systems-on-Chip Platforms",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.15083/0002010884",
+    "title": "Methods for Handling High-level ECO and Reverse Engineering after ECO",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1109/isca66397.2026.00157",
+    "title": "T\u00e4K\u014dFormal: Enabling Robust Software for Programmable Memory Hierarchies",
+    "publication_year": 2026
+   }
+  ],
+  "backward": [
+   {
+    "doi": "https://doi.org/10.1007/978-3-540-78800-3_24",
+    "title": "Z3: An Efficient SMT Solver",
+    "publication_year": 2008
+   },
+   {
+    "doi": "https://doi.org/10.1016/0890-5401(87)90052-6",
+    "title": "Learning regular sets from queries and counterexamples",
+    "publication_year": 1987
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-642-18275-4_7",
+    "title": "SAT-Based Model Checking without Unrolling",
+    "publication_year": 2011
+   },
+   {
+    "doi": "https://doi.org/10.1145/1168857.1168907",
+    "title": "Combinatorial sketching for finite programs",
+    "publication_year": 2006
+   },
+   {
+    "doi": "https://doi.org/10.1109/fmcad.2013.6679385",
+    "title": "Syntax-guided synthesis",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1145/1806799.1806833",
+    "title": "Oracle-guided component-based program synthesis",
+    "publication_year": 2010
+   },
+   {
+    "doi": "https://doi.org/10.1109/jproc.2006.873611",
+    "title": "System-on-Chip: Reuse and Integration",
+    "publication_year": 2006
+   },
+   {
+    "doi": "https://doi.org/10.1007/3-540-44798-9_17",
+    "title": "Parameterized Verification of the FLASH Cache Coherence Protocol by Compositional Model Checking",
+    "publication_year": 2001
+   },
+   {
+    "doi": "https://doi.org/10.1007/3-540-44585-4_40",
+    "title": "Microarchitecture Verification by Compositional Model Checking",
+    "publication_year": 2010
+   },
+   {
+    "doi": null,
+    "title": "The design and analysis of efficient learning algorithms",
+    "publication_year": 1992
+   },
+   {
+    "doi": "https://doi.org/10.7873/date2014.326",
+    "title": "Formal verification of taint-propagation security properties in a commercial SoC design",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1145/2254064.2254116",
+    "title": "Automated synthesis of symbolic instruction encodings from I/O samples",
+    "publication_year": 2012
+   },
+   {
+    "doi": "https://doi.org/10.1109/fmcad.2013.6679400",
+    "title": "Formal co-validation of low-level hardware/software interfaces",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.jss.2006.08.015",
+    "title": "Component-based hardware/software co-verification for building trustworthy embedded systems",
+    "publication_year": 2006
+   },
+   {
+    "doi": "https://doi.org/10.1145/2024724.2024843",
+    "title": "Formal hardware/software co-verification by interval property checking with abstraction",
+    "publication_year": 2011
+   },
+   {
+    "doi": "https://doi.org/10.7873/date.2013.286",
+    "title": "GLA: Gate-Level Abstraction Revisited",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1109/memcod.2005.1487901",
+    "title": "Translation-based Co-verification",
+    "publication_year": 2005
+   }
+  ]
+ },
+ "ila18": {
+  "forward": [
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2309.09437",
+    "title": "Using LLMs to Facilitate Formal Verification of RTL",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1007/s11432-024-4155-7",
+    "title": "Large circuit models: opportunities and challenges",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1145/3839457",
+    "title": "Automatically Generating ML Compiler Backends from Tensor Accelerator ISA Descriptions",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1145/3576915.3623192",
+    "title": "Specification and Verification of Side-channel Security for Open-source Processors via Leakage Contracts",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1145/3669940.3707243",
+    "title": "RTL Verification for Secure Speculation Using Contract Shadow Logic",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1145/3703456",
+    "title": "PEak: A Single Source of Truth for Hardware Design and Verification",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2604.13523",
+    "title": "TensorLift: Automatic Extraction of Tensor-Level ISA Semantics from Accelerator RTL via MLIR Semantic Lifting",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-032-22749-2_3",
+    "title": "A Case Study in Firmware Verification: Applying Formal Methods to Intel$$^\\circledR $$ TDX Module",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac18074.2021.9586118",
+    "title": "AutoSVA: Democratizing Formal Verification of RTL Module Interactions",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2608.17304",
+    "title": "NeuroAbs: A Neuro-Symbolic RTL Abstraction Framework for Property Checking Acceleration",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1109/isca66397.2026.00112",
+    "title": "\u00e6SIP: \u03bcArch-Aware ASIP-ISA Co-Design via Program Synthesis, Equality Saturation, and External Don't Cares",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-17462-0",
+    "title": "Tools and Algorithms for the Construction and Analysis of Systems: 25th International Conference, TACAS 2019, Held as Part of the European Joint Conferences on Theory and Practice of Software, ETAPS 2019, Prague, Czech Republic, April 6\u201311, 2019, Proceedings, Part I",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/3466752.3480092",
+    "title": "Effective Processor Verification with Logic Fuzzer Enhanced Co-simulation",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3503222.3507701",
+    "title": "Debugging in the brave new world of reconfigurable hardware",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1145/3669940.3707277",
+    "title": "Target-Aware Implementation of Real Expressions",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1145/3779212.3790207",
+    "title": "Rage Against the State Machine: Type-Stated Hardware Peripherals for Increased Driver Correctness",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.23919/date69613.2026.11539265",
+    "title": "Validating Formal Hardware Specifications Through Generated Behavioral Models",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2609.30651",
+    "title": "Verification of Compiler-to-Accelerator Mappings for Machine Learning Accelerators",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1145/3770743.3803916",
+    "title": "RISCSmith: Finding RISC-V CPU Bugs via Rich Instruction Construction and On-the-fly Differential Analysis",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2612.05355",
+    "title": "LeanHardware: Bringing Formal Assurance to Vibe Hardware Development from Intent to RTL via Lean 4",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac.2018.8465794",
+    "title": "Formal Security Verification of Concurrent Firmware in SoCs using Instruction-Level Abstraction for Hardware",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1145/3639051",
+    "title": "Application-level Validation of Accelerator Designs Using a Formal Software/Hardware Interface",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1109/tcad.2024.3383961",
+    "title": "HIVE: Scalable Hardware-Firmware Co-Verification Using Scenario-Based Decomposition and Automated Hint Extraction",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1109/tcad.2025.3541567",
+    "title": "Hierarchical Formal Verification of Hardware",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/isqed65160.2025.11014349",
+    "title": "Automated Verilog Assertion Generation Using Fine-Tuned LLMs with Subtask-Specific Iterative Prompting",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/mm.2020.2997706",
+    "title": "OpenPiton at 5: A Nexus for Open and Agile Hardware Design",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-39322-9_10",
+    "title": "Synthesizing Environment Invariants for Modular Hardware Verification",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1109/jproc.2023.3276941",
+    "title": "Micro/Nano Circuits and Systems Design and Design Automation: Challenges and Opportunities [Point of View]",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2411.15442",
+    "title": "Automatic High-quality Verilog Assertion Generation through Subtask-Focused Fine-Tuned LLMs and Iterative Prompting",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac18072.2020.9218715",
+    "title": "A-QED Verification of Hardware Accelerators",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.vlsi.2024.102320",
+    "title": "Using virtual prototypes and metamorphic testing to verify the hardware/software-stack of embedded graphics libraries",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.23919/fmcad.2018.8603015",
+    "title": "ILA-MCM: Integrating Memory Consistency Models with Instruction-Level Abstractions for Heterogeneous System-on-Chip Verification",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-17462-0_21",
+    "title": "ILAng: A Modeling and Verification Platform for SoCs Using Instruction-Level Abstractions",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1109/tcad.2019.2921319",
+    "title": "Properties First\u2014Correct-By-Construction RTL Design in System-Level Design Flows",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/3485497",
+    "title": "The semantics of shared memory in Intel CPU/FPGA systems",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1109/tcad.2023.3294454",
+    "title": "r-map: Relating Implementation and Specification in Hardware Refinement Checking",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1145/3613424.3614254",
+    "title": "AutoCC: Automatic Discovery of Covert Channels in Time-Shared Hardware",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.23919/date54114.2022.9774527",
+    "title": "Automatic Generation of Architecture-Level Models from RTL Designs for Processors and Accelerators",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1145/3573105.3575670",
+    "title": "P4Cub: A Little Language for Big Routers",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1109/asp-dac58780.2024.10473799",
+    "title": "Verifying Embedded Graphics Libraries leveraging Virtual Prototypes and Metamorphic Testing",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1145/3620665.3640418",
+    "title": "Lifting Micro-Update Models from RTL for Formal Security Analysis",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac18074.2021.9586264",
+    "title": "ISA Modeling with Trace Notation for Context Free Property Generation",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1109/iccad51958.2021.9643584",
+    "title": "Generating Architecture-Level Abstractions from RTL Designs for Processors and Accelerators Part I: Determining Architectural State Variables",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3240765.3240771",
+    "title": "A formal instruction-level GPU model for scalable verification",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1109/asp-dac52403.2022.9712564",
+    "title": "Generalizing Tandem Simulation: Connecting High-level and RTL Simulation Models",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.23919/date51398.2021.9474194",
+    "title": "Leveraging Processor Modeling and Verification for General Hardware Modules",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac56929.2023.10247903",
+    "title": "G-QED: Generalized QED Pre-silicon Verification beyond Non-Interfering Hardware Accelerators",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1007/s11390-023-3285-8",
+    "title": "Functional Verification for Agile Processor Development: A Case for Workflow Integration",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.34727/2021/isbn.978-3-85448-046-4_12",
+    "title": "Scaling Up Hardware Accelerator Verification using A-QED with Functional Decomposition",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3721848.3721852",
+    "title": "Execute Your Darlings: Dynamic Execution of High-Level Formal Specifications for Validation and Early Prototyping",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.vlsi.2025.102502",
+    "title": "Efficient processor verification by tautologies-derived universal properties model checking",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/norcas66540.2025.11231294",
+    "title": "Model-Driven Generation of Executable Models for Hardware Specification Validation",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac56929.2023.10247894",
+    "title": "INVITED: Generalizing the ISA to the ILA: A Software/Hardware Interface for Accelerator-rich Platforms",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.34727/2020/isbn.978-3-85448-042-6_9",
+    "title": "A Theoretical Framework for Symbolic Quick Error Detection",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1145/3508352.3549341",
+    "title": "Compositional Verification Using a Formal Component and Interface Specification",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-41131-2_10",
+    "title": "Towards Formal Co-validation of Hardware and Software Timing Models of CPSs",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1109/isie45552.2021.9576256",
+    "title": "Offloading specific performance-related kernel functions into an FPGA",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1109/tc.2023.3329243",
+    "title": "Correct-by-Construction Design of Custom Accelerator Microarchitectures",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1109/icces51350.2021.9489148",
+    "title": "Property Driven Design based Verification for Register Transfer Level Hardware",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3676536.3676657",
+    "title": "Automatic Generation of Cycle-Accurate Timing Models from RTL for Hardware Accelerators",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.34727/2020/isbn.978-3-85448-042-6",
+    "title": "Proceedings of the 20th Conference on Formal Methods in Computer-Aided Design \u2013 FMCAD 2020",
+    "publication_year": 2020
+   },
+   {
+    "doi": null,
+    "title": "Architecting High Performance Silicon Systems for Accurate and Efficient On-Chip Deep Learning",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1145/3610292",
+    "title": "SoC Protocol Implementation Verification Using Instruction-Level Abstraction Specifications",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1109/asp-dac58780.2024.10473912",
+    "title": "TIUP: Effective Processor Verification with Tautology-Induced Universal Properties",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.7302/22844",
+    "title": "Systems and Debugging Supports for Hardware Designs",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1145/3622781.3674170",
+    "title": "Control Logic Synthesis: Drawing the Rest of the OWL",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-91625-1_11",
+    "title": "Preliminary Security Analysis, Formalisation, and Verification of OpenTitan Secure Boot Code",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1109/asianhost53231.2021.9699640",
+    "title": "SSEL: An Extensible Specification Language for SoC Security",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.15480/882.2545",
+    "title": "Reasoning about non-functional properties using compiler intrinsic function annotations",
+    "publication_year": 2019
+   },
+   {
+    "doi": null,
+    "title": "Interdependent multi-version scheduling in heterogeneous energy-aware embedded systems",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.5281/zenodo.5851206",
+    "title": "InterNoC: Unified Deterministic Communication For Distributed NoC-based Man y-Core",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1109/dsd51259.2020.00028",
+    "title": "Automatic State Space Analysis for Modeling Untrusted Embedded Device Drivers",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.34727/2021/isbn.978-3-85448-046-4",
+    "title": "Proceedings of the 21st Conference on Formal Methods in Computer-Aided Design \u2013 FMCAD 2021",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-981-97-9314-3_33",
+    "title": "Verification and Its Role in Design of Modern Computers",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1145/3489517.3530641",
+    "title": "ADA, the Center for Applications Driving Architectures: accomplishments and vision forward",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2408.15429",
+    "title": "Generation of Compiler Backends from Formal Models of Hardware",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1109/mcsoc67473.2025.00045",
+    "title": "Unifying IP Specification Through Formal Hardware Function Sets: An Industrial Case Study",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/asp-dac66049.2026.11420553",
+    "title": "RTL Verification for Secure Speculation Using Cascaded Two-Phase Information Flow Tracking",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1109/sp63933.2026.00201",
+    "title": "INSIGHT: Automatic Generation of Explanations for Efficient Identification of Hardware Bugs and Underspecifications",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1109/host68814.2026.11604884",
+    "title": "Formal Firmware Verification of an At-Scale VM-level TEE Architecture",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1109/isca66397.2026.00154",
+    "title": "Democratizing and Accelerating Hardware Verification with Software-Native Optimization",
+    "publication_year": 2026
+   },
+   {
+    "doi": null,
+    "title": "Proceedings of the 25th Conference on Formal Methods in Computer-Aided Design \u2013 FMCAD 2025",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/isset70600.2026.11682510",
+    "title": "Tackling State-Space Explosion: A Lightweight Formal Verification Flow for NPU Schedulers",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1007/s11265-026-02020-w",
+    "title": "From Formal Specifications to Simulations: Generating Executable Hardware Models for Early Validation",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-032-23584-8_3",
+    "title": "Breaking the Test Oracle Barrier",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2610.39380",
+    "title": "Learning to Formulate: Agentic Hardware-Software Co-Design of AI Infrastructure through Progressive Optimization and Verification",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1109/iseda70083.2026.11751513",
+    "title": "Reducing SQED Duplicate Mode Via Processor-Level Abstraction",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2611.12712",
+    "title": "Will AI mess my RTL? A snapshot-based approach to verifying AI-written RTL",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1109/memocode70597.2026.00010",
+    "title": "Automated Extraction and Validation of RISC-V ISA Models Using Binary Lifting and Processor Verification",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2612.25480",
+    "title": "Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores",
+    "publication_year": 2026
+   }
+  ],
+  "backward": [
+   {
+    "doi": "https://doi.org/10.1007/978-3-540-78800-3_24",
+    "title": "Z3: An Efficient SMT Solver",
+    "publication_year": 2008
+   },
+   {
+    "doi": null,
+    "title": "Communication and Concurrency",
+    "publication_year": 1989
+   },
+   {
+    "doi": "https://doi.org/10.1145/2024716.2024718",
+    "title": "The gem5 simulator",
+    "publication_year": 2011
+   },
+   {
+    "doi": "https://doi.org/10.1109/32.588521",
+    "title": "The model checker SPIN",
+    "publication_year": 1997
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-540-24730-2_15",
+    "title": "A Tool for Checking ANSI-C Programs",
+    "publication_year": 2004
+   },
+   {
+    "doi": "https://doi.org/10.1145/2491956.2462176",
+    "title": "Halide: a language and compiler for optimizing parallelism, locality, and recomputation in image processing pipelines",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1145/2228360.2228584",
+    "title": "Chisel: constructing hardware in a Scala embedded language",
+    "publication_year": 2012
+   },
+   {
+    "doi": "https://doi.org/10.1145/235321.235322",
+    "title": "The STATEMATE semantics of statecharts",
+    "publication_year": 1996
+   },
+   {
+    "doi": "https://doi.org/10.1016/s0065-2458(03)58003-2",
+    "title": "Bounded Model Checking",
+    "publication_year": 2003
+   },
+   {
+    "doi": "https://doi.org/10.1007/bf00268134",
+    "title": "An axiomatic proof technique for parallel programs I",
+    "publication_year": 1976
+   },
+   {
+    "doi": "https://doi.org/10.1109/l-ca.2011.4",
+    "title": "DRAMSim2: A Cycle Accurate Memory System Simulator",
+    "publication_year": 2011
+   },
+   {
+    "doi": "https://doi.org/10.1109/fmcad.2013.6679385",
+    "title": "Syntax-guided synthesis",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1145/1995376.1995394",
+    "title": "Satisfiability modulo theories: introduction and applications",
+    "publication_year": 2011
+   },
+   {
+    "doi": "https://doi.org/10.1109/tcad.2015.2513673",
+    "title": "A Survey and Evaluation of FPGA High-Level Synthesis Tools",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1145/1806799.1806833",
+    "title": "Oracle-guided component-based program synthesis",
+    "publication_year": 2010
+   },
+   {
+    "doi": "https://doi.org/10.1007/3-540-58179-0_44",
+    "title": "Automatic verification of pipelined microprocessor control",
+    "publication_year": 1994
+   },
+   {
+    "doi": "https://doi.org/10.1145/2514740",
+    "title": "LegUp: An open-source high-level synthesis tool for FPGA-based processor/accelerator systems",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1109/memcod.2004.1459818",
+    "title": "Lbtorial bluespec systemverilog: efficient, correct RTL from high-level specifications",
+    "publication_year": 2005
+   },
+   {
+    "doi": "https://doi.org/10.1145/500001.500018",
+    "title": "SystemC - a modeling platform supporting multiple design abstractions",
+    "publication_year": 2001
+   },
+   {
+    "doi": "https://doi.org/10.1109/fpl.2013.6645550",
+    "title": "Bambu: A modular framework for the high level synthesis of memory-intensive applications",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1109/hpca.2013.6522340",
+    "title": "ESESC: A fast multicore simulator using Time-Based Sampling",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1109/micro.2014.50",
+    "title": "PyMTL: A Unified Framework for Vertically Integrated Computer Architecture Research",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1145/3107953",
+    "title": "Programming Heterogeneous Systems from an Image Processing DSL",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1145/2744769.2744794",
+    "title": "An Analysis of Accelerator Coupling in Heterogeneous Architectures",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1007/3-540-44585-4_43",
+    "title": "Benefits of Bounded Model Checking at an Industrial Setting",
+    "publication_year": 2001
+   },
+   {
+    "doi": "https://doi.org/10.1155/2008/647953",
+    "title": "System-on-Chip Environment: A SpecC-Based Framework for Heterogeneous MPSoC Design",
+    "publication_year": 2008
+   },
+   {
+    "doi": "https://doi.org/10.1145/1925844.1926394",
+    "title": "Mathematizing C++ concurrency",
+    "publication_year": 2011
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-319-41540-6_3",
+    "title": "End-to-End Verification of \"Equation missing\" Processors with ISA-Formal",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1109/micro.2014.38",
+    "title": "PipeCheck: Specifying and Verifying Microarchitectural Enforcement of Memory Consistency Models",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1145/2872362.2872399",
+    "title": "COATCheck: Verifying Memory Ordering at the Hardware-OS Interface",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-642-22110-1_32",
+    "title": "Threader: A Constraint-Based Verifier for Multi-threaded Programs",
+    "publication_year": 2011
+   },
+   {
+    "doi": "https://doi.org/10.1109/mm.2015.50",
+    "title": "The Aladdin Approach to Accelerator Design and Modeling",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1145/3037697.3037719",
+    "title": "TriCheck: Memory Model Verification at the Trisection of Software, Hardware, and ISA",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1109/40.768501",
+    "title": "Using term rewriting systems to design and verify processors",
+    "publication_year": 1999
+   },
+   {
+    "doi": "https://doi.org/10.3850/9783981537079_0793",
+    "title": "Verifying Information Flow Properties of Firmware using Symbolic Execution",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-319-21668-3_7",
+    "title": "Modular Deductive Verification of Multiprocessor Hardware Designs",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac.2005.193850",
+    "title": "Word level predicate abstraction and refinement for verifying RTL Verilog",
+    "publication_year": 2005
+   },
+   {
+    "doi": null,
+    "title": "Lazy abstraction and SAT-based reachability in hardware model checking",
+    "publication_year": 2012
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-319-08867-9_56",
+    "title": "Unbounded Scalable Verification Based on Approximate Property-Directed Reachability and Datapath Abstraction",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1145/2435227.2435257",
+    "title": "A HW/SW co-verification framework for SystemC",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1109/fmcad.2015.7542266",
+    "title": "Template-based synthesis of instruction-level abstractions for SoC verification",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1109/memcod.2007.371249",
+    "title": "Scheduling as Rule Composition",
+    "publication_year": 2007
+   },
+   {
+    "doi": "https://doi.org/10.1145/325694.325746",
+    "title": "Modular refinement of hierarchic reactive machines",
+    "publication_year": 2000
+   },
+   {
+    "doi": null,
+    "title": "Synthesis of operation-centric hardware descriptions",
+    "publication_year": 2000
+   },
+   {
+    "doi": "https://doi.org/10.1109/iccd.2014.6974675",
+    "title": "The ITRS MPU and SOC system drivers: Calibration and implications for design-based equivalent scaling in the roadmap",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1007/s10766-005-0001-y",
+    "title": "Verification of System Level Model Transformations",
+    "publication_year": 2006
+   },
+   {
+    "doi": "https://doi.org/10.1109/memcod.2011.5970511",
+    "title": "Verification of microarchitectural refinements in rule-based systems",
+    "publication_year": 2011
+   },
+   {
+    "doi": "https://doi.org/10.1145/2903150.2906141",
+    "title": "On the design of scalable and reusable accelerators for big data applications",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1145/973097.973101",
+    "title": "Modular refinement of hierarchic reactive machines",
+    "publication_year": 2004
+   },
+   {
+    "doi": "https://doi.org/10.1145/1278480.1278595",
+    "title": "TLM: Crossing Over From Buzz To Adoption",
+    "publication_year": 2007
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-1-4615-3190-6",
+    "title": "Symbolic Model Checking",
+    "publication_year": 1993
+   },
+   {
+    "doi": "https://doi.org/10.1145/2627752",
+    "title": "Herding Cats: Modelling, Simulation, Testing, and Data Mining for Weak Memory",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1145/1926385.1926394",
+    "title": "Mathematizing C++ concurrency",
+    "publication_year": 2011
+   },
+   {
+    "doi": "https://doi.org/10.1145/3110268",
+    "title": "Kami: a platform for high-level parametric hardware specification and its modular verification",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1145/2103656.2103717",
+    "title": "Clarifying and compiling C/C++ concurrency: from C++11 to POWER",
+    "publication_year": 2012
+   },
+   {
+    "doi": "https://doi.org/10.1109/fmcad.2016.7886675",
+    "title": "Trustworthy specifications of ARM\u00ae v8-A and v8-M system level architecture",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1145/3062341.3062353",
+    "title": "Synthesizing memory models from framework sketches and Litmus tests",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1109/fmcad.2014.6987600",
+    "title": "Simulation and formal verification of x86 machine-code programs that make system calls",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1109/iccad.2000.896524",
+    "title": "Synthesis of operation-centric hardware descriptions",
+    "publication_year": 2002
+   },
+   {
+    "doi": "https://doi.org/10.1109/tcad.2017.2764482",
+    "title": "Template-Based Parameterized Synthesis of Uniform Instruction-Level Abstractions for SoC Verification",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1109/iccad.2003.159720",
+    "title": "System level design and verification using a synchronous language",
+    "publication_year": 2003
+   },
+   {
+    "doi": "https://doi.org/10.1109/iccad.2003",
+    "title": "ICCAD-2003. International Conference on Computer Aided Design (IEEE Cat. No.03CH37486)",
+    "publication_year": 2003
+   },
+   {
+    "doi": "https://doi.org/10.1145/3093337.3037719",
+    "title": "TriCheck: Memory Model Verification at the Trisection of Software, Hardware, and ISA",
+    "publication_year": 2017
+   }
+  ]
+ },
+ "3la24": {
+  "forward": [
+   {
+    "doi": "https://doi.org/10.1016/j.neunet.2025.107256",
+    "title": "Spiking neural networks on FPGA: A survey of methodologies and recent advancements",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1145/3839457",
+    "title": "Automatically Generating ML Compiler Backends from Tensor Accelerator ISA Descriptions",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2608.00894",
+    "title": "Contour: Extensible Mapping Surfaces for Agentic Accelerator Kernel Generation",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2604.13523",
+    "title": "TensorLift: Automatic Extraction of Tensor-Level ISA Semantics from Accelerator RTL via MLIR Semantic Lifting",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.14722/ndss.2026.241424",
+    "title": "SoK: Analysis of Accelerator TEE Designs",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1109/cgo68049.2026.11395214",
+    "title": "Pushing Tensor Accelerators beyond MatMul in a User-Schedulable Language",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2603.24812",
+    "title": "Numerical Superoptimization for Library Learning",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2609.30651",
+    "title": "Verification of Compiler-to-Accelerator Mappings for Machine Learning Accelerators",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2404.00786",
+    "title": "There and Back Again: A Netlist's Tale with Much Egraphin'",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1109/i-pact65952.2025.11307887",
+    "title": "Review on Hardware Accelerator Hardware Software Co-Design for Machine Learning",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.3390/asi7040064",
+    "title": "An Image-Retrieval Method Based on Cross-Hardware Platform Features",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.5525/gla.thesis.83323",
+    "title": "A domain-extensible compiler with controllable automation of optimisations",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2408.15429",
+    "title": "Generation of Compiler Backends from Formal Models of Hardware",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1109/eicct65471.2025.11099805",
+    "title": "A PyMTL-Based Connectivity Verification Platform for Interface Model",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/vts69484.2026.11563375",
+    "title": "Compact Functional Test Pattern Generation for DNNs Using Evolution Strategies",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2612.29913",
+    "title": "AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators",
+    "publication_year": 2026
+   }
+  ],
+  "backward": [
+   {
+    "doi": "https://doi.org/10.1109/cvpr.2016.90",
+    "title": "Deep Residual Learning for Image Recognition",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.1706.03762",
+    "title": "Attention Is All You Need",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1109/cvpr.2009.5206848",
+    "title": "ImageNet: A large-scale hierarchical image database",
+    "publication_year": 2009
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.1912.01703",
+    "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1109/cvpr.2018.00474",
+    "title": "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.1704.04861",
+    "title": "MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.1905.11946",
+    "title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.1605.08695",
+    "title": "TensorFlow: A system for large-scale machine learning",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1109/cvpr.2018.00286",
+    "title": "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1145/3079856.3080246",
+    "title": "In-Datacenter Performance Analysis of a Tensor Processing Unit",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.1609.07843",
+    "title": "Pointer Sentinel Mixture Models",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1109/jssc.2016.2616357",
+    "title": "Eyeriss: An Energy-Efficient Reconfigurable Accelerator for Deep Convolutional Neural Networks",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1017/cbo9781139172752",
+    "title": "Term Rewriting and All That",
+    "publication_year": 1998
+   },
+   {
+    "doi": null,
+    "title": "QEMU, a fast and portable dynamic translator",
+    "publication_year": 2005
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.1802.04799",
+    "title": "TVM: An Automated End-to-End Optimizing Compiler for Deep Learning",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.1512.01274",
+    "title": "MXNet: A Flexible and Efficient Machine Learning Library for Heterogeneous Distributed Systems",
+    "publication_year": 2015
+   },
+   {
+    "doi": null,
+    "title": "Towards End-To-End Speech Recognition with Recurrent Neural Networks",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1145/367177.367199",
+    "title": "Recursive functions of symbolic expressions and their computation by machine, Part I",
+    "publication_year": 1960
+   },
+   {
+    "doi": "https://doi.org/10.1145/2491956.2462176",
+    "title": "Halide: a language and compiler for optimizing parallelism, locality, and recomputation in image processing pipelines",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1109/isca.2016.30",
+    "title": "EIE: Efficient Inference Engine on Compressed Deep Neural Network",
+    "publication_year": 2016
+   },
+   {
+    "doi": null,
+    "title": "High Performance Convolutional Neural Networks for Document Processing",
+    "publication_year": 2006
+   },
+   {
+    "doi": "https://doi.org/10.1145/322186.322198",
+    "title": "Fast Decision Procedures Based on Congruence Closure",
+    "publication_year": 1980
+   },
+   {
+    "doi": "https://doi.org/10.1145/1815961.1815968",
+    "title": "Understanding sources of inefficiency in general-purpose chips",
+    "publication_year": 2010
+   },
+   {
+    "doi": "https://doi.org/10.1145/3360307",
+    "title": "A domain-specific supercomputer for training deep neural networks",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1109/mm.2019.2928962",
+    "title": "A Hardware\u2013Software Blueprint for Flexible Deep Learning Specialization",
+    "publication_year": 2019
+   },
+   {
+    "doi": null,
+    "title": "LAPACK Users' guide (third ed.)",
+    "publication_year": 1999
+   },
+   {
+    "doi": "https://doi.org/10.1145/1480881.1480915",
+    "title": "Equality saturation: a new approach to optimization",
+    "publication_year": 2009
+   },
+   {
+    "doi": "https://doi.org/10.1145/3289602.3293910",
+    "title": "HeteroCL: A Multi-Paradigm Programming Infrastructure for Software-Defined Reconfigurable Computing",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/1168857.1168906",
+    "title": "Automatic generation of peephole superoptimizers",
+    "publication_year": 2006
+   },
+   {
+    "doi": "https://doi.org/10.1145/3107953",
+    "title": "Programming Heterogeneous Systems from an Image Processing DSL",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1109/isca45697.2020.00071",
+    "title": "iPIM: Programmable In-Memory Image Processing Accelerator Using Near-Bank Architecture",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1145/512529.512566",
+    "title": "Denali: a goal-directed superoptimizer",
+    "publication_year": 2002
+   },
+   {
+    "doi": "https://doi.org/10.1145/267959.267960",
+    "title": "An approach for exploring code improving transformations",
+    "publication_year": 1997
+   },
+   {
+    "doi": "https://doi.org/10.1145/3373087.3375320",
+    "title": "HeteroHalide: From Image Processing DSL to Efficient FPGA Acceleration",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-540-32033-3_33",
+    "title": "Proof-Producing Congruence Closure",
+    "publication_year": 2005
+   },
+   {
+    "doi": null,
+    "title": "Binary translation using peephole superoptimizers",
+    "publication_year": 2008
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.1904.08368",
+    "title": "Relay: A High-Level Compiler for Deep Learning",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac.2018.8465794",
+    "title": "Formal Security Verification of Concurrent Firmware in SoCs using Instruction-Level Abstraction for Hardware",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.23919/vlsic.2019.8778002",
+    "title": "A 16nm 25mm2 SoC with a 54.5x Flexibility-Efficiency Range from Dual-Core Arm Cortex-A53 to eFPGA and Cache-Coherent Accelerators",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/368434.368808",
+    "title": "SystemC standard",
+    "publication_year": 2000
+   },
+   {
+    "doi": "https://doi.org/10.1007/3-540-56883-2_11",
+    "title": "A taste of rewrite systems",
+    "publication_year": 1993
+   },
+   {
+    "doi": "https://doi.org/10.1109/tcad.2017.2764482",
+    "title": "Template-Based Parameterized Synthesis of Uniform Instruction-Level Abstractions for SoC Verification",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1145/1706299.1706346",
+    "title": "Automatically generating instruction selectors using declarative machine descriptions",
+    "publication_year": 2010
+   },
+   {
+    "doi": "https://doi.org/10.1109/iccd.2014.6974675",
+    "title": "The ITRS MPU and SOC system drivers: Calibration and implications for design-based equivalent scaling in the roadmap",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-17462-0_21",
+    "title": "ILAng: A Modeling and Verification Platform for SoCs Using Instruction-Level Abstractions",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-53288-8_19",
+    "title": "fault: A Python Embedded Domain-Specific Language for Metaprogramming Portable Hardware Verification Components",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1145/3106343",
+    "title": "Extending Halide to Improve Software Development for Imaging DSPs",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-319-34019-7",
+    "title": "Instruction Selection",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1109/asap.2019.00013",
+    "title": "Understanding Performance Gains of Accelerator-Rich Architectures",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1109/globalsip.2015.7418272",
+    "title": "Rapid customization of image processors using Halide",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1109/tpami.2022.3206148",
+    "title": "ResMLP: Feedforward Networks for Image Classification With Data-Efficient Training",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1109/cgo51591.2021.9370308",
+    "title": "MLIR: Scaling Compiler Infrastructure for Domain Specific Computation",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1109/isca45697.2020.00045",
+    "title": "MLPerf Inference Benchmark",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1109/micro.2016.7783723",
+    "title": "Cambricon-X: An accelerator for sparse neural networks",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1145/3434304",
+    "title": "egg: Fast and extensible equality saturation",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1109/micro.2016.7783759",
+    "title": "Graphicionado: A high-performance and energy-efficient accelerator for graph analytics",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1109/isca.2016.32",
+    "title": "Minerva: Enabling Low-Power, Highly-Accurate Deep Neural Network Accelerators",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2101.01332",
+    "title": "Equality Saturation for Tensor Graph Superoptimization",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3519939.3523446",
+    "title": "Exocompilation for productive programming of hardware accelerators",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1145/3445814.3446712",
+    "title": "A compiler infrastructure for accelerator generators",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3445814.3446707",
+    "title": "Vectorization for digital signal processors via equality saturation",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3282444",
+    "title": "Instruction-Level Abstraction (ILA): A Uniform Specification for System-on-Chip (SoC) Verification",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac18072.2020.9218516",
+    "title": "Algorithm-Hardware Co-Design of Adaptive Floating-Point Encodings for Resilient Deep Learning Inference",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1145/3498717",
+    "title": "Verified tensor-program optimization via high-level scheduling rewrites",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1145/3469660",
+    "title": "Programming and Synthesis for Software-defined FPGA Acceleration: Status and Future Prospects",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac18072.2020.9218553",
+    "title": "Creating an Agile Hardware Design Flow",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1109/isscc42613.2021.9366062",
+    "title": "9.8 A 25mm2 SoC for IoT Devices with 18ms Noise-Robust Speech-to-Text Latency via Bayesian Speech Denoising and Attention-Based Sequence-to-Sequence DNN Speech Recognition in 16nm FinFET",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3460945.3464953",
+    "title": "Pure tensor program rewriting via access patterns (representation pearl)",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3428234",
+    "title": "Verifying and improving Halide\u2019s term rewriting system with program synthesis",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2105.03215",
+    "title": "Bring Your Own Codegen to Deep Learning Compiler",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3445814.3446720",
+    "title": "Effective simulation and debugging for a high-level hardware language using software compilers",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3497776.3517781",
+    "title": "Caviar: an e-graph based TRS for automatic code optimization",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1145/3559009.3569664",
+    "title": "Optimizing Regular Expressions via Rewrite-Guided Synthesis",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1145/1926385.1926451",
+    "title": "Resourceable, retargetable, modular instruction selection using a machine-independent, type-based tiling of low-level intermediate code",
+    "publication_year": 2011
+   },
+   {
+    "doi": "https://doi.org/10.1109/asp-dac58780.2024.10473916",
+    "title": "Exact Scheduling to Minimize Off-Chip Data Movement for Deep Learning Accelerators",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1145/3591622",
+    "title": "Optimizing Homomorphic Evaluation Circuits by Program Synthesis and Time-bounded Exhaustive Search",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2105.12858",
+    "title": "Compiling Halide Programs to Push-Memory Accelerators",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1109/sips50750.2020.9195237",
+    "title": "Optimizing Halide for Digital Signal Processors",
+    "publication_year": 2020
+   },
+   {
+    "doi": null,
+    "title": "Rounding",
+    "publication_year": 2021
+   }
+  ]
+ },
+ "erbsen21": {
+  "forward": [
+   {
+    "doi": "https://doi.org/10.32388/vv1661",
+    "title": "Challenges and Paths Towards AI for Software Engineering",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2609.04043",
+    "title": "Extending concurrent separation logic to the hardware level to verify the xv6 OS kernel on RISC-V with AI agents",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1145/3519939.3523434",
+    "title": "Islaris: verification of machine code against authoritative ISA semantics",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1145/3830454.3846615",
+    "title": "KEM-IND-CCA-Preserving Compilation of Jasmin's ML-KEM",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1145/3632902",
+    "title": "A Formalization of Core Why3 in Coq",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2501.08249",
+    "title": "Verifying Device Drivers with Pancake",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1145/3519939.3523706",
+    "title": "Relational compilation for performance-critical applications: extensible proof-producing translation of functional models into low-level code",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.34727/2022/isbn.978-3-85448-053-2",
+    "title": "Proceedings of the 22nd Conference on Formal Methods in Computer-Aided Design \u2013 FMCAD 2022",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1145/3579834",
+    "title": "Omnisemantics: Smooth Handling of Nondeterminism",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1145/3770743.3803983",
+    "title": "The Phantom of PCIe: Constraining Generative Artificial Intelligences for Practical Peripherals Trace Synthesizing",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1145/3808260",
+    "title": "The Downgrading Semantics of Memory Safety",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.62056/ahbn-4tw9",
+    "title": "Formally Verified Number-Theoretic Transform",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1145/3779031.3779088",
+    "title": "Foundational Verification of Running-Time Bounds for Interactive Programs",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1145/3831586.3838153",
+    "title": "SMT-based Deductive Verification of Device Drivers using the Pancake-to-Viper Transpiler",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2610.37244",
+    "title": "Preserving Separation Logic Specifications through Compilation",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1145/3656446",
+    "title": "Foundational Integration Verification of a Cryptographic Server",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.sysarc.2023.102928",
+    "title": "Compositional verification of embedded real-time systems",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1145/3763084",
+    "title": "Revamping Verilog Semantics for Foundational Verification",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1145/3632863",
+    "title": "An Axiomatic Basis for Computer Programming on the Relaxed Arm-A Architecture: The AxSL Logic",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1145/3729318",
+    "title": "Smooth, Integrated Proofs of Cryptographic Constant Time for Nondeterministic Programs and Compilers",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/dessert61349.2023.10416538",
+    "title": "Challenges Towards VR Technology: VR Architecture Optimization",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1145/3656439",
+    "title": "Live Verification in an Interactive Proof Assistant",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1145/3591279",
+    "title": "VMSL: A Separation Logic for Mechanised Robust Safety of Virtual Machines Communicating above FF-A",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1145/3694715.3695956",
+    "title": "Modular Verification of Secure and Leakage-Free Systems: From Application Specification to Circuit-Level Implementation",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2411.13459",
+    "title": "SoK: A Systems Perspective on Compound AI Threats and Countermeasures",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1145/3607833",
+    "title": "Flexible Instruction-Set Semantics via Abstract Monads (Experience Report)",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1145/3763052",
+    "title": "Pyrosome: Verified Compilation for Modular Metatheory",
+    "publication_year": 2025
+   },
+   {
+    "doi": null,
+    "title": "A Modern Eye on Separation Logic for Sequential Programs",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2104.00762",
+    "title": "Flexible Instruction-Set Semantics via Type Classes",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3607844",
+    "title": "Modularity, Code Specialization, and Zero-Cost Abstractions for Program Verification",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1145/3764860.3768335",
+    "title": "High-Fidelity Specification of Real-World Devices",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.29121/shodhai.v2.i2.2025.60",
+    "title": "IMPLEMENTING SVM AND ISOLATION FOREST IN DETECTING AND RESOLVING SIP TRUNK ISSUES",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.11591/ijai.v13.i1.pp430-439",
+    "title": "Intra-class deep learning object detection on embedded computer system",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.18178/ijiet.2024.14.1.2026",
+    "title": "Embedded System Training Kit for Artificial Intelligence",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1109/csf61375.2024.00023",
+    "title": "Bridging the Gap: Automated Analysis of Sancus",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.scico.2025.103366",
+    "title": "A programming framework for distributed computing continuum systems",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/csf57540.2023.00029",
+    "title": "A Generic Framework to Develop and Verify Security Mechanisms at the Microarchitectural Level: Application to Control-Flow Integrity",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1109/dessert65323.2024.11122129",
+    "title": "A Resilience Assurance Process Model for Enhancing Virtual Reality Architectural Design",
+    "publication_year": 2024
+   },
+   {
+    "doi": null,
+    "title": "CPS Semantics: Smoother Nondeterminism in Operational Semantics",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3625275.3625402",
+    "title": "The K2 Architecture for Trustworthy Hardware Security Modules",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.31891/2219-9365-2024-77-39",
+    "title": "\u0422\u0415\u0425\u041d\u041e\u041b\u041e\u0413\u0406\u042f \u0412\u0406\u0420\u0422\u0423\u0410\u041b\u042c\u041d\u041e\u0407 \u0420\u0415\u0410\u041b\u042c\u041d\u041e\u0421\u0422\u0406: \u041e\u041f\u0422\u0418\u041c\u0406\u0417\u0410\u0426\u0406\u042f \u0410\u0420\u0425\u0406\u0422\u0415\u041a\u0422\u0423\u0420\u0418 \u0421\u0418\u0421\u0422\u0415\u041c \u0412\u0406\u0420\u0422\u0423\u0410\u041b\u042c\u041d\u041e\u0407 \u0420\u0415\u0410\u041b\u042c\u041d\u041e\u0421\u0422\u0406",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.31891/2219-9365-2024-77-47",
+    "title": "GRID-STEP OPTIMIZATION OF THE PARAMETERS OF THERMAL IMPACT ON THE TECHNICAL SYSTEM",
+    "publication_year": 2024
+   },
+   {
+    "doi": null,
+    "title": "Sp\u00e9cification et v\u00e9rification formelle de m\u00e9canismes de s\u00e9curit\u00e9 pour processeurs RISC-V: Version non-finale",
+    "publication_year": 2024
+   },
+   {
+    "doi": null,
+    "title": "Foundational Verification of Running-Time Bounds for Interactive Programs",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/icpads67057.2025.11323130",
+    "title": "Write-Once, Prove-Once: A Reusable Framework for Secure Boot Verification in Rocq",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1145/3786762",
+    "title": "An Axiomatic Basis for Computer Programming on Relaxed Hardware Architectures: The AxSL Logics",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.70675/891d49afzfbdcz4d70zb622zb5d51abc3748",
+    "title": "Verified programming and secure integration of operating system libraries in Coq",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2607.27480",
+    "title": "Granite: A Modular Methodology for Foundational Verification of Hardware-Software Leakage Contracts",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2609.32877",
+    "title": "Multi-language Program Logics (Extended Version)",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2611.11117",
+    "title": "Keel: A Verified In-Kernel Proof Checker for Proof Carrying BPF",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2612.28652",
+    "title": "Proof-producing Derivation of a Modern Regular Expression Matcher in Rocq",
+    "publication_year": 2026
+   }
+  ],
+  "backward": [
+   {
+    "doi": "https://doi.org/10.1145/1629575.1629596",
+    "title": "seL4: formal verification of an OS kernel",
+    "publication_year": 2009
+   },
+   {
+    "doi": "https://doi.org/10.1145/1538788.1538814",
+    "title": "Formal verification of a realistic compiler",
+    "publication_year": 2009
+   },
+   {
+    "doi": "https://doi.org/10.1007/s10817-009-9155-4",
+    "title": "A Formally Verified Compiler Back-end",
+    "publication_year": 2009
+   },
+   {
+    "doi": "https://doi.org/10.1145/2535838.2535841",
+    "title": "CakeML: a verified implementation of ML",
+    "publication_year": 2014
+   },
+   {
+    "doi": null,
+    "title": "CertiKOS: an extensible architecture for building certified concurrent OS kernels",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1145/3132747.3132782",
+    "title": "Komodo: Using verification to disentangle secure-enclave hardware from software",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1007/s10817-018-9458-4",
+    "title": "Hammer for Coq: Automation for Dependent Type Theory",
+    "publication_year": 2018
+   },
+   {
+    "doi": null,
+    "title": "Ironclad apps: end-to-end security via automated full-system verification",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1145/2487241.2487248",
+    "title": "CompCertTSO: A Verified Compiler for Relaxed-Memory Concurrency",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1109/fccm.2019.00010",
+    "title": "Yosys+nextpnr: An Open Source Framework from Verilog to Bitstream for Commercial FPGAs",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/3110268",
+    "title": "Kami: a platform for high-level parametric hardware specification and its modular verification",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1145/2676726.2676975",
+    "title": "Deep Specifications and Certified Abstraction Layers",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1145/3341301.3359641",
+    "title": "Scaling symbolic evaluation for automated verification of systems code with Serval",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/3132747.3132748",
+    "title": "Hyperkernel: Push-Button Verification of an OS Kernel",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-319-63390-9_7",
+    "title": "SMTCoq: A Plug-In for Integrating SMT Solvers into Coq",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1007/bf00243131",
+    "title": "An approach to systems verification",
+    "publication_year": 1989
+   },
+   {
+    "doi": "https://doi.org/10.1109/12.214687",
+    "title": "Branch target buffer design and optimization",
+    "publication_year": 1993
+   },
+   {
+    "doi": "https://doi.org/10.1145/2676726.2676985",
+    "title": "Compositional CompCert",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.4230/lipics.snapl.2017.1",
+    "title": "Everest: Towards a Verified, Drop-in Replacement of HTTPS",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1145/1250734.1250743",
+    "title": "Certified self-modifying code",
+    "publication_year": 2007
+   },
+   {
+    "doi": "https://doi.org/10.1145/3293880.3294106",
+    "title": "From C to interaction trees: specifying, verifying, and testing a networked server",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/3290375",
+    "title": "An abstract stack based approach to verified compositional compilation to machine code",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-540-71209-1_44",
+    "title": "Hoare Logic for Realistically Modelled Machine Code",
+    "publication_year": 2007
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-540-87873-5_18",
+    "title": "The Verisoft Approach to Systems Verification",
+    "publication_year": 2008
+   },
+   {
+    "doi": null,
+    "title": "Nickel: a framework for design and verification of information flow control systems",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1145/3341301.3359647",
+    "title": "Verifying software network functions with no verification expertise",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/3314221.3314622",
+    "title": "Verified compilation on a verified processor",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/3236784",
+    "title": "Ready, set, verify! applying hs-to-coq to real-world Haskell code (experience report)",
+    "publication_year": 2018
+   },
+   {
+    "doi": null,
+    "title": "Formal Device and Programming Model for a Serial Interface.",
+    "publication_year": 2007
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-44914-8_16",
+    "title": "Connecting Higher-Order Separation Logic to a First-Order Outside World",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2104.00762",
+    "title": "Flexible Instruction-Set Semantics via Type Classes",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-642-16265-7_9",
+    "title": "From Operating-System Correctness to Pervasively Verified Applications",
+    "publication_year": 2010
+   }
+  ]
+ },
+ "erbsen24": {
+  "forward": [
+   {
+    "doi": "https://doi.org/10.32388/vv1661",
+    "title": "Challenges and Paths Towards AI for Software Engineering",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1145/3798229",
+    "title": "Scylla: Translating an Applicative Subset of C to Safe Rust",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1145/3805702",
+    "title": "Project Everest: Perspectives from Developing Industrial-Grade High-Assurance Software",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2609.04043",
+    "title": "Extending concurrent separation logic to the hardware level to verify the xv6 OS kernel on RISC-V with AI agents",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1145/3830454.3846615",
+    "title": "KEM-IND-CCA-Preserving Compilation of Jasmin's ML-KEM",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.62056/ahbn-4tw9",
+    "title": "Formally Verified Number-Theoretic Transform",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1145/3779031.3779088",
+    "title": "Foundational Verification of Running-Time Bounds for Interactive Programs",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1145/3704900",
+    "title": "Unifying Compositional Verification and Certified Compilation with a Three-Dimensional Refinement Algebra",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1145/3729318",
+    "title": "Smooth, Integrated Proofs of Cryptographic Constant Time for Nondeterministic Programs and Compilers",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1145/3694715.3695956",
+    "title": "Modular Verification of Secure and Leakage-Free Systems: From Application Specification to Circuit-Level Implementation",
+    "publication_year": 2024
+   },
+   {
+    "doi": null,
+    "title": "Foundational Verification of Running-Time Bounds for Interactive Programs",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.62056/absgvu7sf",
+    "title": "Extending RISC-V to Support Flexible-Radix Multiply-Accumulate Operations",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2607.28551",
+    "title": "Formalization of security",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.sysarc.2026.103943",
+    "title": "SeSBI: A formally specified RISC-V SBI firmware with hierarchical verification",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.32362/2500-316x-2026-14-5-9-25",
+    "title": "End-to-end verification of elliptic curve cryptographic primitives: From specification to secure code",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.5281/zenodo.24627295",
+    "title": "Compiler coverage versus candidate depth in fixed-budget constant-time repair selection",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2611.37502",
+    "title": "From Architectural Traces to Conditional Key-Recovery Bounds for Deterministic secp256k1 ECDSA",
+    "publication_year": 2026
+   }
+  ],
+  "backward": [
+   {
+    "doi": "https://doi.org/10.1145/2535838.2535841",
+    "title": "CakeML: a verified implementation of ML",
+    "publication_year": 2014
+   },
+   {
+    "doi": null,
+    "title": "CertiKOS: an extensible architecture for building certified concurrent OS kernels",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1145/3133956.3134043",
+    "title": "HACL*: A Verified Modern Cryptographic Library",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-319-21401-6_36",
+    "title": "KeYmaera X: An Axiomatic Tactical Theorem Prover for Hybrid Systems",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1145/2815400.2815402",
+    "title": "Using Crash Hoare logic for certifying the FSCQ file system",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1145/2676726.2676980",
+    "title": "Iris: Monoids and Invariants as an Orthogonal Basis for Concurrent Reasoning",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1145/3132747.3132782",
+    "title": "Komodo: Using verification to disentangle secure-enclave hardware from software",
+    "publication_year": 2017
+   },
+   {
+    "doi": null,
+    "title": "Ironclad apps: end-to-end security via automated full-system verification",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1017/cbo9781107256552",
+    "title": "Program Logics for Certified Compilers",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1145/3133956.3134078",
+    "title": "Jasmin: High-Assurance and High-Speed Cryptography",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1145/1411204.1411226",
+    "title": "Parametric higher-order abstract syntax for mechanized semantics",
+    "publication_year": 2008
+   },
+   {
+    "doi": "https://doi.org/10.1145/3110261",
+    "title": "Verified low-level programming embedded in F*",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1109/sp.2019.00005",
+    "title": "Simple High-Level Code for Cryptographic Arithmetic - With Proofs, Without Compromises",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1109/sp40000.2020.00114",
+    "title": "EverCrypt: A Fast, Verified, Cross-Platform Cryptographic Provider",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1145/3341301.3359641",
+    "title": "Scaling symbolic evaluation for automated verification of systems code with Serval",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/3132747.3132748",
+    "title": "Hyperkernel: Push-Button Verification of an OS Kernel",
+    "publication_year": 2017
+   },
+   {
+    "doi": null,
+    "title": "Push-button verification of file systems via crash refinement",
+    "publication_year": 2016
+   },
+   {
+    "doi": null,
+    "title": "Verified correctness and security of OpenSSL HMAC",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1145/3341301.3359632",
+    "title": "Verifying concurrent, crash-safe systems with Perennial",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1007/bf00243131",
+    "title": "An approach to systems verification",
+    "publication_year": 1989
+   },
+   {
+    "doi": "https://doi.org/10.1145/3192366.3192406",
+    "title": "VeriPhy: verified controller executables from verified cyber-physical system models",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1145/3068608",
+    "title": "IronFleet: proving safety and liveness of practical distributed systems",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1145/3132747.3132776",
+    "title": "Verifying a high-performance crash-safe file system using a tree specification",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1145/3293880.3294106",
+    "title": "From C to interaction trees: specifying, verifying, and testing a networked server",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/3453483.3454065",
+    "title": "Integration verification across software and hardware for a simple embedded system",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-540-87873-5_18",
+    "title": "The Verisoft Approach to Systems Verification",
+    "publication_year": 2008
+   },
+   {
+    "doi": "https://doi.org/10.1145/3133956.3133974",
+    "title": "Verified Correctness and Security of mbedTLS HMAC-DRBG",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1145/2813885.2737958",
+    "title": "Verdi: a framework for implementing and formally verifying distributed systems",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1145/2660267.2660370",
+    "title": "Verifying Curve25519 Software",
+    "publication_year": 2014
+   },
+   {
+    "doi": null,
+    "title": "Nickel: a framework for design and verification of information flow control systems",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1145/3341301.3359647",
+    "title": "Verifying software network functions with no verification expertise",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/3314221.3314622",
+    "title": "Verified compilation on a verified processor",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1109/sp46214.2022.9833621",
+    "title": "Noise: A Library of Verified High-Performance Secure Channel Protocol Implementations",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1145/3519939.3523706",
+    "title": "Relational compilation for performance-critical applications: extensible proof-producing translation of functional models into low-level code",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1145/3579834",
+    "title": "Omnisemantics: Smooth Handling of Nondeterminism",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1145/3341301.3359661",
+    "title": "Notary: a device for secure transaction approval",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-51054-1_7",
+    "title": "Extensible Extraction of Efficient Imperative Programs with Foreign Functions, Manually Managed Memory, and Proofs",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.4230/lipics.itp.2021.32",
+    "title": "Verifying an HTTP Key-Value Server with Interaction Trees and VST",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1017/s095679682100023x",
+    "title": "Cogent: uniqueness types and certifying compilation",
+    "publication_year": 2021
+   },
+   {
+    "doi": null,
+    "title": "Proving confidentiality in a file system using DISKSEC",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1109/csf51468.2021.00023",
+    "title": "A Coq proof of the correctness of X25519 in TweetNaCl",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3607833",
+    "title": "Flexible Instruction-Set Semantics via Abstract Monads (Experience Report)",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1145/3360562",
+    "title": "DeepSEA: a language for certified system software",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.4230/lipics.itp.2022.17",
+    "title": "Accelerating Verified-Compiler Development with a Verified Rewriting Engine",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1145/3498685",
+    "title": "Certifying derivation of state machines from coroutines",
+    "publication_year": 2022
+   }
+  ]
+ },
+ "galapagos": {
+  "forward": [
+   {
+    "doi": "https://doi.org/10.1145/3694715.3695952",
+    "title": "Verus: A Practical Foundation for Systems Verification",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1145/3805702",
+    "title": "Project Everest: Perspectives from Developing Industrial-Grade High-Assurance Software",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2611.05668",
+    "title": "Sundance: A Simple SMT Solver for Program Verification",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1109/sp61157.2025.00214",
+    "title": "Faster Verification of Faster Implementations: Combining Deductive and Circuit-Based Reasoning in EasyCrypt",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1145/3719027.3744814",
+    "title": "Jazzline: Composable CryptoLine Functional Correctness Proofs for Jasmin Programs",
+    "publication_year": 2025
+   },
+   {
+    "doi": null,
+    "title": "High-Assurance Post-Quantum Key Exchange",
+    "publication_year": 2026
+   }
+  ],
+  "backward": [
+   {
+    "doi": "https://doi.org/10.1090/s0025-5718-1965-0178586-1",
+    "title": "An Algorithm for the Machine Calculation of Complex Fourier Series",
+    "publication_year": 1965
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-540-78800-3_24",
+    "title": "Z3: An Efficient SMT Solver",
+    "publication_year": 2008
+   },
+   {
+    "doi": "https://doi.org/10.1145/3079856.3080246",
+    "title": "In-Datacenter Performance Analysis of a Tensor Processing Unit",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1090/s0025-5718-1985-0777282-x",
+    "title": "Modular Multiplication Without Trial Division",
+    "publication_year": 1985
+   },
+   {
+    "doi": "https://doi.org/10.1007/s102070100002",
+    "title": "The Elliptic Curve Digital Signature Algorithm (ECDSA)",
+    "publication_year": 2001
+   },
+   {
+    "doi": "https://doi.org/10.1145/237814.237838",
+    "title": "Generating hard instances of lattice problems (extended abstract)",
+    "publication_year": 1996
+   },
+   {
+    "doi": "https://doi.org/10.1145/1993498.1993532",
+    "title": "Finding and understanding bugs in C compilers",
+    "publication_year": 2011
+   },
+   {
+    "doi": "https://doi.org/10.1109/ipsn.2016.7460664",
+    "title": "DeepX: A Software Accelerator for Low-Power Deep Learning Inference on Mobile Devices",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1145/2815400.2815428",
+    "title": "IronFleet: proving practical distributed systems correct",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1145/3292548",
+    "title": "Post-Quantum Lattice-Based Cryptography Implementations: A Survey",
+    "publication_year": 2019
+   },
+   {
+    "doi": null,
+    "title": "Hilbert's 10th Problem",
+    "publication_year": 1993
+   },
+   {
+    "doi": "https://doi.org/10.1145/3133956.3134043",
+    "title": "HACL*: A Verified Modern Cryptographic Library",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-319-48965-0_8",
+    "title": "Speeding up the Number Theoretic Transform for Faster Ideal Lattice-Based Cryptography",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1145/3132747.3132782",
+    "title": "Komodo: Using verification to disentangle secure-enclave hardware from software",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1109/sp40001.2021.00008",
+    "title": "SoK: Computer-Aided Cryptography",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3290384",
+    "title": "ISA semantics for ARMv8-a, RISC-v, and CHERI-MIPS",
+    "publication_year": 2019
+   },
+   {
+    "doi": null,
+    "title": "Ironclad apps: end-to-end security via automated full-system verification",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1145/3133956.3134078",
+    "title": "Jasmin: High-Assurance and High-Speed Cryptography",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-642-19718-5_1",
+    "title": "Verified Software Toolchain",
+    "publication_year": 2011
+   },
+   {
+    "doi": null,
+    "title": "Design of the RISC-V Instruction Set Architecture",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1145/2701415",
+    "title": "Verification of a Cryptographic Primitive",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1109/sp.2019.00005",
+    "title": "Simple High-Level Code for Cryptographic Arithmetic - With Proofs, Without Compromises",
+    "publication_year": 2019
+   },
+   {
+    "doi": null,
+    "title": "Vale: Verifying High-Performance Cryptographic Assembly Code",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1109/sp40000.2020.00114",
+    "title": "EverCrypt: A Fast, Verified, Cross-Platform Cryptographic Provider",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1145/3081333.3081359",
+    "title": "DeepEye: Resource Efficient Local Execution of Multiple Deep Vision Models using Wearable Commodity Hardware",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-662-48324-4_33",
+    "title": "Efficient Ring-LWE Encryption on 8-Bit AVR Processors",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1145/2349896.2349905",
+    "title": "Undefined behavior: what happened to my code?",
+    "publication_year": 2012
+   },
+   {
+    "doi": "https://doi.org/10.1109/sp40000.2020.00028",
+    "title": "The Last Mile: High-Assurance and High-Speed Cryptographic Implementations",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1145/3314221.3314601",
+    "title": "A complete formal semantics of x86-64 user-level instruction set architecture",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/3300061.3345455",
+    "title": "MobiSR: Efficient On-Device Super-Resolution through Heterogeneous Mobile Processors",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1109/fmcad.2016.7886675",
+    "title": "Trustworthy specifications of ARM\u00ae v8-A and v8-M system level architecture",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-319-48869-1_5",
+    "title": "Constructing Semantic Models of Programs with the Software Analysis Workbench",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1145/3133956.3133974",
+    "title": "Verified Correctness and Security of mbedTLS HMAC-DRBG",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1145/2660267.2660370",
+    "title": "Verifying Curve25519 Software",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1145/3290376",
+    "title": "A verified, efficient embedding of a verifiable assembly language",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/2451116.2451148",
+    "title": "Verifying security invariants in ExpressOS",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1145/3519939.3523706",
+    "title": "Relational compilation for performance-critical applications: extensible proof-producing translation of functional models into low-level code",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-51054-1_7",
+    "title": "Extensible Extraction of Efficient Imperative Programs with Foreign Functions, Manually Managed Memory, and Proofs",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.46586/tches.v2022.i4.718-750",
+    "title": "Verified NTT Multiplications for NISTPQC KEM Lattice Finalists: Kyber, SABER, and NTRU",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1145/3133956.3134076",
+    "title": "Certified Verification of Algebraic Properties on Low-Level Mathematical Constructs in Cryptographic Programs",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1109/csf.2016.28",
+    "title": "A Verified Extensible Library of Elliptic Curves",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1109/msp.2016.125",
+    "title": "Automated Verification of Real-World Cryptographic Implementations",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-540-73595-3_5",
+    "title": "Automating Elementary Number-Theoretic Proofs Using Gr\u00f6bner Bases",
+    "publication_year": 2007
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-63618-0_9",
+    "title": "Verification of an Optimized NTT Algorithm",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-63618-0_7",
+    "title": "Verified Transformations and Hoare Logic: Beautiful Proofs for Ugly Assembly Language",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1145/3571786.3573017",
+    "title": "Generating Programs for Polynomial Multiplication with Correctness Assurance",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1145/3502491",
+    "title": "Armada: Automated Verification of Concurrent Code with Sound Semantic Extensibility",
+    "publication_year": 2022
+   }
+  ]
+ },
+ "hwcbmc17": {
+  "forward": [
+   {
+    "doi": "https://doi.org/10.1007/s11432-024-4155-7",
+    "title": "Large circuit models: opportunities and challenges",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2603.08738",
+    "title": "FormalRTL: Verified RTL Synthesis at Scale",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-032-22749-2_3",
+    "title": "A Case Study in Firmware Verification: Applying Formal Methods to Intel$$^\\circledR $$ TDX Module",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1109/tcad.2026.3666802",
+    "title": "FLAME: Enhancing Functional Coverage in Processor Verification via Large Language Models",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-57628-8_12",
+    "title": "Embedding Online Runtime Verification for Fault Disambiguation on Robonaut2",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac.2018.8465794",
+    "title": "Formal Security Verification of Concurrent Firmware in SoCs using Instruction-Level Abstraction for Hardware",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1109/iscas.2019.8702671",
+    "title": "Mesh Based Obfuscation of Analog Circuit Properties",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/3316781.3317807",
+    "title": "Early Concolic Testing of Embedded Binaries with Virtual Prototypes: A RISC-V Case Study",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/3316781.3323478",
+    "title": "Formal Verification of Security Critical Hardware-Firmware Interactions in Commercial SoCs",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1007/s11432-020-3308-4",
+    "title": "Advanced virtual prototyping for cyber-physical systems using RISC-V: implementation, verification and challenges",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.23919/date51398.2021.9474149",
+    "title": "An Effective Methodology for Integrating Concolic Testing with SystemC-based Virtual Prototypes",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1109/icess.2019.8782476",
+    "title": "End-to-End Concolic Testing for Hardware/Software Co-Validation",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2304.11489",
+    "title": "FVCARE:Formal Verification of Security Primitives in Resilient Embedded SoCs",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1109/iccad51958.2021.9643584",
+    "title": "Generating Architecture-Level Abstractions from RTL Designs for Processors and Accelerators Part I: Determining Architectural State Variables",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2001.01324",
+    "title": "Hardware/Software Co-verification Using Path-based Symbolic Execution",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1109/isvlsi65124.2025.11130337",
+    "title": "HW/SW Formal Co-Verification of Rust-based Designs Using Hardware Abstraction Model",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1145/3316781.3317756",
+    "title": "ACCESS: HW/SW Co-Equivalence Checking for Firmware Optimization",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1109/apccas.2018.8605710",
+    "title": "Transistor Sizing for Parameter Obfuscation of Analog Circuits Using Satisfiability Modulo Theory",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1109/vlsi-soc62099.2024.10767822",
+    "title": "Adaptable FWHW Formal Co-Verification of SoC RISC-V Components",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-41131-2_10",
+    "title": "Towards Formal Co-validation of Hardware and Software Timing Models of CPSs",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1109/access.2021.3131213",
+    "title": "Software/Hardware Co-Verification for Custom Instruction Set Processors",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1109/iiai-aai.2018.00033",
+    "title": "A Survey of Formal Techniques for Hardware/Software Co-verification",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1109/fdl.2019.8876945",
+    "title": "Systematic RISC-V based Firmware Design\u22c6",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.vlsi.2023.102089",
+    "title": "Hardware/software security co-verification and vulnerability detection: An information flow perspective",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.5287/ora-xoq55jarz",
+    "title": "Precise abstract interpretation of hardware designs",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.70675/1d79f521zac2fz4c89zae36z5157e79eec3f",
+    "title": "Approaches for analyzing security properties of smart objects",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-030-54828-5_6",
+    "title": "Verification of Embedded Software Binaries using Virtual Prototypes",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-981-97-9314-3_40",
+    "title": "Versatile Binary-Level Concolic Testing",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1109/compsac51774.2021.00186",
+    "title": "Software Safety Verification Framework based on Predicate Abstraction",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1109/isvlsi.2018.00049",
+    "title": "ARCHVerifyr: An Embedded Software-Driven Approach for Architecture Verification",
+    "publication_year": 2018
+   },
+   {
+    "doi": null,
+    "title": "ERTS 2022 proceedings",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-031-18174-0_6",
+    "title": "Verifizierung von eingebetteten Software-Bin\u00e4rdateien mit Hilfe virtueller Prototypen",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-031-28916-3_5",
+    "title": "Toward System-Level Assertions for Heterogeneous Systems",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.21275/sr24628131028",
+    "title": "FVCARE: Formal Verification of Security Primitives in Resilient Embedded SoCs",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1145/3803437.3806400",
+    "title": "EquivFusion: Unifying Hardware Equivalence Checking from Algorithms to Netlists via MLIR",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.26204/kluedo/13378",
+    "title": "Compositional Formal Verification of Automotive Firmware Designs",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.31649/vitce/2.2026.132",
+    "title": "Methods of functional and formal verification of digital systems: Theoretical analysis and experimental application to modules of varying complexity",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1109/jiot.2026.3723710",
+    "title": "Crashing Smarter and Catching Faster in IoT-Class FPGAs",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.48550/arxiv.2608.12684",
+    "title": "Spec-Driven Hardware Evolution via Executable Contract Refinement and Proof-Guided RTL Update",
+    "publication_year": 2026
+   }
+  ],
+  "backward": [
+   {
+    "doi": "https://doi.org/10.1007/978-3-540-78800-3_24",
+    "title": "Z3: An Efficient SMT Solver",
+    "publication_year": 2008
+   },
+   {
+    "doi": "https://doi.org/10.1007/11499107_5",
+    "title": "Effective Preprocessing in SAT Through Variable and Clause Elimination",
+    "publication_year": 2005
+   },
+   {
+    "doi": "https://doi.org/10.1145/775832.775928",
+    "title": "Behavioral consistency of C and verilog programs using bounded model checking",
+    "publication_year": 2003
+   },
+   {
+    "doi": "https://doi.org/10.1145/1146909.1146937",
+    "title": "SystemC transaction level models and RTL verification",
+    "publication_year": 2006
+   },
+   {
+    "doi": "https://doi.org/10.1145/1127908.1127920",
+    "title": "HW/SW co-verification of embedded systems using bounded model checking",
+    "publication_year": 2006
+   },
+   {
+    "doi": "https://doi.org/10.1109/fmcad.2013.6679400",
+    "title": "Formal co-validation of low-level hardware/software interfaces",
+    "publication_year": 2013
+   },
+   {
+    "doi": "https://doi.org/10.1145/1289927.1289937",
+    "title": "Verification of device drivers and intelligent controllers: a case study",
+    "publication_year": 2007
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac.2003.1219026",
+    "title": "Behavioral consistency of C and Verilog programs using bounded model checking",
+    "publication_year": 2004
+   },
+   {
+    "doi": "https://doi.org/10.1145/2024724.2024843",
+    "title": "Formal hardware/software co-verification by interval property checking with abstraction",
+    "publication_year": 2011
+   },
+   {
+    "doi": "https://doi.org/10.1145/2656075.2656080",
+    "title": "Automated firmware testing using firmware-hardware interaction patterns",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-642-12029-9_18",
+    "title": "An Automata-Theoretic Approach to Hardware/Software Co-verification",
+    "publication_year": 2010
+   },
+   {
+    "doi": null,
+    "title": "Accelerating arithmetic kernels with coherent attached FPGA coprocessors",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1109/mm.2014.69",
+    "title": "Giving Text Analytics a Boost",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1109/compsac.2007.231",
+    "title": "Unified Property Specification for Hardware/Software Co-Verification",
+    "publication_year": 2007
+   },
+   {
+    "doi": "https://doi.org/10.1109/fpl.2014.6927500",
+    "title": "Compiling text analytics queries to FPGAs",
+    "publication_year": 2014
+   },
+   {
+    "doi": "https://doi.org/10.1109/memcod.2007.371235",
+    "title": "Verification Driven Formal Architecture and Microarchitecture Modeling",
+    "publication_year": 2007
+   },
+   {
+    "doi": null,
+    "title": "Toward a Methodology for Unified Verification of Hardware/Software Co-designs",
+    "publication_year": 2015
+   }
+  ]
+ },
+ "aqed20": {
+  "forward": [
+   {
+    "doi": "https://doi.org/10.3390/computers14050189",
+    "title": "AHA: Design and Evaluation of Compute-Intensive Hardware Accelerators for AMD-Xilinx Zynq SoCs Using HLS IP Flow",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/iccad66269.2025.11240909",
+    "title": "Wit-HW: Bug Localization in Hardware Design Code via Witness Test Case Generation",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.23919/date58400.2024.10546664",
+    "title": "A Golden-Free Formal Method for Trojan Detection in Non-Interfering Accelerators",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1109/jproc.2023.3276941",
+    "title": "Micro/Nano Circuits and Systems Design and Design Automation: Challenges and Opportunities [Point of View]",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1145/3676536.3676755",
+    "title": "Single Instruction Isolation for RISC-V Vector Test Failures",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1145/3650729",
+    "title": "Toward Energy-efficient STT-MRAM-based Near Memory Computing Architecture for Embedded Systems",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1109/ticps.2025.3649161",
+    "title": "Alexis: Anomaly-Based Intrusion Detection in FPGA-Enabled Cyber-Physical Systems",
+    "publication_year": 2025
+   },
+   {
+    "doi": "https://doi.org/10.1109/iccad51958.2021.9643584",
+    "title": "Generating Architecture-Level Abstractions from RTL Designs for Processors and Accelerators Part I: Determining Architectural State Variables",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1109/iscas48785.2022.9937920",
+    "title": "Hardware Accelerator Design for Healthcare Applications: Review and Perspectives",
+    "publication_year": 2022
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac56929.2023.10247903",
+    "title": "G-QED: Generalized QED Pre-silicon Verification beyond Non-Interfering Hardware Accelerators",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.34727/2021/isbn.978-3-85448-046-4_12",
+    "title": "Scaling Up Hardware Accelerator Verification using A-QED with Functional Decomposition",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.1109/dac56929.2023.10247836",
+    "title": "Towards A Formally Verified Fully Homomorphic Encryption Compute Engine",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.34727/2020/isbn.978-3-85448-042-6_9",
+    "title": "A Theoretical Framework for Symbolic Quick Error Detection",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.34727/2020/isbn.978-3-85448-042-6",
+    "title": "Proceedings of the 20th Conference on Formal Methods in Computer-Aided Design \u2013 FMCAD 2020",
+    "publication_year": 2020
+   },
+   {
+    "doi": "https://doi.org/10.34727/2021/isbn.978-3-85448-046-4",
+    "title": "Proceedings of the 21st Conference on Formal Methods in Computer-Aided Design \u2013 FMCAD 2021",
+    "publication_year": 2021
+   },
+   {
+    "doi": "https://doi.org/10.36227/techrxiv.23305970",
+    "title": "Efficient Automation of Memory Model Development Workflow: Streamlining the Design and Optimization Process",
+    "publication_year": 2023
+   },
+   {
+    "doi": "https://doi.org/10.1561/3500000003",
+    "title": "QED and Symbolic QED: Dramatic Improvements in Pre-Silicon Verification and Post-Silicon Validation",
+    "publication_year": 2024
+   },
+   {
+    "doi": "https://doi.org/10.1109/itc-asia71864.2026.11710861",
+    "title": "Reconstruction-Guided Graph Embedding for Unsupervised Trojan Detection",
+    "publication_year": 2026
+   },
+   {
+    "doi": "https://doi.org/10.1109/itc64303.2026.00058",
+    "title": "From Threat Models to Scalable Methodologies for Formal Hardware Security Analysis",
+    "publication_year": 2026
+   }
+  ],
+  "backward": [
+   {
+    "doi": "https://doi.org/10.1145/360248.360251",
+    "title": "Formal verification of parallel programs",
+    "publication_year": 1976
+   },
+   {
+    "doi": "https://doi.org/10.1023/a:1011276507260",
+    "title": "Bounded Model Checking Using Satisfiability Solving",
+    "publication_year": 2001
+   },
+   {
+    "doi": "https://doi.org/10.1145/1095430.1081750",
+    "title": "CUTE: a concolic unit testing engine for C",
+    "publication_year": 2005
+   },
+   {
+    "doi": "https://doi.org/10.2197/ipsjjip.17.242",
+    "title": "Proposal and Quantitative Analysis of the CHStone Benchmark Program Suite for Practical C-based High-level Synthesis",
+    "publication_year": 2009
+   },
+   {
+    "doi": "https://doi.org/10.1145/3174243.3174255",
+    "title": "Rosetta: A Realistic High-Level Synthesis Benchmark Suite for Software Programmable FPGAs",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1145/2744769.2744921",
+    "title": "Trends in functional verification: a 2014 industry study",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1145/2744769.2744794",
+    "title": "An Analysis of Accelerator Coupling in Heterogeneous Architectures",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1145/2228360.2228512",
+    "title": "Architecture support for accelerator-rich CMPs",
+    "publication_year": 2012
+   },
+   {
+    "doi": "https://doi.org/10.1007/978-3-319-41540-6_3",
+    "title": "End-to-End Verification of \"Equation missing\" Processors with ISA-Formal",
+    "publication_year": 2016
+   },
+   {
+    "doi": "https://doi.org/10.1145/3282444",
+    "title": "Instruction-Level Abstraction (ILA): A Uniform Specification for System-on-Chip (SoC) Verification",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.23919/date.2019.8715004",
+    "title": "Processor Hardware Security Vulnerabilities and their Detection by Unique Program Execution Checking",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1145/3061639.3062208",
+    "title": "Bandwidth Optimization Through On-Chip Memory Restructuring for HLS",
+    "publication_year": 2017
+   },
+   {
+    "doi": "https://doi.org/10.1145/996566.996629",
+    "title": "Automatic abstraction and verification of verilog models",
+    "publication_year": 2004
+   },
+   {
+    "doi": "https://doi.org/10.1109/mm.2008.50",
+    "title": "Accelerator Architectures",
+    "publication_year": 2008
+   },
+   {
+    "doi": "https://doi.org/10.1109/iccad.2005.1560217",
+    "title": "Complementary use of runtime validation and model checking",
+    "publication_year": 2005
+   },
+   {
+    "doi": "https://doi.org/10.1109/tcad.2018.2834401",
+    "title": "Logic Bug Detection and Localization Using Symbolic Quick Error Detection",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.23919/date.2018.8341979",
+    "title": "Symbolic quick error detection using symbolic initial state for pre-silicon verification",
+    "publication_year": 2018
+   },
+   {
+    "doi": "https://doi.org/10.1147/jrd.2010.2059721",
+    "title": "A taxonomy of accelerator architectures and their programming models",
+    "publication_year": 2010
+   },
+   {
+    "doi": "https://doi.org/10.1109/test.2015.7342397",
+    "title": "A structured approach to post-silicon validation and debug using symbolic quick error detection",
+    "publication_year": 2015
+   },
+   {
+    "doi": "https://doi.org/10.1145/3289602.3293918",
+    "title": "Rapid Cycle-Accurate Simulator for High-Level Synthesis",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.23919/date.2019.8715271",
+    "title": "Symbolic QED Pre-silicon Verification for Automotive Microcontroller Cores: Industrial Case Study",
+    "publication_year": 2019
+   },
+   {
+    "doi": "https://doi.org/10.1007/bfb0031806",
+    "title": "Self-consistency checking",
+    "publication_year": 1996
+   },
+   {
+    "doi": "https://doi.org/10.1109/tcad.2018.2837103",
+    "title": "Hybrid Quick Error Detection: Validation and Debug of SoCs Through High-Level Synthesis",
+    "publication_year": 2018
+   }
+  ]
+ }
+}

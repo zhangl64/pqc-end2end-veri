@@ -1,24 +1,35 @@
-# Digest (2026-12-18) -- PAUSED
+# DIGEST (2026-12-23)
 
-## Review status
-- None: no stage has run. Project paused before stage 1.
+**Status:** stage 1 LITERATURE, resumed by the advisor for this stage only. After the slides
+the project returns to PAUSED (no experiments, no Gate 1).
 
-## Progress
-- Repo scaffolded from the pilot template (stage machine, review loop, reviewer agent with
-  extra hardware checks, PAUSED rule in CLAUDE.md).
-- TOPIC.md written as a research proposal: 4 research problems, 6 methods, 6 preliminary
-  observations from the pilot (labelled), light literature scan (abstracts only), 4 unranked
-  ideas, plan after resume.
+**Progress**
+- Direct + analogous review: 68 OpenAlex queries, 11 capped + 13 uncapped citation walks,
+  closest papers read in full (Parfait, Knox, Galapagos, Granite, ILA TODAES'18, FoldNTT, Park
+  2026a/b, Adams Bridge formal report). Files: refs/notes.md, gap-table.md, analogues.md,
+  ideas.md, search-log.md, raw/.
+- Gap (narrowed twice by review): no composed theorem that a PQC KEM split between C software
+  and an RTL accelerator computes FIPS 203, with one functional per-command spec used by both
+  proofs. The shared-abstraction idea itself exists since 2015 (ILA, AES/SHA accelerators);
+  industrial PQC proofs (Apple corecrypto) are software-only; Adams Bridge has block-level RTL
+  proofs without a software link.
+- Lead idea I1: ML-KEM via mlkem-native's contract-guarded backend slot + Adams Bridge NTT
+  engine and controller; I2 seam-bug validation; I3 accelerator leakage contracts.
 
-## Failures / caveats
-- Light scan only (OpenAlex + one web search); no paper read in full; Google Scholar not
-  used. Gap in TOPIC.md section 4 is a working hypothesis.
-- Pilot observations re-read from its logs, not re-run.
+**Failures / corrections**
+- CFNTT was wrongly filed as ML-KEM (it is Falcon); dropped as a target.
+- First walks were capped at 40/25 hits without saying so; redone uncapped.
+- Exact first-round WebSearch strings were not recorded.
 
-## Decisions I made
-- Status PAUSED with a separate `status:` line so the gate machinery stays untouched.
-- No scheduled task.
+**Decisions I made:** I1 lead with Adams Bridge as target (open, Apache-2.0, ML-KEM mode).
 
-## Need from advisor (when resuming)
-- TOPIC.md section 7: collaborator RTL access and terms; first target (HQC vs ML-KEM);
-  hardware tools available.
+**Review status:** 1-LITERATURE r1 revise (answered), r2 revise (answered), r3 pending.
+
+**Need from advisor**
+1. Google Scholar, DBLP and Semantic Scholar could not be searched (Scholar blocks automated
+   access, even from your desktop browser; the other two are not on the network allowlist).
+   Either allow api.semanticscholar.org and dblp.org in the environment, or run three Scholar
+   queries by hand: "end-to-end verification post-quantum accelerator", "formally verified
+   Kyber hardware software", "instruction-level abstraction cryptographic accelerator
+   firmware". Until then the novelty claim is labelled "not checked in Scholar".
+2. Collaborator RTL (Jiafeng's): still unknown whether it can be used; plan assumes open RTL.

@@ -212,3 +212,37 @@ correctness. A stronger shared contract (output = spec NTT) is the missing piece
 - **Adams Bridge paper** (https://doi.org/10.1109/paine71115.2026.11820003, abstract via ePrint
   2026/256): side-channel evaluated by TVLA; abstract does not mention formal verification
   (the repo report above does).
+
+## J. Added after review r2 (2026-12-23)
+
+**ILA predecessors (Subramanyan et al.)** - Template-based synthesis of ILAs for SoC
+verification, FMCAD 2015, https://doi.org/10.1109/FMCAD.2015.7542266, and the parameterized
+version, TCAD 2017, https://doi.org/10.1109/TCAD.2017.2764482 (both abstract; the ILA TODAES
+paper, read, says this line covered an 8051 microcontroller with SHA (and AES) accelerators
+and found 8 RTL bugs). The abstracts state the purpose directly: build a hardware abstraction,
+verify the RTL against it, and use it to verify firmware that drives the accelerators. So the
+idea "one abstraction shared by the firmware proof and the RTL check" is from 2015-2017, on
+SoCs with symmetric crypto accelerators. What they do not do (from abstracts and the TODAES
+summary): functional correctness of a public-key/PQC result against a standard, a C-level
+KEM proof, or a single composed theorem. **DATE 2016**, https://doi.org/10.3850/9783981537079_0793
+(abstract): information-flow (confidentiality/integrity) properties of firmware by symbolic
+execution, with hardware modelled by the abstraction.
+
+**Apple corecrypto** - Apple Security Research blog, 2026-05,
+https://security.apple.com/blog/formal-verification-corecrypto/ (read via fetch summary):
+ML-KEM and ML-DSA keygen/encaps/decaps/sign/verify verified at C (SAW vs a Cryptol model),
+Cryptol to Isabelle against FIPS 203/204 (manual Isabelle spec), ARM64 assembly proved
+equivalent to the C it replaces. Separately, the Public Key Accelerator (elliptic-curve
+hardware) was verified in Isabelle; the blog does not say the PKA proofs are composed with
+the software proofs, and the PKA is not PQC. Closest industrial work on both halves.
+
+**FireBridge** - arXiv 2603.25969, https://doi.org/10.48550/arxiv.2603.25969 (read):
+simulation-based hardware/firmware co-verification framework for systolic arrays and CGRAs;
+not formal, no crypto.
+
+**Rinne 2026** - Tampere thesis, FIPS 203 NTT on FPGA, https://trepo.tuni.fi/handle/10024/237342
+(title/record only): screened as hardware implementation with simulation/test-vector
+verification by title; not read; not formal per its record title. Kept as context.
+
+**Erbsen PLDI 2024 correction**: per its abstract the server is specified down to machine code;
+the Kami processor layer belongs to the 2021 paper.
