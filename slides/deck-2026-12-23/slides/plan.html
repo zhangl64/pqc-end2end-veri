@@ -1,14 +1,14 @@
 <section id="plan" class="alt">
 <p class="eyebrow">Detailed plan</p>
-<h2>Kill experiments first, success fixed in advance</h2>
+<h2>Kill experiments first, fallback rule fixed in advance</h2>
 <div class="grid3">
-<div class="card"><p class="tag">Month 1 · kill experiments</p><p><b>K1</b> Open tools elaborate Adams Bridge and prove one ML-KEM NTT command against the contract in under 1 hour.</p><p style="margin-top:12px"><b>K2</b> No existing proof in the Caliptra firmware or driver repositories.</p><p style="margin-top:12px"><b>K3</b> Google Scholar check finds no composed PQC proof.</p></div>
-<div class="card"><p class="tag">Months 2–9 · build</p><p>Write contract C for NTT, inverse NTT and point-wise multiply. Re-run the mlkem-native CBMC proofs with C in the backend slot. Prove each command on RTL by k-induction, reusing LUBIS assertions. Compose. Re-inject known seam bugs; each must break a proof.</p></div>
-<div class="card"><p class="tag">Success and failure</p><p><b>Success:</b> unbounded proofs of ≥ 3 commands and a composed ML-KEM-768 statement, with every assumption logged.</p><p style="margin-top:12px"><b>Failure:</b> K1 fails with open and EBMC flows; then switch to a smaller open NTT core or HQC hardware.</p></div>
+<div class="card"><p class="tag">Month 1 · kill experiments</p><p><b>K1</b> Open tools elaborate Adams Bridge and prove one ML-KEM NTT command against its contract, unbounded, in under 1 hour.</p><p style="margin-top:12px"><b>K1′</b> Same for one HQC block (HSPA multiplier) after checking it against today’s HQC.</p><p style="margin-top:12px"><b>K2</b> No existing proof in the Caliptra firmware or driver code.</p></div>
+<div class="card"><p class="tag">Months 2–11 · build</p><p>Write contracts for NTT, inverse NTT, point-wise multiply (A) and sparse multiply, RM and RS decode (B). Put them into the CBMC proofs. Prove each block on RTL by k-induction. Compose. Re-inject known seam bugs; each must break a proof.</p></div>
+<div class="card"><p class="tag">Success, failure, fallback</p><p><b>Success:</b> unbounded proofs of ≥ 3 commands per case study and a composed KEM statement, every assumption logged.</p><p style="margin-top:12px"><b>Fallback:</b> K1 or decision D (month 5: one command refined and used in the C proof) fails → HQC only.</p></div>
 </div>
-<div class="row" style="margin-top:36px">
-<p style="flex:1" class="small"><b>Risks:</b> SystemVerilog support in open tools; NTT proof depth; the composition step staying on paper; Adams Bridge changing upstream (pin a commit).</p>
-<p style="flex:1" class="small"><b>Then (RP3):</b> extend contract C with a latency class and prove the RTL meets it, so the pilot’s binary constant-time check can treat accelerator calls soundly.</p>
+<div class="row" style="margin-top:32px">
+<p style="flex:1" class="small"><b>Risks:</b> SystemVerilog and VHDL support in open tools; NTT proof depth; HQC RTL spec drift; the composition step staying on paper.</p>
+<p style="flex:1" class="small"><b>Then (RP3):</b> add a latency class to each contract and prove the RTL meets it, so binary constant-time checks can treat accelerator calls soundly.</p>
 </div>
 <aside>All criteria here are proposals for your reaction; they become binding only at a real Gate 1.</aside>
 </section>

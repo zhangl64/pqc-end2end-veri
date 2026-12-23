@@ -3,11 +3,11 @@
 <h2>One contract, two proofs, one composed theorem</h2>
 <div style="position:relative;width:1664px;height:640px">
 <svg style="position:absolute;left:0;top:0" width="1664" height="640" viewBox="0 0 1664 640" aria-label="Arrows: spec feeds the contract; the contract feeds both proofs; both proofs feed the composed theorem"><g stroke="#14213D" stroke-width="4" fill="none"><line x1="832" y1="110" x2="832" y2="166"/><line x1="640" y1="300" x2="400" y2="366"/><line x1="1024" y1="300" x2="1264" y2="366"/><line x1="400" y1="520" x2="560" y2="556"/><line x1="1264" y1="520" x2="1104" y2="556"/></g></svg>
-<div class="box" style="left:532px;top:0;width:600px;height:110px;background:#14213D"><h3 style="color:#F7F6F2;margin:0">FIPS 203 specification</h3><p style="color:#BFD0E0;font-size:24px">NTT, multiply, sample, encode</p></div>
+<div class="box" style="left:532px;top:0;width:600px;height:110px;background:#14213D"><h3 style="color:#F7F6F2;margin:0">Scheme spec: FIPS 203 or HQC</h3><p style="color:#BFD0E0;font-size:24px">NTT, multiply, sample, encode</p></div>
 <div class="box" style="left:432px;top:170px;width:800px;height:130px;background:#C96A1B"><h3 style="color:#FFF8F0;margin:0">Per-command accelerator contract C</h3><p style="color:#FFF8F0;font-size:24px">inputs, outputs = spec function, handshake, reset, latency class</p></div>
-<div class="box" style="left:0;top:370px;width:720px;height:150px;background:#FFFFFF;border:3px solid #2B6F8E"><h3>(a) Software proof assumes C</h3><p>CBMC on mlkem-native (or pilot HQC) with the backend call replaced by C</p></div>
+<div class="box" style="left:0;top:370px;width:720px;height:150px;background:#FFFFFF;border:3px solid #2B6F8E"><h3>(a) Software proof assumes C</h3><p>CBMC on mlkem-native (A) and the pilot’s HQC (B), accelerator call replaced by C</p></div>
 <div class="box" style="left:944px;top:370px;width:720px;height:150px;background:#FFFFFF;border:3px solid #14213D"><h3>(b) RTL proof guarantees C</h3><p>SymbiYosys / EBMC, k-induction, reusing existing block assertions</p></div>
-<div class="box" style="left:232px;top:560px;width:1200px;height:80px;background:#E9ECEF;border:3px dashed #14213D;padding:16px 24px"><p style="color:#14213D;font-weight:600">Assume-guarantee composition: the KEM on CPU + accelerator computes FIPS 203</p></div>
+<div class="box" style="left:232px;top:560px;width:1200px;height:80px;background:#E9ECEF;border:3px dashed #14213D;padding:16px 24px"><p style="color:#14213D;font-weight:600">Assume-guarantee composition: the KEM on CPU + accelerator computes its spec</p></div>
 </div>
 <aside>The novelty is not the shared abstraction (ILA, 2015) but a functional PQC contract used by both an automated C proof and an RTL proof on existing, human-written hardware, composed into one statement.</aside>
 </section>

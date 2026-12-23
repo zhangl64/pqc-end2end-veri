@@ -202,3 +202,22 @@ walks.json); the hit counts below are from those files.
   https://doi.org/10.1109/isvlsi65124.2025.11130337), Formal Firmware Verification of an
   At-Scale VM-level TEE (HOST 2026, https://doi.org/10.1109/host68814.2026.11604884); both
   without crypto accelerators by title.
+
+### Round 5: advisor-requested novelty searches (2026-12-23 UTC)
+- OpenAlex (top 25 each, raw in refs/raw/novelty_round5.json): "end-to-end verification
+  post-quantum accelerator"; "formally verified Kyber hardware software"; "instruction-level
+  abstraction cryptographic accelerator firmware"; "hardware software co-verification
+  post-quantum cryptography"; "formal verification HQC hardware accelerator"; "verified driver
+  cryptographic accelerator RTL proof composition". Screened by title: no composed SW+RTL
+  proof for a PQC scheme; only already-known items (ILA line, Galapagos, masked-NTT, FoldNTT,
+  aLEAKator, HIVE).
+- WebSearch (extended): '"end-to-end" formal proof post-quantum "hardware accelerator"
+  software composition Coq OR Lean OR Isabelle ML-KEM OR HQC 2026' -> no composed proof;
+  'open source HQC hardware implementation Verilog GitHub RTL accelerator HQC-128' and
+  'open source ML-KEM Kyber hardware accelerator Verilog GitHub license FPGA RTL' -> design
+  list in notes L; 'Jiafeng Xie HQC LEAP LEAH accelerator source code GitHub' -> Villanova
+  lab page, HSPA, ePrint 2026/763 and 2026/764.
+- DBLP API (dblp.org) and Semantic Scholar API (api.semanticscholar.org): proxy answer
+  "no rule or network setting allows this host". Not searched; hosts to allow: dblp.org,
+  api.semanticscholar.org.
+- Google Scholar: not attempted again (bot check; no workaround by policy). Still unchecked.

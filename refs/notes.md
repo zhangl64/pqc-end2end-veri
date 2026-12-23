@@ -276,3 +276,15 @@ HQC) proved with automated tools (CBMC, SymbiYosys) instead of a Coq-native driv
 - Recent verified ML-KEM software to note (software only, abstract-level, per the reviewer):
   ePrint 2025/1607, https://eprint.iacr.org/2025/1607; ePrint 2026/1624,
   https://eprint.iacr.org/2026/1624. Not opened by me; context only.
+
+## L. Public accelerator sources for the case studies (checked 2026-12-23)
+
+| Design | Scheme / blocks | HDL | License | Pin | Notes |
+|---|---|---|---|---|---|
+| Adams Bridge (chipsalliance/adams-bridge) | ML-KEM + ML-DSA, NTT engine, controller | SystemVerilog | Apache-2.0 (LICENSE file) | main ef36ef9 | LUBIS block-level assertion suite in formal/ |
+| pqc-hqc-hardware (caslab-code, Deshpande et al., SAC 2023, ePrint 2022/1183) | HQC-128/192/256 full KEM: poly_mult, RM and RS decoders (hqc_rmdecod_*, hqc_rsdecod_*), SHAKE256, fixed-weight sampler | Verilog (71 .v files) | GPL-3.0 | ef5d5d7 (2023-10-29) | Round-4-era HQC; arithmetic blocks match the pilot's contracted functions (vect_mul, reed_muller_decode, reed_solomon_decode); GPL means we fetch it by pinned commit, never vendor it |
+| HSPA (github.com/nobsessive/HSPA, ACM TECS 2024) | HQC sparse polynomial multiplication | VHDL | MIT | e5cf451 | README contributors: P. He, Y. Tu, T. Bao, C. K. Koç, Jiafeng Xie (Villanova). Also on the Villanova SAC lab page (Prof. Jiafeng (Harvest) Xie) with older Binary Ring-LWE code zips. VHDL needs GHDL + the Yosys GHDL plugin |
+| LEAH (ePrint 2026/763) and CEDAR (ePrint 2026/764), Tu, (Bao,) Xie | HQC full accelerator; RS-RM decoder | n/a | paper CC BY; no code link | - | No public source found |
+
+ML-KEM alternatives found by web search are small personal repositories (single NTT butterflies, student coprocessors), not used. Adams Bridge stays the ML-KEM target.
+Whether the Villanova Jiafeng Xie is the advisor's collaborator is not established by these sources; the advisor should confirm.

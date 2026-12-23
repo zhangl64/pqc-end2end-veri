@@ -1,15 +1,14 @@
 <section id="target">
-<p class="eyebrow">Target and tools</p>
-<h2>Open designs first: ML-KEM with Adams Bridge</h2>
-<div class="grid3">
-<div class="card"><p class="tag">Software</p><h3>mlkem-native</h3><p>Already proved with CBMC; has a contract-guarded backend slot for accelerators. Fallback: our pilot’s HQC C code.</p></div>
-<div class="card"><p class="tag">Hardware</p><h3>Adams Bridge</h3><p>Open (Apache-2.0) ML-KEM/ML-DSA accelerator in Caliptra. NTT engine and command controller; 1,724 existing block assertions to reuse as lemmas.</p></div>
-<div class="card"><p class="tag">Tools</p><h3>Open and automated</h3><p>CBMC for C; Yosys, SymbiYosys or EBMC for RTL; a small composition argument on paper, then mechanised if time allows.</p></div>
+<p class="eyebrow">Two case studies, one method</p>
+<h2>ML-KEM and HQC, both on public hardware</h2>
+<div class="grid2">
+<div class="card"><p class="tag">Case study A · lattice</p><h3>ML-KEM</h3><p><b>Software:</b> mlkem-native, already proved with CBMC, with a contract-guarded slot for accelerators.</p><p style="margin-top:12px"><b>Hardware:</b> Adams Bridge (Caliptra, Apache-2.0, SystemVerilog): NTT engine and command controller, 1,724 existing block assertions to reuse.</p></div>
+<div class="card"><p class="tag">Case study B · code-based</p><h3>HQC</h3><p><b>Software:</b> our pilot’s HQC proofs, whose contracts already isolate the multiplier and the Reed–Muller and Reed–Solomon decoders.</p><p style="margin-top:12px"><b>Hardware:</b> HSPA sparse multiplier (MIT, VHDL, Villanova lab incl. Jiafeng Xie) and the Yale HQC design’s decoders (GPL-3.0, Verilog).</p></div>
 </div>
-<div class="row" style="margin-top:40px">
-<p style="flex:1"><b>Why not CFNTT?</b> It is a Falcon NTT (q = 12289) with its control FSM never released: dropped after review.</p>
-<p style="flex:1"><b>Collaborator RTL:</b> Jiafeng’s designs (e.g. HQC accelerators) slot in later if sharing is agreed; nothing assumes them.</p>
+<div class="row" style="margin-top:36px">
+<p style="flex:1" class="small"><b>Why two:</b> different arithmetic (NTT over Z<sub>q</sub> vs GF(2) polynomials and decoders) shows the method is not tied to one scheme.</p>
+<p style="flex:1" class="small"><b>Caveats:</b> the HQC RTL follows the 2023 spec, so each block is checked against today’s HQC in month 1; GPL code is fetched by pinned commit, not copied.</p>
 </div>
-<p class="source">Adams Bridge repo chipsalliance/adams-bridge, formal report at main ef36ef9 (read). mlkem-native 55fb700. Tool choice is a plan, not yet tried on this RTL.</p>
-<aside>Biggest practical risk: whether open tools can elaborate Adams Bridge’s SystemVerilog. That is kill experiment K1.</aside>
+<p class="source">Adams Bridge main ef36ef9; caslab-code/pqc-hqc-hardware ef5d5d7; nobsessive/HSPA e5cf451; mlkem-native 55fb700 (all opened). Tools: CBMC; Yosys/SymbiYosys or EBMC (GHDL plugin for VHDL). Plan, not yet run.</p>
+<aside>HSPA lists Jiafeng Xie (Villanova) among its contributors; please confirm that is your collaborator. LEAH and CEDAR from the same lab have no public code, so they are not used.</aside>
 </section>

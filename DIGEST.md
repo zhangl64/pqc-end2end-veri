@@ -26,13 +26,17 @@ No experiments, no Gate 1.
 
 **Review status:** 1-LITERATURE r1, r2, r3 all REVISE, every issue answered (reviews/1-LITERATURE-2026-12-22-r3.md). Three rounds without a pass, so per the rules the stage closes with the items below for you.
 
+**Update 2026-12-23 (advisor answers):** one proposal, two case studies. A: ML-KEM
+(mlkem-native + Adams Bridge, Apache-2.0). B: HQC (pilot C proofs + HSPA multiplier, MIT,
+VHDL; Yale pqc-hqc-hardware RM/RS decoders, GPL-3.0, Verilog). Fallback rule fixed in
+refs/ideas.md: if K1 (month 1) or decision D (month 5) fails for ML-KEM, HQC only. Plan now
+15 months (estimated). Round-5 novelty searches (OpenAlex + web): still no composed PQC proof.
+
 **Need from advisor**
-0. Your reaction to the direction: ML-KEM + Adams Bridge first, or HQC hardware first to match the pilot?
-1. Google Scholar, DBLP and Semantic Scholar could not be searched (Scholar blocks automated
-   access, even from your desktop browser; the other two are not on the network allowlist).
-   Either allow api.semanticscholar.org and dblp.org in the environment, or run three Scholar
-   queries by hand: "end-to-end verification post-quantum accelerator", "formally verified
-   Kyber hardware software", "instruction-level abstraction cryptographic accelerator
-   firmware". Until then the novelty claim is labelled "not checked in Scholar".
-2. Open review items: the reviewer found two close works my searches missed (2015-17 ILA work; Google's Silver Oak, a Coq proof of a SHA-256 driver plus circuit). Both are now credited and the claim is narrowed, but this shows OpenAlex-only search misses workshop/repo work. One deferred analogue (Rosemeyer 2025, binary checked against Ibex RTL).
-3. Collaborator RTL (Jiafeng's): still unknown whether it can be used; plan assumes open RTL.
+1. Allow dblp.org and api.semanticscholar.org in the environment; Google Scholar still
+   needs three manual queries: "end-to-end verification post-quantum accelerator",
+   "formally verified Kyber hardware software", "instruction-level abstraction
+   cryptographic accelerator firmware".
+2. Confirm whether HSPA's Jiafeng Xie (Villanova) is your collaborator (plan does not depend
+   on it).
+3. Say when to start (project stays PAUSED).

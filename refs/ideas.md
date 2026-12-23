@@ -73,3 +73,18 @@ ePrint only (Google Scholar blocked; see search-log). Not yet a proposal (no Gat
 ## Decision
 I1 is the lead (highest novelty, directly reuses the pilot). I2 becomes its validation, I3 its
 second year. All three go to the advisor in the slide deck for reaction, not as Gate 1.
+
+## Revision 2026-12-23 (advisor: one proposal, two case studies)
+Advisor (FEEDBACK, 12-23): "both, one proposal, two case studies ... if ML-KEM's results are
+not supportive for our proposed method, HQC would be good enough"; use public designs only.
+- Case study A, ML-KEM: mlkem-native (CBMC, backend slot) + Adams Bridge (Apache-2.0).
+- Case study B, HQC: pilot HQC v5.1.1 C proofs, whose contracts already isolate vect_mul,
+  reed_muller_decode and reed_solomon_decode, + public RTL for exactly those blocks:
+  HSPA sparse multiplier (MIT, VHDL) and caslab pqc-hqc-hardware RM/RS decoders (GPL-3.0,
+  Verilog). Caveat: the RTL follows round-4 HQC; block arithmetic is unchanged in our reading
+  of the parameters (n = 17669 for HQC-1 matches) but must be checked per block in month 1.
+- Fallback rule (fixed now): ML-KEM counts as supportive if (K1) by end of month 1 open tools
+  prove one Adams Bridge NTT command against its contract, unbounded, in under 1 h, and (D)
+  by end of month 5 at least one command is refined on RTL and its contract is used in the
+  mlkem-native CBMC proof. If K1 or D fails, case study A stops and HQC becomes the only case
+  study from the next month; the remaining months move to B.

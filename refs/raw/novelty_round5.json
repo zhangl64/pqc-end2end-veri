@@ -1,0 +1,914 @@
+{
+ "end-to-end verification post-quantum accelerator": [
+  {
+   "doi": "https://doi.org/10.46586/tches.v2022.i1.414-460",
+   "title": "Masked Accelerators and Instruction Set Extensions for Post-Quantum Cryptography",
+   "publication_year": 2021,
+   "cited_by_count": 125
+  },
+  {
+   "doi": "https://doi.org/10.46586/tches.v2020.i4.239-280",
+   "title": "RISQ-V: Tightly Coupled RISC-V Accelerators for Post-Quantum Cryptography",
+   "publication_year": 2020,
+   "cited_by_count": 228
+  },
+  {
+   "doi": "https://doi.org/10.62056/anxrdkmol",
+   "title": "How to Benchmark Post-Quantum Accelerators",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.46586/tches.v2018.i1.18-39",
+   "title": "FPGA-based Accelerator for Post-Quantum Signature Scheme SPHINCS-256",
+   "publication_year": 2018,
+   "cited_by_count": 39
+  },
+  {
+   "doi": "https://doi.org/10.23919/date48585.2020.9116502",
+   "title": "Quantum Computer Architecture: Towards Full-Stack Quantum Accelerators",
+   "publication_year": 2020,
+   "cited_by_count": 65
+  },
+  {
+   "doi": "https://doi.org/10.70675/daad8da9zccbez4be6zba81z64543f0fee24",
+   "title": "Secure hardware accelerators for post-quantum cryptography",
+   "publication_year": 2020,
+   "cited_by_count": 3
+  },
+  {
+   "doi": "https://doi.org/10.1109/qce60285.2024.00097",
+   "title": "Integration of Quantum Accelerators into HPC: Toward a Unified Quantum Platform",
+   "publication_year": 2024,
+   "cited_by_count": 44
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2204.06153",
+   "title": "An End-to-End Analysis of EMFI on Bit-sliced Post-Quantum Implementations",
+   "publication_year": 2022,
+   "cited_by_count": 7
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2102.02035",
+   "title": "Quantum Accelerator Stack: A Research Roadmap",
+   "publication_year": 2021,
+   "cited_by_count": 27
+  },
+  {
+   "doi": "https://doi.org/10.3390/electronics14193908",
+   "title": "HySecure: FPGA-Based Hybrid Post-Quantum and Classical Cryptography Platform for End-to-End IoT Security",
+   "publication_year": 2025,
+   "cited_by_count": 14
+  },
+  {
+   "doi": "https://doi.org/10.1145/3634737.3657016",
+   "title": "REPQC: Reverse Engineering and Backdooring Hardware Accelerators for Post-quantum Cryptography",
+   "publication_year": 2024,
+   "cited_by_count": 9
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2604.15249",
+   "title": "Structural Dependency Analysis for Masked NTT Hardware: Scalable Pre-Silicon Verification of Post-Quantum Cryptographic Accelerators",
+   "publication_year": 2026,
+   "cited_by_count": 4
+  },
+  {
+   "doi": "https://doi.org/10.1145/3378164",
+   "title": "Synthesis of Flexible Accelerators for Early Adoption of Ring-LWE Post-quantum Cryptography",
+   "publication_year": 2020,
+   "cited_by_count": 16
+  },
+  {
+   "doi": "https://doi.org/10.1109/iolts60994.2024.10616067",
+   "title": "Hardware Accelerator for FIPS 202 Hash Functions in Post-Quantum Ready SoCs",
+   "publication_year": 2024,
+   "cited_by_count": 13
+  },
+  {
+   "doi": "https://doi.org/10.5281/zenodo.24735952",
+   "title": "The End of the Myth of Unbreakable Post-Quantum Cryptography. (1).",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.1145/3569457",
+   "title": "FPGA Implementation of Compact Hardware Accelerators for Ring-Binary-LWE-based Post-quantum Cryptography",
+   "publication_year": 2023,
+   "cited_by_count": 36
+  },
+  {
+   "doi": "https://doi.org/10.1364/ofc.2024.m1g.4",
+   "title": "First Line-rate End-to-End Post-Quantum Encrypted Optical Fiber Link Using Data Processing Units (DPUs)",
+   "publication_year": 2024,
+   "cited_by_count": 8
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2308.06621",
+   "title": "PQC-HA: A Framework for Prototyping and In-Hardware Evaluation of Post-Quantum Cryptography Hardware Accelerators",
+   "publication_year": 2023,
+   "cited_by_count": 7
+  },
+  {
+   "doi": "https://doi.org/10.37005/2071-9612-2020-1-52-84",
+   "title": "Quantum supremacy in end-to-end intelligent IT. Pt. I:Quantum software engineering\u2013quantum gate level applied models simulators",
+   "publication_year": 2020,
+   "cited_by_count": 5
+  },
+  {
+   "doi": "https://doi.org/10.37005/2071-9612-2020-2-115-176",
+   "title": "Quantum supremacy in end-to-end intelligent IT. PT. III. Quantum software engineering \u2013 quantum approximate optimization algorithm on small quantum processors",
+   "publication_year": 2020,
+   "cited_by_count": 1
+  },
+  {
+   "doi": "https://doi.org/10.3390/electronics15020475",
+   "title": "Lattice-Based Cryptographic Accelerators for the Post-Quantum Era: Architectures, Optimizations, and Implementation Challenges",
+   "publication_year": 2026,
+   "cited_by_count": 11
+  },
+  {
+   "doi": "https://doi.org/10.1109/qce65121.2025.10286",
+   "title": "Towards System-Level Quantum-Accelerator Integration",
+   "publication_year": 2025,
+   "cited_by_count": 10
+  },
+  {
+   "doi": "https://doi.org/10.3390/s23218744",
+   "title": "Post-Quantum Security: Opportunities and Challenges",
+   "publication_year": 2023,
+   "cited_by_count": 150
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2609.04058",
+   "title": "AI-Assisted Design of a Post-Quantum Cryptographic Accelerator: A Deployed-Silicon Case Study",
+   "publication_year": 2026,
+   "cited_by_count": 2
+  },
+  {
+   "doi": "https://doi.org/10.1145/3773656.3773669",
+   "title": "The Munich Quantum Software Stack: Connecting End Users, Integrating Diverse Quantum Technologies, Accelerating HPC",
+   "publication_year": 2026,
+   "cited_by_count": 50
+  }
+ ],
+ "formally verified Kyber hardware software": [
+  {
+   "doi": "https://doi.org/10.1145/3605769.3623992",
+   "title": "A Side-Channel Attack on a Masked Hardware Implementation of CRYSTALS-Kyber",
+   "publication_year": 2023,
+   "cited_by_count": 23
+  },
+  {
+   "doi": "https://doi.org/10.46586/tches.v2021.i4.173-214",
+   "title": "Masking Kyber: First- and Higher-Order Implementations",
+   "publication_year": 2021,
+   "cited_by_count": 169
+  },
+  {
+   "doi": "https://doi.org/10.1007/s13389-025-00375-7",
+   "title": "A side-channel attack on a masked hardware implementation of CRYSTALS-Kyber",
+   "publication_year": 2025,
+   "cited_by_count": 13
+  },
+  {
+   "doi": "https://doi.org/10.3390/info16010017",
+   "title": "A Pipelined Hardware Design of FNTT and INTT of CRYSTALS-Kyber PQC Algorithm",
+   "publication_year": 2024,
+   "cited_by_count": 12
+  },
+  {
+   "doi": "https://doi.org/10.1109/tc.2026.3729145",
+   "title": "Hardware Implementation and Security Analysis of Local-Masked NTT for CRYSTALS-Kyber",
+   "publication_year": 2026,
+   "cited_by_count": 5
+  },
+  {
+   "doi": "https://doi.org/10.46586/tches.v2022.i4.718-750",
+   "title": "Verified NTT Multiplications for NISTPQC KEM Lattice Finalists: Kyber, SABER, and NTRU",
+   "publication_year": 2022,
+   "cited_by_count": 28
+  },
+  {
+   "doi": "https://doi.org/10.11591/eei.v15i2.10477",
+   "title": "A review of the hardware implementation of CRYSTALS-Kyber post-quantum cryptography algorithm",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.46586/tches.v2020.i3.219-242",
+   "title": "ISA Extensions for Finite Field Arithmetic: Accelerating Kyber and NewHope on RISC-V",
+   "publication_year": 2020,
+   "cited_by_count": 115
+  },
+  {
+   "doi": "https://doi.org/10.1109/tcad.2024.3399669",
+   "title": "PUF-Kyber: Design of a PUF-Based Kyber Architecture Benchmarked on Diverse ARM Processors",
+   "publication_year": 2024,
+   "cited_by_count": 12
+  },
+  {
+   "doi": "https://doi.org/10.46586/tches.v2025.i2.209-234",
+   "title": "KyberSlash: Exploiting secret-dependent division timings in Kyber implementations",
+   "publication_year": 2025,
+   "cited_by_count": 60
+  },
+  {
+   "doi": "https://doi.org/10.46586/tches.v2025.i1.632-655",
+   "title": "Optimized Software Implementation of Keccak, Kyber, and Dilithium on RV{32,64}IM{B}{V}",
+   "publication_year": 2024,
+   "cited_by_count": 31
+  },
+  {
+   "doi": "https://doi.org/10.1109/tc.2023.3296899",
+   "title": "HPKA: A High-Performance CRYSTALS-Kyber Accelerator Exploring Efficient Pipelining",
+   "publication_year": 2023,
+   "cited_by_count": 76
+  },
+  {
+   "doi": "https://doi.org/10.3390/cryptography8020015",
+   "title": "Investigating CRYSTALS-Kyber Vulnerabilities: Attack Analysis and Mitigation",
+   "publication_year": 2024,
+   "cited_by_count": 41
+  },
+  {
+   "doi": "https://doi.org/10.3390/electronics14132591",
+   "title": "Optimized Quantum-Resistant Cryptosystem: Integrating Kyber-KEM with Hardware TRNG on Zynq Platform",
+   "publication_year": 2025,
+   "cited_by_count": 8
+  },
+  {
+   "doi": "https://doi.org/10.55056/cssesw2025/paper31",
+   "title": "The Kyber encryption algorithm and its implementation in .NET",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.70675/1cbda5efzec55z4570z8a82z81e51f00d4c7",
+   "title": "\u00c9tude des gadgets masqu\u00e9s dans Kyber",
+   "publication_year": 2024,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.3390/s25226938",
+   "title": "A Lightweight Key Agreement Protocol for V2X Communications Based on Kyber and Saber",
+   "publication_year": 2025,
+   "cited_by_count": 12
+  },
+  {
+   "doi": "https://doi.org/10.1145/3689938.3694777",
+   "title": "Single-Server Delegation of NTT with Application to Crystals-Kyber",
+   "publication_year": 2024,
+   "cited_by_count": 0
+  },
+  {
+   "doi": null,
+   "title": "CRYSTALS-KYBER VE MASKELENM\u0130\u015e UYGULAMALARI \u00dcZER\u0130NE B\u0130R \u00c7ALI\u015eMA.",
+   "publication_year": 2023,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.3390/info16070617",
+   "title": "Post-Quantum Key Exchange and Subscriber Identity Encryption in 5G Using ML-KEM (Kyber)",
+   "publication_year": 2025,
+   "cited_by_count": 21
+  },
+  {
+   "doi": "https://doi.org/10.3390/electronics14152969",
+   "title": "High-Throughput Post-Quantum Cryptographic System: CRYSTALS-Kyber with Computational Scheduling and Architecture Optimization",
+   "publication_year": 2025,
+   "cited_by_count": 8
+  },
+  {
+   "doi": "https://doi.org/10.1371/journal.pone.0323224",
+   "title": "Area-time efficient pipelined number theoretic transform for CRYSTALS-Kyber",
+   "publication_year": 2025,
+   "cited_by_count": 6
+  },
+  {
+   "doi": "https://doi.org/10.1371/journal.pone.0333301",
+   "title": "Pipelined and conflict-free number theoretic transform accelerator for CRYSTALS-Kyber on FPGA",
+   "publication_year": 2025,
+   "cited_by_count": 3
+  },
+  {
+   "doi": "https://doi.org/10.21203/rs.3.rs-4015385/v1",
+   "title": "Analyzing CRYSTALS-Kyber's Susceptibility to Side Channel Attacks: An Empirical Exploration",
+   "publication_year": 2024,
+   "cited_by_count": 2
+  },
+  {
+   "doi": "https://doi.org/10.3390/cryptography9010019",
+   "title": "Improved Correlation Power Analysis Attack on the Latest Cortex M4 Kyber Implementation",
+   "publication_year": 2025,
+   "cited_by_count": 9
+  }
+ ],
+ "instruction-level abstraction cryptographic accelerator firmware": [
+  {
+   "doi": "https://doi.org/10.1109/fmcad.2015.7542266",
+   "title": "Template-based synthesis of instruction-level abstractions for SoC verification",
+   "publication_year": 2015,
+   "cited_by_count": 35
+  },
+  {
+   "doi": "https://doi.org/10.1109/tcad.2017.2764482",
+   "title": "Template-Based Parameterized Synthesis of Uniform Instruction-Level Abstractions for SoC Verification",
+   "publication_year": 2017,
+   "cited_by_count": 27
+  },
+  {
+   "doi": "https://doi.org/10.1145/3282444",
+   "title": "Instruction-Level Abstraction (ILA): A Uniform Specification for System-on-Chip (SoC) Verification",
+   "publication_year": 2018,
+   "cited_by_count": 98
+  },
+  {
+   "doi": "https://doi.org/10.3390/app12199948",
+   "title": "On the Hardware\u2013Software Integration in Cryptographic Accelerators for Industrial IoT",
+   "publication_year": 2022,
+   "cited_by_count": 10
+  },
+  {
+   "doi": "https://doi.org/10.22266/ijies2026.1130.30",
+   "title": "A Cryptographic Abstraction Layer for Integrating NIST Lightweight Cryptography into TLS 1.3",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.1145/3576915.3616603",
+   "title": "Gal\u00e1pagos: Developing Verified Low Level Cryptography on Heterogeneous Hardwares",
+   "publication_year": 2023,
+   "cited_by_count": 8
+  },
+  {
+   "doi": "https://doi.org/10.1109/access.2026.3722343",
+   "title": "Programmable Data Planes for AI Infrastructure Readiness: Abstractions, Accelerators, and Systems\u2014A Survey",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": null,
+   "title": "fTPM: A Firmware-based TPM 2.0 Implementation",
+   "publication_year": 2015,
+   "cited_by_count": 31
+  },
+  {
+   "doi": "https://doi.org/10.26083/tuprints-00017397",
+   "title": "Modification of LTE Firmwares on Smartphones",
+   "publication_year": 2021,
+   "cited_by_count": 2
+  },
+  {
+   "doi": "https://doi.org/10.1145/3639051",
+   "title": "Application-level Validation of Accelerator Designs Using a Formal Software/Hardware Interface",
+   "publication_year": 2024,
+   "cited_by_count": 17
+  },
+  {
+   "doi": "https://doi.org/10.5281/zenodo.20701705",
+   "title": "VHS-C Firmware-Defined Hardware Platform Roadmap",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.6028/nist.ir.8214",
+   "title": "Threshold schemes for cryptographic primitives: challenges and opportunities in standardization and validation of threshold cryptography",
+   "publication_year": 2019,
+   "cited_by_count": 37
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2305.15986",
+   "title": "ACAI: Protecting Accelerator Execution with Arm Confidential Computing Architecture",
+   "publication_year": 2024,
+   "cited_by_count": 49
+  },
+  {
+   "doi": "https://doi.org/10.34218/ijecet_17_02_005",
+   "title": "POWER AND THERMAL-AWARE FIRMWARE-LEVEL INTEGRATION OF FOUNDATION MODELS FOR ULTRA-LOW-LATENCY COGNITIVE COMPUTATION IN MOBILE SOCS",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.1145/3511094",
+   "title": "Energy Efficient Computing Systems: Architectures, Abstractions and Modeling to Techniques and Standards",
+   "publication_year": 2022,
+   "cited_by_count": 164
+  },
+  {
+   "doi": "https://doi.org/10.1109/tcad.2024.3383961",
+   "title": "HIVE: Scalable Hardware-Firmware Co-Verification Using Scenario-Based Decomposition and Automated Hint Extraction",
+   "publication_year": 2024,
+   "cited_by_count": 15
+  },
+  {
+   "doi": "https://doi.org/10.23919/date48585.2020.9116502",
+   "title": "Quantum Computer Architecture: Towards Full-Stack Quantum Accelerators",
+   "publication_year": 2020,
+   "cited_by_count": 65
+  },
+  {
+   "doi": "https://doi.org/10.1145/3447868",
+   "title": "The Programmable Data Plane: Abstractions, Architectures, Algorithms, and Applications",
+   "publication_year": 2021,
+   "cited_by_count": 190
+  },
+  {
+   "doi": "https://doi.org/10.1109/tqe.2020.2981074",
+   "title": "Quantum Computer Architecture Toward Full-Stack Quantum Accelerators",
+   "publication_year": 2020,
+   "cited_by_count": 63
+  },
+  {
+   "doi": "https://doi.org/10.3390/s23052686",
+   "title": "Elliptic Curve Cryptography Considerations for Securing Automation and SCADA Systems",
+   "publication_year": 2023,
+   "cited_by_count": 51
+  },
+  {
+   "doi": "https://doi.org/10.17760/d20467206",
+   "title": "Towards automated, scalable, and hardware-independent firmware testing",
+   "publication_year": 2022,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2510.10436",
+   "title": "Post-Quantum Cryptography and Quantum-Safe Security: A Comprehensive Survey",
+   "publication_year": 2025,
+   "cited_by_count": 58
+  },
+  {
+   "doi": "https://doi.org/10.5281/zenodo.18691758",
+   "title": "REVIEW: POST-QUANTUM CRYPTOGRAPHY IN INTELLIGENT SYSTEMS",
+   "publication_year": 2026,
+   "cited_by_count": 5
+  },
+  {
+   "doi": "https://doi.org/10.14722/ndss.2026.241424",
+   "title": "SoK: Analysis of Accelerator TEE Designs",
+   "publication_year": 2026,
+   "cited_by_count": 6
+  },
+  {
+   "doi": "https://doi.org/10.3390/computers15010009",
+   "title": "Enterprise Migration to Post-Quantum Cryptography: Timeline Analysis and Strategic Frameworks",
+   "publication_year": 2025,
+   "cited_by_count": 32
+  }
+ ],
+ "hardware software co-verification post-quantum cryptography": [
+  {
+   "doi": "https://doi.org/10.21996/6a13dbbc-9e4f-4577-a934-fdae2a5471c6",
+   "title": "Lightweight Software-Hardware Codesign for Post-Quantum Cryptography",
+   "publication_year": 2025,
+   "cited_by_count": 1
+  },
+  {
+   "doi": "https://doi.org/10.1109/isqed69900.2026.11534751",
+   "title": "Accelerating Post-Quantum Cryptography via LLM-Driven Hardware-Software Co-Design",
+   "publication_year": 2026,
+   "cited_by_count": 6
+  },
+  {
+   "doi": "https://doi.org/10.2824/92307",
+   "title": "Post-Quantum Cryptography: Current state and quantum mitigation",
+   "publication_year": 2021,
+   "cited_by_count": 140
+  },
+  {
+   "doi": "https://doi.org/10.3390/cryptography7030040",
+   "title": "A Survey of Post-Quantum Cryptography: Start of a New Race",
+   "publication_year": 2023,
+   "cited_by_count": 298
+  },
+  {
+   "doi": "https://doi.org/10.46586/tches.v2020.i3.269-306",
+   "title": "Parameterized Hardware Accelerators for Lattice-Based Cryptography and Their Application to the HW/SW Co-Design of qTESLA",
+   "publication_year": 2020,
+   "cited_by_count": 43
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.1909.07353",
+   "title": "Identifying Research Challenges in Post Quantum Cryptography Migration and Cryptographic Agility",
+   "publication_year": 2019,
+   "cited_by_count": 169
+  },
+  {
+   "doi": null,
+   "title": "RISQrypt: Fast, Secure and Agile Hardware-Software Co-Design for Post-Quantum Cryptography",
+   "publication_year": 2026,
+   "cited_by_count": 2
+  },
+  {
+   "doi": "https://doi.org/10.70675/daad8da9zccbez4be6zba81z64543f0fee24",
+   "title": "Secure hardware accelerators for post-quantum cryptography",
+   "publication_year": 2020,
+   "cited_by_count": 3
+  },
+  {
+   "doi": "https://doi.org/10.1002/sdtp.70003_354",
+   "title": "P\u20105.8: Hardware\u2010Software Co\u2010Design of an Image Encryption Scheme Integrated with National Cryptography and Post\u2010Quantum Cryptography",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.1109/hipcw66559.2025.00028",
+   "title": "Hardware-Software Co-Design of Post-Quantum FALCON Digital Signature Scheme with RISC-V",
+   "publication_year": 2025,
+   "cited_by_count": 2
+  },
+  {
+   "doi": "https://doi.org/10.46586/tches.v2020.i4.239-280",
+   "title": "RISQ-V: Tightly Coupled RISC-V Accelerators for Post-Quantum Cryptography",
+   "publication_year": 2020,
+   "cited_by_count": 228
+  },
+  {
+   "doi": "https://doi.org/10.1145/3447812",
+   "title": "A Software/Hardware Co-Design of Crystals-Dilithium Signature Scheme",
+   "publication_year": 2021,
+   "cited_by_count": 41
+  },
+  {
+   "doi": "https://doi.org/10.70675/9994bfb2ze438z47bazb858z8757d5ab56a1",
+   "title": "Hardware acceleration of post-quantum cryptography for embedded systems",
+   "publication_year": 2024,
+   "cited_by_count": 1
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2401.17538",
+   "title": "Post-Quantum Cryptography for Internet of Things: A Survey on Performance and Optimization",
+   "publication_year": 2024,
+   "cited_by_count": 185
+  },
+  {
+   "doi": "https://doi.org/10.1109/tcsi.2023.3274599",
+   "title": "Lightweight Hardware Accelerator for Post-Quantum Digital Signature CRYSTALS-Dilithium",
+   "publication_year": 2023,
+   "cited_by_count": 91
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2510.10436",
+   "title": "Post-Quantum Cryptography and Quantum-Safe Security: A Comprehensive Survey",
+   "publication_year": 2025,
+   "cited_by_count": 58
+  },
+  {
+   "doi": "https://doi.org/10.6028/nist.ir.8309",
+   "title": "Status report on the second round of the NIST post-quantum cryptography standardization process",
+   "publication_year": 2020,
+   "cited_by_count": 618
+  },
+  {
+   "doi": "https://doi.org/10.6028/nist.ir.8240",
+   "title": "Status report on the first round of the NIST post-quantum cryptography standardization process",
+   "publication_year": 2019,
+   "cited_by_count": 479
+  },
+  {
+   "doi": "https://doi.org/10.1145/3579092",
+   "title": "Post-Quantum Signatures on RISC-V with Hardware Acceleration",
+   "publication_year": 2024,
+   "cited_by_count": 91
+  },
+  {
+   "doi": "https://doi.org/10.17487/rfc9958",
+   "title": "Post-Quantum Cryptography for Engineers",
+   "publication_year": 2026,
+   "cited_by_count": 19
+  },
+  {
+   "doi": null,
+   "title": "Hardware-Efficient VLSI Implementation of Post-Quantum Cryptography Primitives",
+   "publication_year": 2025,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.46586/tches.v2022.i1.414-460",
+   "title": "Masked Accelerators and Instruction Set Extensions for Post-Quantum Cryptography",
+   "publication_year": 2021,
+   "cited_by_count": 125
+  },
+  {
+   "doi": "https://doi.org/10.3390/app14124994",
+   "title": "Performance Analysis of Post-Quantum Cryptography Algorithms for Digital Signature",
+   "publication_year": 2024,
+   "cited_by_count": 95
+  },
+  {
+   "doi": "https://doi.org/10.1145/3634737.3657016",
+   "title": "REPQC: Reverse Engineering and Backdooring Hardware Accelerators for Post-quantum Cryptography",
+   "publication_year": 2024,
+   "cited_by_count": 9
+  },
+  {
+   "doi": null,
+   "title": "Post-Quantum Cryptography:Integration study",
+   "publication_year": 2022,
+   "cited_by_count": 31
+  }
+ ],
+ "formal verification HQC hardware accelerator": [
+  {
+   "doi": "https://doi.org/10.1109/norcas71164.2026.11791030",
+   "title": "Efficient HQC Implementations on RISC-V: A Cross-Layer Design Space Exploration",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.70675/2374f971z4f14z4eeaz98c8z6b806aef33b1",
+   "title": "Impl\u00e9mentations mat\u00e9rielles crypto-agiles des standards PQC NIST : ML-KEM et HQC",
+   "publication_year": 2025,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.1109/access.2026.3681219",
+   "title": "Offloading Post-Quantum Cryptography to Data Processing Units: A Performance Analysis of HQC Key Encapsulation",
+   "publication_year": 2026,
+   "cited_by_count": 1
+  },
+  {
+   "doi": "https://doi.org/10.1145/3728469",
+   "title": "SPHINCSLET: An Area-Efficient Accelerator for the Full SPHINCS+ Digital Signature Algorithm",
+   "publication_year": 2025,
+   "cited_by_count": 33
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2102.02035",
+   "title": "Quantum Accelerator Stack: A Research Roadmap",
+   "publication_year": 2021,
+   "cited_by_count": 27
+  },
+  {
+   "doi": "https://doi.org/10.62056/anxrdkmol",
+   "title": "How to Benchmark Post-Quantum Accelerators",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.1109/tqe.2020.2981074",
+   "title": "Quantum Computer Architecture Toward Full-Stack Quantum Accelerators",
+   "publication_year": 2020,
+   "cited_by_count": 63
+  },
+  {
+   "doi": "https://doi.org/10.23919/date48585.2020.9116502",
+   "title": "Quantum Computer Architecture: Towards Full-Stack Quantum Accelerators",
+   "publication_year": 2020,
+   "cited_by_count": 65
+  },
+  {
+   "doi": "https://doi.org/10.46586/tches.v2024.i2.215-251",
+   "title": "SDitH in Hardware",
+   "publication_year": 2024,
+   "cited_by_count": 10
+  },
+  {
+   "doi": "https://doi.org/10.21203/rs.3.rs-9849559/v1",
+   "title": "AI-based hardware trojan generation and detection in post-quantum cryptography",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.5281/zenodo.24577236",
+   "title": "Neuro-Symbolic Formal Verification in the Era of Reasoning Agents (2024\u20132026): From Automated Theorem Proving to Provably Safe AI Agents and Post-Quantum Critical Infrastructure",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.1109/access.2021.3076245",
+   "title": "Efficient Hardware Implementation of the LEDAcrypt Decoder",
+   "publication_year": 2021,
+   "cited_by_count": 13
+  },
+  {
+   "doi": "https://doi.org/10.1109/access.2025.3639247",
+   "title": "Accelerating ALTEQ With Hardware\u2013Software Co-Design on FPGA",
+   "publication_year": 2025,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.1109/access.2026.3749088",
+   "title": "CROSS-ing the Divide: A Balanced RISC-V Accelerator for Code-Based Post-Quantum Signatures",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.13121/polito/porto/3006045",
+   "title": "A Post-Quantum Secure RISC-V application core for IoT: from hardware design to applications",
+   "publication_year": 2025,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.70675/9994bfb2ze438z47bazb858z8757d5ab56a1",
+   "title": "Hardware acceleration of post-quantum cryptography for embedded systems",
+   "publication_year": 2024,
+   "cited_by_count": 1
+  },
+  {
+   "doi": "https://doi.org/10.62056/avl83ziuc",
+   "title": "Isochronous Fixed-Weight Sampling in Hardware: Lightweight, High-Performance and Side-Channel Secure",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.70675/9a948b45z0dd8z48a0z8726z1c5888e8f840",
+   "title": "New hardware implementations of post-quantum cryptography for sustainable electronic systems",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.3390/electronics15102154",
+   "title": "QUASAR: Achieving Quantum Readiness for Post-Quantum Cryptography on RISC-V at Minimum Hardware Cost",
+   "publication_year": 2026,
+   "cited_by_count": 1
+  },
+  {
+   "doi": null,
+   "title": "RISQrypt: Fast, Secure and Agile Hardware-Software Co-Design for Post-Quantum Cryptography",
+   "publication_year": 2026,
+   "cited_by_count": 2
+  },
+  {
+   "doi": "https://doi.org/10.6028/nist.ir.8413-upd1",
+   "title": "Status report on the third round of the NIST Post-Quantum Cryptography Standardization process",
+   "publication_year": 2022,
+   "cited_by_count": 1222
+  },
+  {
+   "doi": "https://doi.org/10.55248/gengpi.07.0926.3110",
+   "title": "Secure and Energy-Efficient Hardware Design for Post-Quantum Cryptographic Algorithms in IoT Edge Devices",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.3390/computers15020116",
+   "title": "Benchmarking Post-Quantum Signatures and KEMs on General-Purpose CPUs Using a TCP Client\u2013Server Testbed",
+   "publication_year": 2026,
+   "cited_by_count": 12
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.iot.2026.101947",
+   "title": "Quantum-resistant pairing evaluation for resource-constrained bluetooth classic",
+   "publication_year": 2026,
+   "cited_by_count": 7
+  },
+  {
+   "doi": "https://doi.org/10.34218/ijcet_16_04_006",
+   "title": "THE PQC TRANSITION: CHALLENGES AND STRATEGIC IMPLEMENTATION",
+   "publication_year": 2025,
+   "cited_by_count": 1
+  }
+ ],
+ "verified driver cryptographic accelerator RTL proof composition": [
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2604.15249",
+   "title": "Structural Dependency Analysis for Masked NTT Hardware: Scalable Pre-Silicon Verification of Post-Quantum Cryptographic Accelerators",
+   "publication_year": 2026,
+   "cited_by_count": 4
+  },
+  {
+   "doi": "https://doi.org/10.1109/access.2026.3665894",
+   "title": "A Critical Review and Evaluation of LLMs for RTL Generation",
+   "publication_year": 2026,
+   "cited_by_count": 18
+  },
+  {
+   "doi": "https://doi.org/10.1145/3282444",
+   "title": "Instruction-Level Abstraction (ILA): A Uniform Specification for System-on-Chip (SoC) Verification",
+   "publication_year": 2018,
+   "cited_by_count": 98
+  },
+  {
+   "doi": "https://doi.org/10.21996/6a13dbbc-9e4f-4577-a934-fdae2a5471c6",
+   "title": "Lightweight Software-Hardware Codesign for Post-Quantum Cryptography",
+   "publication_year": 2025,
+   "cited_by_count": 1
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2609.06412",
+   "title": "FoldNTT: A Multiplier- and Twiddle-Lean NTT Core with Formally Verified Arithmetic for Proth Primes",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": null,
+   "title": "Robust and Reliable Hardware Accelerator Design through High-level Synthesis",
+   "publication_year": 2017,
+   "cited_by_count": 3
+  },
+  {
+   "doi": "https://doi.org/10.46586/tches.v2026.i2.132-166",
+   "title": "aLEAKator: HDL Mixed-Domain Simulation for Masked Hardware & Software Formal Verification",
+   "publication_year": 2026,
+   "cited_by_count": 3
+  },
+  {
+   "doi": "https://doi.org/10.32657/10356/152080",
+   "title": "Fault-injection based attacks and countermeasure on deep neural network accelerators",
+   "publication_year": 2021,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.5281/zenodo.23109675",
+   "title": "Memory-Egress Cryptographic Interlock: A Hardware-Enforced Capability-Separation Model for AI Memory Security",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2606.16146",
+   "title": "When Proofs Meet Hardware: Comparing NTT and SumCheck in Zero-Knowledge Systems",
+   "publication_year": 2026,
+   "cited_by_count": 2
+  },
+  {
+   "doi": "https://doi.org/10.5281/zenodo.21886802",
+   "title": "Hybrid Physical Supercomputing: A Post-Digital PCIe Accelerator Architecture via 3D Volumetric Wave Resonance and Sub-Cycle Silicon",
+   "publication_year": 2026,
+   "cited_by_count": 9
+  },
+  {
+   "doi": null,
+   "title": "Loom: Full-Stack Compilation and Automated Exploration of Heterogeneous Multi-Core Spatial Accelerator Systems",
+   "publication_year": 2026,
+   "cited_by_count": 1
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2604.15073",
+   "title": "Emulation-based System-on-Chip Security Verification: Challenges and Opportunities",
+   "publication_year": 2026,
+   "cited_by_count": 2
+  },
+  {
+   "doi": "https://doi.org/10.1109/tcad.2024.3383961",
+   "title": "HIVE: Scalable Hardware-Firmware Co-Verification Using Scenario-Based Decomposition and Automated Hint Extraction",
+   "publication_year": 2024,
+   "cited_by_count": 15
+  },
+  {
+   "doi": "https://doi.org/10.5281/zenodo.18902694",
+   "title": "Next Generation Stores of Value: Privacy, Proofs, Compute",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.1145/3776660",
+   "title": "ChiSA: Static Analysis for Lightweight Chisel Verification",
+   "publication_year": 2026,
+   "cited_by_count": 3
+  },
+  {
+   "doi": "https://doi.org/10.1007/978-3-031-98668-0_18",
+   "title": "Structural Operational Semantics for Functional and Security Verification of Pipelined Processors",
+   "publication_year": 2025,
+   "cited_by_count": 3
+  },
+  {
+   "doi": "https://doi.org/10.2172/2430026",
+   "title": "The First Tri-Lab Workshop on Formal Verification: Capabilities, Challenges, Research Opportunities, and Exemplars",
+   "publication_year": 2024,
+   "cited_by_count": 2
+  },
+  {
+   "doi": "https://doi.org/10.5281/zenodo.20252453",
+   "title": "VDR-LLM-Prolog on Dedicated Silicon: From FPGA Proof-of-Concept to Integer-Native GPU Architecture",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2005.06892",
+   "title": "ZynqNet: An FPGA-Accelerated Embedded Convolutional Neural Network",
+   "publication_year": 2020,
+   "cited_by_count": 83
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2610.04818",
+   "title": "Trusted Hardware Acceleration for Malicious-Secure Function Secret Sharing",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.1109/tcad.2020.3047976",
+   "title": "An Overview of Hardware Security and Trust: Threats, Countermeasures, and Design Tools",
+   "publication_year": 2020,
+   "cited_by_count": 293
+  },
+  {
+   "doi": "https://doi.org/10.1145/3787500",
+   "title": "The Simply-V Framework: An Extensible RISC-V Reconfigurable Soft-SoC for Open Research and Fast Prototyping",
+   "publication_year": 2026,
+   "cited_by_count": 3
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2612.15051",
+   "title": "GENIE: Letting Coding Agents Out of the Bottle for Hardware Design",
+   "publication_year": 2026,
+   "cited_by_count": 0
+  },
+  {
+   "doi": "https://doi.org/10.48550/arxiv.2608.16223",
+   "title": "Trusted Hardware Acceleration for Function Secret Sharing",
+   "publication_year": 2026,
+   "cited_by_count": 2
+  }
+ ]
+}
