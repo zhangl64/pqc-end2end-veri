@@ -1,0 +1,12 @@
+<section id="gap" class="dark">
+<p class="eyebrow">The gap</p>
+<h2>No proof yet composes PQC software with a PQC accelerator</h2>
+<div class="grid2" style="margin-top:8px">
+<div class="card"><p class="tag">G1 · composition</p><p>No theorem covers a PQC KEM split between software and an RTL accelerator. End-to-end work has no public-key accelerator; PQC hardware proofs stop at blocks.</p></div>
+<div class="card"><p class="tag">G2 · shared functional spec</p><p>Shared HW/SW abstractions exist (ILA, Silver Oak) for AES and SHA. None specifies PQC arithmetic commands against FIPS 203 and feeds the same spec to a C proof.</p></div>
+<div class="card"><p class="tag">G3 · the seam itself</p><p>Driver sequences, encodings and reset state are checked by testing; Adams Bridge proves its controller FSM but not the firmware that drives it.</p></div>
+<div class="card"><p class="tag">G4 · leakage contracts</p><p>HW/SW leakage contracts exist for CPUs only; no contract for command-driven accelerators.</p></div>
+</div>
+<p class="flag" style="margin-top:36px">Checked against OpenAlex, arXiv, ePrint and web search, with 24 citation walks. Google Scholar, DBLP and Semantic Scholar could not be reached.</p>
+<aside>G1 survived three review rounds and the reviewer’s own searches, but the Scholar caveat is real: Silver Oak had no DOI and OpenAlex missed it.</aside>
+</section>

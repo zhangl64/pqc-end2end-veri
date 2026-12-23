@@ -1,0 +1,12 @@
+<section id="motivation">
+<p class="eyebrow">Motivation</p>
+<h2>PQC is moving into accelerators, and the software–hardware seam is where it breaks</h2>
+<div class="grid3" style="margin-top:8px">
+<div class="card fade-in d1"><p class="tag">Deployment</p><h3>Accelerators ship now</h3><p>Adams Bridge (ML-KEM, ML-DSA) is in the open Caliptra root of trust; OTBN runs ML-KEM/ML-DSA in OpenTitan; HQC has a growing list of RTL designs.</p></div>
+<div class="card fade-in d2"><p class="tag">Seam bugs</p><h3>They pass the KATs</h3><p>An ML-DSA accelerator’s norm check outran its BRAM latency, passed every KAT and failed only at reject-loop iteration 5; a stale command register survived reset; key encodings disagreed (Park et al. 2026).</p></div>
+<div class="card fade-in d3"><p class="tag">In our own lab</p><h3>Four fixes in one vector unit</h3><p>The performance project fixed four handshake bugs in the Marian crypto unit; unmodified upstream hangs in 32 of 1,600 stress runs (simulation, perf project).</p></div>
+</div>
+<p class="lead" style="margin-top:48px">Each side can be tested or proved on its own. Nothing today proves that the pieces agree.</p>
+<p class="source">Sources: Adams Bridge 10.1109/paine71115.2026.11820003; OTBN 10.46586/tches.v2026.i2.495-519; Park et al. arXiv 2609.04058 (reported by others, LLM-built design); Marian: pqc-perf-accel PROPOSAL.md §14.2 at f1cf82b</p>
+<aside>Lead with the seam bugs: they are the reason a composed proof matters. The Park designs were largely LLM-built, so they show such bugs exist, not how often.</aside>
+</section>

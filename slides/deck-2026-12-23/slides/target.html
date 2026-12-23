@@ -1,0 +1,15 @@
+<section id="target">
+<p class="eyebrow">Target and tools</p>
+<h2>Open designs first: ML-KEM with Adams Bridge</h2>
+<div class="grid3">
+<div class="card"><p class="tag">Software</p><h3>mlkem-native</h3><p>Already proved with CBMC; has a contract-guarded backend slot for accelerators. Fallback: our pilot’s HQC C code.</p></div>
+<div class="card"><p class="tag">Hardware</p><h3>Adams Bridge</h3><p>Open (Apache-2.0) ML-KEM/ML-DSA accelerator in Caliptra. NTT engine and command controller; 1,724 existing block assertions to reuse as lemmas.</p></div>
+<div class="card"><p class="tag">Tools</p><h3>Open and automated</h3><p>CBMC for C; Yosys, SymbiYosys or EBMC for RTL; a small composition argument on paper, then mechanised if time allows.</p></div>
+</div>
+<div class="row" style="margin-top:40px">
+<p style="flex:1"><b>Why not CFNTT?</b> It is a Falcon NTT (q = 12289) with its control FSM never released: dropped after review.</p>
+<p style="flex:1"><b>Collaborator RTL:</b> Jiafeng’s designs (e.g. HQC accelerators) slot in later if sharing is agreed; nothing assumes them.</p>
+</div>
+<p class="source">Adams Bridge repo chipsalliance/adams-bridge, formal report at main ef36ef9 (read). mlkem-native 55fb700. Tool choice is a plan, not yet tried on this RTL.</p>
+<aside>Biggest practical risk: whether open tools can elaborate Adams Bridge’s SystemVerilog. That is kill experiment K1.</aside>
+</section>

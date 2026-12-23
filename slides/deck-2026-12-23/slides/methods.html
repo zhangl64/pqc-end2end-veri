@@ -1,0 +1,14 @@
+<section id="methods" class="alt">
+<p class="eyebrow">Existing methods</p>
+<h2>Five lines of work, each covering part of the stack</h2>
+<table class="t">
+<tr><th style="width:24%">Line of work</th><th style="width:30%">Representative work</th><th style="width:28%">What it proves</th><th>Where it stops</th></tr>
+<tr><td><b>End-to-end systems</b></td><td>Parfait (SOSP’24), Knox (OSDI’22), Erbsen (PLDI’21/’24), Silver Oak (Google)</td><td>App to circuit in one theorem</td><td class="no">CPU crypto or SHA/AES cores; no PQC</td></tr>
+<tr><td><b>Accelerator interface specs</b></td><td>ILA (2015–2018), 3LA (2024), A-QED</td><td>RTL matches an instruction-level spec</td><td class="no">Software side not proved against crypto results</td></tr>
+<tr><td><b>PQC hardware checks</b></td><td>Adams Bridge formal report (19 blocks), FoldNTT, masked-NTT proofs</td><td>Blocks, arithmetic, masking</td><td class="no">No link to firmware or C</td></tr>
+<tr><td><b>PQC software proofs</b></td><td>Apple corecrypto, mlkem-native, Kyber Episodes IV/V, our HQC pilot</td><td>C/assembly meets FIPS spec</td><td class="no">Accelerator calls trusted or absent</td></tr>
+<tr><td><b>PQC integration testing</b></td><td>Park et al. 2026, Giannini et al. 2026, pqverify</td><td>Finds real seam bugs</td><td class="no">Testing only</td></tr>
+</table>
+<p class="source">Details and DOIs: refs/notes.md and refs/gap-table.md (zhangl64/pqc-end2end-veri, agent 1004e63). Reported by others; several entries rest on abstracts and are marked there.</p>
+<aside>Silver Oak and the 2015–2017 ILA papers are the closest prior work; the independent reviewer found both, and the claim was narrowed because of them.</aside>
+</section>

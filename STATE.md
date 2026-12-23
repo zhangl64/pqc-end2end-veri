@@ -1,4 +1,4 @@
-status: ACTIVE (literature stage only; advisor 2026-12-22)
+status: PAUSED (stage 1 done 2026-12-23; slides delivered; waiting for advisor reaction)
 stage: 1-LITERATURE
 gate: NONE
 review: 1-LITERATURE r3 revise (all answered; 3 rounds, open items in DIGEST)
@@ -11,6 +11,7 @@ reaction, not Gate 1, so no experiments follow. After the slides, set status bac
 PAUSED unless the advisor says otherwise.
 
 ## Next actions
-- Done: direct + analogous review (refs/notes.md, refs/analogues.md), gap table, ideas I1-I4.
-- Review loop (1-LITERATURE r1 REVISE answered; r2 next), then the slide deck, then set
-  status back to PAUSED and rewrite DIGEST.md.
+- None while PAUSED. Stage 1 closed after review r3 (3 rounds, all issues answered, open
+  items in DIGEST.md). Slides: https://claude.ai/artifact/6QpTxr6AD928S8xUdKDzWb (source in
+  slides/deck-2026-12-23/). On resume: stage 2 IDEATION from refs/ideas.md, after the
+  advisor answers the three questions in DIGEST.md.

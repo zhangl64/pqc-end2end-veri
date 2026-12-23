@@ -1,7 +1,8 @@
 # DIGEST (2026-12-23)
 
-**Status:** stage 1 LITERATURE, resumed by the advisor for this stage only. After the slides
-the project returns to PAUSED (no experiments, no Gate 1).
+**Status:** PAUSED again. Stage 1 LITERATURE done; slide deck delivered:
+https://claude.ai/artifact/6QpTxr6AD928S8xUdKDzWb (13 slides; source in slides/deck-2026-12-23/).
+No experiments, no Gate 1.
 
 **Progress**
 - Direct + analogous review: 68 OpenAlex queries, 11 capped + 13 uncapped citation walks,
@@ -26,6 +27,7 @@ the project returns to PAUSED (no experiments, no Gate 1).
 **Review status:** 1-LITERATURE r1, r2, r3 all REVISE, every issue answered (reviews/1-LITERATURE-2026-12-22-r3.md). Three rounds without a pass, so per the rules the stage closes with the items below for you.
 
 **Need from advisor**
+0. Your reaction to the direction: ML-KEM + Adams Bridge first, or HQC hardware first to match the pilot?
 1. Google Scholar, DBLP and Semantic Scholar could not be searched (Scholar blocks automated
    access, even from your desktop browser; the other two are not on the network allowlist).
    Either allow api.semanticscholar.org and dblp.org in the environment, or run three Scholar

@@ -1,0 +1,17 @@
+<section id="problem" class="alt">
+<p class="eyebrow">The problem</p>
+<h2>Two verified halves do not make a verified whole</h2>
+<div style="position:relative;height:520px;width:1664px">
+<div class="box" style="left:0;top:40px;width:560px;height:400px;background:#FFFFFF;border:3px solid #2B6F8E">
+<h3>Software side</h3><p>C library: KEM layer, driver, encodings</p><p style="margin-top:16px" class="label">Proved: CBMC, HOL-Light, EasyCrypt, Jasmin</p><p class="small muted" style="margin-top:16px">The accelerator call is a stub that the proof simply trusts</p>
+</div>
+<div class="box" style="left:600px;top:120px;width:464px;height:240px;background:#C96A1B">
+<h3 style="color:#FFF8F0">The seam</h3><p style="color:#FFF8F0">Commands, handshakes, operand order, coefficient format, reset state</p>
+</div>
+<div class="box" style="left:1104px;top:40px;width:560px;height:400px;background:#FFFFFF;border:3px solid #14213D">
+<h3>Hardware side</h3><p>RTL accelerator: NTT, multiplier, sampler, controller</p><p style="margin-top:16px" class="label">Checked: block-level assertions, SMT, bounded model checking</p><p class="small muted" style="margin-top:16px">Proofs stop at the block boundary</p>
+</div>
+</div>
+<p class="lead">Research question: can one machine-checked statement say that a PQC KEM, split between C software and an RTL accelerator, computes the FIPS 203 result?</p>
+<aside>The stub on the software side and the block boundary on the hardware side are the same place. That is where we want one shared contract.</aside>
+</section>

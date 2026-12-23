@@ -1,0 +1,14 @@
+<section id="novelty" class="alt">
+<p class="eyebrow">What is new</p>
+<h2>Closest prior work, and the precise difference</h2>
+<table class="t">
+<tr><th style="width:22%">Closest work</th><th style="width:38%">What it already does</th><th>What we add</th></tr>
+<tr><td><b>Silver Oak</b></td><td>Coq: RISC-V driver + Coq-generated SHA-256 circuit computes SHA-256 (some hardware lemmas still admitted)</td><td class="yes">PQC arithmetic vs FIPS 203; existing human-written SystemVerilog; existing C library with automated tools</td></tr>
+<tr><td><b>ILA line (2015–2018)</b></td><td>Instruction-level spec for AES/SHA accelerators; RTL checked; firmware security properties</td><td class="yes">Functional crypto results, not just safety; C-level KEM proof consumes the same spec</td></tr>
+<tr><td><b>Parfait / Knox</b></td><td>App-to-circuit proofs incl. timing leakage, crypto on the CPU</td><td class="yes">A dedicated public-key accelerator in the loop</td></tr>
+<tr><td><b>Adams Bridge report</b></td><td>Block-level assertions for NTT, sampler, controller</td><td class="yes">Whole-command refinement and a link to the software</td></tr>
+<tr><td><b>Apple corecrypto</b></td><td>ML-KEM/ML-DSA software proofs; separate ECC accelerator proof</td><td class="yes">Composition across the boundary, for PQC</td></tr>
+</table>
+<p class="flag" style="margin-top:28px">Claim: first composed SW+RTL proof for a PQC KEM. Not yet checked in Google Scholar.</p>
+<aside>Each row is a difference we can state in a related-work section today.</aside>
+</section>

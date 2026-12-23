@@ -1,0 +1,16 @@
+<section id="prelim">
+<p class="eyebrow">Preliminary observations from software verification</p>
+<h2>The pilot already gives us the software half, and its stubs mark the seam</h2>
+<div class="grid4">
+<div class="card"><p class="num">3/3</p><p>HQC parameter sets with the KEM layer proved by CBMC (functional correctness, memory safety)</p></div>
+<div class="card"><p class="num">14</p><p>functions the proofs replace by contracts: exactly where an accelerator call would go</p></div>
+<div class="card"><p class="num">70/70</p><p>injected mutants behave as expected, so the harness catches real bugs</p></div>
+<div class="card"><p class="num">bounds</p><p>is all mlkem-native’s accelerator-backend contract states today (no functional equality)</p></div>
+</div>
+<div class="row" style="margin-top:40px">
+<p style="flex:1"><b>What this means:</b> swap a stub for a hardware contract and the C proof carries over unchanged; the open work is proving the RTL meets that contract.</p>
+<p style="flex:1" class="small muted">Caveats (from the pilot’s Gate 2): 5 top-level contracts against a target of 3 (missed); HQC-5 needs CaDiCaL in the trusted base and a parenthesis-only rewrite; constant time is bounded and per binary.</p>
+</div>
+<p class="source">Measured here: pqc-verif-agent RESULTS.md at d512e2c (shared VM). mlkem-native api.h at 55fb700 (read).</p>
+<aside>This is the slide that makes the plan credible: the software half is not hypothetical.</aside>
+</section>
