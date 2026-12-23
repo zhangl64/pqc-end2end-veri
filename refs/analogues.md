@@ -51,7 +51,7 @@ Problem abstractions, then techniques that solve them elsewhere. Sources in refs
     equivalence checking). Why it transfers: the closest existing "one spec, both sides"
     tooling. What must change: SAW checks each side against the spec separately; it does not
     model the driver/handshake seam or compose the two into a KEM-level statement. Applied to
-    PQC: SAW proofs of PQC software exist (not hardware composition) - not yet checked in full.
+    PQC: yes, software side (Apple corecrypto ML-KEM/ML-DSA, see notes J); no hardware composition.
 12. *veri-titan (https://github.com/secure-foundations/veri-titan).* Dafny/Vale proofs of
     OTBN assembly (RSA, Falcon); the OTBN ISA is trusted. Transfers as the software-on-
     accelerator half; must change: prove the RTL against the same ISA model. Applied to PQC:
